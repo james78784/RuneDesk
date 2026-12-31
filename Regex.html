@@ -1,0 +1,82 @@
+<!doctype html><html lang="zh-Hant"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><style>
+*{box-sizing:border-box}body{margin:auto;padding:28px 20px;max-width:1120px;background:#10161d;color:#e6edf2;font:16px/1.6 "Microsoft JhengHei",sans-serif}small,a{color:#78ddcc}small{letter-spacing:2px}h1{margin:6px 0;font-size:29px}h2{margin:0 0 12px;font-size:19px}p,footer{color:#adbccc;font-size:14px}main{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}section{padding:20px;background:#192430;border:1px solid #314253;border-radius:13px;margin-bottom:14px}input,select,textarea,button{font:inherit;background:#101920;color:inherit;border:1px solid #435465;border-radius:7px;padding:7px;min-width:0}button{cursor:pointer;padding:7px 14px}button:hover{border-color:#77dcc9}.primary{background:#78ddcc;color:#10232a;font-weight:bold}textarea{width:100%;resize:vertical;font:15px/1.6 monospace}input[type=checkbox]{width:19px;height:19px;accent-color:#78ddcc}label{display:flex;align-items:center;gap:8px}b,.warn{color:#ffcb80}.ok{color:#78ddcc}.line{display:grid;grid-template-columns:1fr 88px 80px 18px;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid #304050}footer{margin-top:15px}select{max-width:100%}@media(max-width:850px){main{display:block}.line{grid-template-columns:1fr 65px 57px 14px;font-size:14px}section{padding:12px}}
+</style>
+<title>POE2｜Regex 產生器</title><small>POE 2　 /　繁體中文　 ·　 離線工具</small>
+<h1>倉庫 Regex 產生器 · V4</h1><p>勾選要比對的欄位。所有條件必須同時符合，百分比採整數。</p>
+<main><div><section><h2>01　物品條件</h2>
+<select id="rar" style="width:100%"><option>不限稀有度</option><option>一般物品</option><option>魔法物品</option><option>稀有物品</option><option>魔法 · 空後綴（只有前綴）</option><option>魔法 · 空前綴（只有後綴）</option><option>稀有換界石 · 未滿六詞</option><option>稀有換界石 · 未滿四詞</option><option>魔法 · 未滿兩詞</option><option>稀有換界石 · 復活數為零（六詞候選）</option><option>稀有物品 · 未滿四詞（含碑牌）</option></select>
+<p id="note"></p></section>
+<section><h2>02　換界石數值</h2><div id="stats"></div><p>「至少」包含指定值。「等於」只比對該數值。未勾選的條件不加入搜尋。</p>
+<button id="demo">套用三項範例</button> <button id="clearAll">重設</button></section></div>
+<div><section><h2>03　遊戲搜尋字串</h2><textarea id="out" rows="5" readonly placeholder="請在左側選擇條件"></textarea>
+<button class="primary" id="copyBtn">複製 Regex</button> <span id="info"></span>
+<p id="msg"></p><p>貼到倉庫「強調物品」或工作台的 Regex 欄。若遊戲截斷字串，請減少條件。先用已知物品確認高亮結果。</p></section>
+<section id="exactBox" hidden><h2>進階文字 Regex</h2><p>僅供 JavaScript 比對單件完整進階文字，不能貼入遊戲。排除固定詞綴。下方可直接核對。</p><textarea id="exact" readonly rows="4" onclick="this.select()"></textarea></section>
+<section><h2>04　核對單件物品</h2><p>在遊戲指向物品，按 Ctrl + Alt + C 複製進階文字後貼入。只計算帶有前綴、後綴標頭的詞綴，固定詞綴不計。普通複製缺少標頭時無法判定詞數。</p>
+<textarea id="raw" rows="7" placeholder="在這裡貼上繁中物品文字"></textarea><div id="result"></div></section></div></main>
+<footer>資料參考　<a href="https://poe2db.tw/tw/Item_Rarity">流亡編年史 2 · 稀有度</a>　<a href="https://poe2db.tw/tw/Waystones">換界石</a>　｜　欄位以繁中遊戲複製文字為準。資料只在本機處理。</footer>
+<script>
+const $=id=>document.getElementById(id),names=['怪物效能','物品稀有度','怪物稀有度','怪群大小','換界石掉落機率'],defaults=[10,15,20,10,50];
+const rows=names.map((n,i)=>{let d=document.createElement('div');d.className='line';d.innerHTML='<label><input type=checkbox>'+n+'</label><select aria-label="'+n+'比較"><option>至少</option><option>等於</option><option>至多</option></select><input type=number aria-label="'+n+'" min=0 max=9999 value='+defaults[i]+'><span>%</span>';$('stats').append(d);return [...d.querySelectorAll('input,select')]});
+function span(a,b){return a===b?''+a:a===0&&b===9?'\\d':b-a===1?'['+a+b+']':'['+a+'-'+b+']'}
+function range(n,op){
+ if(op===1)return ''+n;
+ let s=String(n),l=s.length,up=op===0,terms=[],i=l-1;
+ if(up&&n===10)return '[1-9]\\d+';if(up&&n===0)return '\\d+';
+ while(i>0&&s[i]===(up?'0':'9'))i--;
+ for(let j=i;j>=0;j--){
+ let a=+s[j],lo=up?a+(j!==i?1:0):(j===0&&l>1?1:0),hi=up?9:a-(j!==i?1:0);
+ if(lo<=hi)terms.push(s.slice(0,j)+span(lo,hi)+'\\d'.repeat(l-j-1))}
+ if(up)terms.push('\\d'.repeat(l)+'\\d+');
+ else for(let k=1;k<l;k++)terms.push('\\d'.repeat(k));
+ return terms.length===1?terms[0]:'('+terms.join('|')+')'
+}
+function update(){
+let idx=$('rar').selectedIndex,r=['','中|一般|普通','魔法','稀有','魔法','魔法','稀有','稀有','魔法','稀有','稀有'][idx],parts=r?['"^稀有度: ?'+(idx===1?'('+r+')':r)+'"']:[],err=false;
+let guess=[4,5,8].includes(idx),way=[6,7,9].includes(idx);
+if(way){
+ const rev={6:'[1-5]',7:'[3-5]',9:'0'}[idx];
+ parts.push('"可用的復活數: ?'+rev+'([ (]|$)"')
+}
+if(guess){
+ const pre='[^的之 :：。，%0-9]{1,6}的[^的之:：。，%]+';
+ const suf='[^的之:：。，%]+ [^的之 ]+之';
+ parts.push('"^'+(idx===4?pre:idx===5?suf:'('+pre+'|'+suf+')')+'$"')
+}
+$('note').textContent=idx===10?'倉庫只初篩稀有物品。碑牌沒有復活數，請用下方進階文字判斷是否少於四詞。':guess?'依你的樣本，單後綴在基底後方，以空格分隔；單前綴在基底前方。名稱含「的／之」或排序不同可能誤判。':way?'依換界石復活數推估，特殊規則可能例外。':'一般涵蓋「中」「一般」「普通」三種文字。';
+const header=String.raw`\{[ \t]*[前後]綴`;
+const counts={4:[1,'前'],5:[1,'後'],8:[1,'前後'],10:[3,'前後']};
+$('exactBox').hidden=!counts[idx];
+if(counts[idx]){
+ const [max,kind]=counts[idx];
+ $('exact').value=String.raw`^(?=[\s\S]*?稀有度[:：][ \t]*`+r+String.raw`)(?![\s\S]*(?:未鑑定|未揭露|被褻瀆的詞綴))(?=[\s\S]*?\{[ \t]*[`+kind+String.raw`]綴)(?!(?:[\s\S]*?`+header+'){'+(max+1)+'})';
+}
+$('note').className=idx>=4?'warn':'';
+rows.forEach(([c,o,v],i)=>{if(!c.checked)return;if(!v.value||!v.validity.valid){err=true;return}parts.push('"'+names[i]+': ?[+]?'+range(+v.value,o.selectedIndex)+'%"')});
+let str=err?'':parts.join(' ');$('out').value=str;$('info').textContent=str.length+' 字元';$('copyBtn').disabled=!str;$('copyBtn').textContent=guess||idx===10?'複製初篩 Regex':'複製 Regex';$('msg').textContent=err?'請檢查百分比整數':idx===10?'遊戲字串也會選到四詞物品，請勿用於自動消耗通貨。':guess?'名稱初篩請勿直接用於批次消耗通貨。':'';
+let t=$('raw').value.trim(),res=$('result');res.textContent='';if(!t||err)return;
+let detailName="",why=[],unknown=[],rarity=t.match(/^稀有度[:：]\s*(\S+)/m)?.[1];
+if(!rarity)unknown.push('缺少稀有度');else if(r&&!r.split('|').includes(rarity))why.push('稀有度不符');
+if(guess){
+ const title=t.split(/\r?\n/).find((line,i,lines)=>i>0&&/^稀有度[:：]/.test(lines[i-1]));
+ if(title&&title!=='--------')detailName=new RegExp(parts[1].slice(1,-1)).test(title.trim())?'名稱初篩命中':'名稱初篩未命中';
+}
+let headers=[...t.matchAll(/^\s*\{[^}\n]*?(前綴|後綴)[^}\n]*\}/gm)],p=headers.filter(x=>x[1]==='前綴').length,n=headers.length;
+if(way){
+ let match=t.match(/^可用的復活數[:：] *(\d+)/m);
+ if(!match)unknown.push('缺少復活數');
+ else if(!new RegExp(parts[1].slice(1,-1)).test(t.replace(/可用的復活數：/,'可用的復活數:').replace(/\r?\n/g,' ')))why.push('復活數不符')
+}
+if(idx>=4){
+ if(!n||/未鑑定|未揭露|被褻瀆的詞綴/.test(t))unknown.push('詞綴資料不足');
+ else if(![n===1&&p===1,n===1&&p===0,n<6,n<4,n<2,n>=6,n<4][idx-4])why.push('詞綴條件不符')
+}
+let detail=n?['前綴 '+p+'、後綴 '+(n-p)+'，共 '+n+' 詞']:[];
+if(detailName)detail.push(detailName);
+rows.forEach(([c,o,v],i)=>{if(!c.checked)return;let m=t.match(new RegExp('^'+names[i]+'[:：] *[+]?(\\d+)%','m'));if(!m)unknown.push('缺少'+names[i]);else{let a=+m[1],b=+v.value;detail.push(names[i]+' '+a+'%');if(![a>=b,a===b,a<=b][o.selectedIndex])why.push(names[i]+'不符')}});
+res.className=why.length||unknown.length?'warn':'ok';res.textContent=[why.length?'不符合':unknown.length?'無法確認':'符合',...why,...unknown,...detail].join(' · ')
+}
+document.addEventListener('input',update);$('copyBtn').onclick=async()=>{let x=$('out');try{await navigator.clipboard.writeText(x.value);$('info').textContent='已複製'}catch{x.select();$('info').textContent=document.execCommand('copy')?'已複製':'請按 Ctrl+C'}};
+function preset(d){$('rar').selectedIndex=0;rows.forEach(([c,o,v],i)=>{c.checked=d&&i<3;o.selectedIndex=0;v.value=defaults[i]});update()}
+$('demo').onclick=()=>preset(true);$('clearAll').onclick=()=>preset(false);update()
+</script></html>

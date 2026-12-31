@@ -1,0 +1,17 @@
+*.exe
+*.zip
+*.log
+*.jsonl
+__pycache__/
+.env
+.venv/
+快取/
+catalog.json
+flow.json
+settings.json
+controls.json
+forge_settings.json
+sizes.json
+
+組成式設定/
+工作台設定/

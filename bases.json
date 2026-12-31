@@ -1,0 +1,11547 @@
+{
+ "赤紅項鍊": [
+  "11",
+  "Crimson Amulet",
+  "Amulets"
+ ],
+ "蒼藍項鍊": [
+  "11",
+  "Azure Amulet",
+  "Amulets"
+ ],
+ "琥珀護身符": [
+  "11",
+  "Amber Amulet",
+  "Amulets"
+ ],
+ "翠玉護身符": [
+  "11",
+  "Jade Amulet",
+  "Amulets"
+ ],
+ "海玉護身符": [
+  "11",
+  "Lapis Amulet",
+  "Amulets"
+ ],
+ "月神項鍊": [
+  "11",
+  "Lunar Amulet",
+  "Amulets"
+ ],
+ "血石項鍊": [
+  "11",
+  "Bloodstone Amulet",
+  "Amulets"
+ ],
+ "恆星項鍊": [
+  "11",
+  "Stellar Amulet",
+  "Amulets"
+ ],
+ "日耀項鍊": [
+  "11",
+  "Solar Amulet",
+  "Amulets"
+ ],
+ "帝金護身符": [
+  "11",
+  "Gold Amulet",
+  "Amulets"
+ ],
+ "珠光項鍊": [
+  "11",
+  "Pearlescent Amulet",
+  "Amulets"
+ ],
+ "幻象鎖鏈": [
+  "11",
+  "Veridical Chain",
+  "Amulets"
+ ],
+ "緋紅吊墜": [
+  "11",
+  "Scarlet Pendant",
+  "Amulets"
+ ],
+ "符煉幻象鎖鏈": [
+  "11",
+  "Runemastered Veridical Chain",
+  "Amulets"
+ ],
+ "悼亡護身符": [
+  "11",
+  "Lament Amulet",
+  "Amulets"
+ ],
+ "惡兆護身符": [
+  "11",
+  "Portent Amulet",
+  "Amulets"
+ ],
+ "虛無護身符": [
+  "11",
+  "Absent Amulet",
+  "Amulets"
+ ],
+ "日冕護身符": [
+  "11",
+  "Corona Amulet",
+  "Amulets"
+ ],
+ "濃郁赤紅護身符": [
+  "11",
+  "Enriched Crimson Amulet",
+  "Amulets"
+ ],
+ "濃郁血石護身符": [
+  "11",
+  "Enriched Bloodstone Amulet",
+  "Amulets"
+ ],
+ "幽暗項鍊": [
+  "11",
+  "Dusk Amulet",
+  "Amulets"
+ ],
+ "黃昏項鍊": [
+  "11",
+  "Gloam Amulet",
+  "Amulets"
+ ],
+ "半影項鍊": [
+  "11",
+  "Penumbra Amulet",
+  "Amulets"
+ ],
+ "黑暗項鍊": [
+  "11",
+  "Tenebrous Amulet",
+  "Amulets"
+ ],
+ "扭曲項鍊": [
+  "11",
+  "Twisted Amulet",
+  "Amulets"
+ ],
+ "歪曲護身符": [
+  "11",
+  "Distorted Amulet",
+  "Amulets"
+ ],
+ "沙漠符文": [
+  "11",
+  "Desert Rune",
+  "Augment"
+ ],
+ "冰川符文": [
+  "11",
+  "Glacial Rune",
+  "Augment"
+ ],
+ "暴風符文": [
+  "11",
+  "Storm Rune",
+  "Augment"
+ ],
+ "鍛鐵符文": [
+  "11",
+  "Iron Rune",
+  "Augment"
+ ],
+ "肉體符文": [
+  "11",
+  "Body Rune",
+  "Augment"
+ ],
+ "心靈符文": [
+  "11",
+  "Mind Rune",
+  "Augment"
+ ],
+ "重生符文": [
+  "11",
+  "Rebirth Rune",
+  "Augment"
+ ],
+ "啟發符文": [
+  "11",
+  "Inspiration Rune",
+  "Augment"
+ ],
+ "岩石符文": [
+  "11",
+  "Stone Rune",
+  "Augment"
+ ],
+ "遠見符文": [
+  "11",
+  "Vision Rune",
+  "Augment"
+ ],
+ "低階沙漠符文": [
+  "11",
+  "Lesser Desert Rune",
+  "Augment"
+ ],
+ "低階冰川符文": [
+  "11",
+  "Lesser Glacial Rune",
+  "Augment"
+ ],
+ "低階暴風符文": [
+  "11",
+  "Lesser Storm Rune",
+  "Augment"
+ ],
+ "低階鍛鐵符文": [
+  "11",
+  "Lesser Iron Rune",
+  "Augment"
+ ],
+ "低階肉體符文": [
+  "11",
+  "Lesser Body Rune",
+  "Augment"
+ ],
+ "低階心靈符文": [
+  "11",
+  "Lesser Mind Rune",
+  "Augment"
+ ],
+ "低階重生符文": [
+  "11",
+  "Lesser Rebirth Rune",
+  "Augment"
+ ],
+ "低階啟發符文": [
+  "11",
+  "Lesser Inspiration Rune",
+  "Augment"
+ ],
+ "低階岩石符文": [
+  "11",
+  "Lesser Stone Rune",
+  "Augment"
+ ],
+ "低階遠見符文": [
+  "11",
+  "Lesser Vision Rune",
+  "Augment"
+ ],
+ "高階沙漠符文": [
+  "11",
+  "Greater Desert Rune",
+  "Augment"
+ ],
+ "高階冰川符文": [
+  "11",
+  "Greater Glacial Rune",
+  "Augment"
+ ],
+ "高階暴風符文": [
+  "11",
+  "Greater Storm Rune",
+  "Augment"
+ ],
+ "高階鍛鐵符文": [
+  "11",
+  "Greater Iron Rune",
+  "Augment"
+ ],
+ "高階肉體符文": [
+  "11",
+  "Greater Body Rune",
+  "Augment"
+ ],
+ "高階心靈符文": [
+  "11",
+  "Greater Mind Rune",
+  "Augment"
+ ],
+ "高階重生符文": [
+  "11",
+  "Greater Rebirth Rune",
+  "Augment"
+ ],
+ "高階啟發符文": [
+  "11",
+  "Greater Inspiration Rune",
+  "Augment"
+ ],
+ "高階岩石符文": [
+  "11",
+  "Greater Stone Rune",
+  "Augment"
+ ],
+ "高階遠見符文": [
+  "11",
+  "Greater Vision Rune",
+  "Augment"
+ ],
+ "完美沙漠符文": [
+  "11",
+  "Perfect Desert Rune",
+  "Augment"
+ ],
+ "完美冰川符文": [
+  "11",
+  "Perfect Glacial Rune",
+  "Augment"
+ ],
+ "完美暴風符文": [
+  "11",
+  "Perfect Storm Rune",
+  "Augment"
+ ],
+ "完美鍛鐵符文": [
+  "11",
+  "Perfect Iron Rune",
+  "Augment"
+ ],
+ "完美肉體符文": [
+  "11",
+  "Perfect Body Rune",
+  "Augment"
+ ],
+ "完美心靈符文": [
+  "11",
+  "Perfect Mind Rune",
+  "Augment"
+ ],
+ "完美重生符文": [
+  "11",
+  "Perfect Rebirth Rune",
+  "Augment"
+ ],
+ "完美啟發符文": [
+  "11",
+  "Perfect Inspiration Rune",
+  "Augment"
+ ],
+ "完美岩石符文": [
+  "11",
+  "Perfect Stone Rune",
+  "Augment"
+ ],
+ "完美遠見符文": [
+  "11",
+  "Perfect Vision Rune",
+  "Augment"
+ ],
+ "低階堅實符文": [
+  "11",
+  "Lesser Robust Rune",
+  "Augment"
+ ],
+ "堅實符文": [
+  "11",
+  "Robust Rune",
+  "Augment"
+ ],
+ "高階堅實符文": [
+  "11",
+  "Greater Robust Rune",
+  "Augment"
+ ],
+ "完美堅實符文": [
+  "11",
+  "Perfect Robust Rune",
+  "Augment"
+ ],
+ "低階嫻熟符文": [
+  "11",
+  "Lesser Adept Rune",
+  "Augment"
+ ],
+ "嫻熟符文": [
+  "11",
+  "Adept Rune",
+  "Augment"
+ ],
+ "高階嫻熟符文": [
+  "11",
+  "Greater Adept Rune",
+  "Augment"
+ ],
+ "完美嫻熟符文": [
+  "11",
+  "Perfect Adept Rune",
+  "Augment"
+ ],
+ "低階決心符文": [
+  "11",
+  "Lesser Resolve Rune",
+  "Augment"
+ ],
+ "決心符文": [
+  "11",
+  "Resolve Rune",
+  "Augment"
+ ],
+ "高階決心符文": [
+  "11",
+  "Greater Resolve Rune",
+  "Augment"
+ ],
+ "完美決心符文": [
+  "11",
+  "Perfect Resolve Rune",
+  "Augment"
+ ],
+ "低階鍛煉符文": [
+  "11",
+  "Lesser Tempered Rune",
+  "Augment"
+ ],
+ "鍛煉符文": [
+  "11",
+  "Tempered Rune",
+  "Augment"
+ ],
+ "高階鍛煉符文": [
+  "11",
+  "Greater Tempered Rune",
+  "Augment"
+ ],
+ "高階領導符文": [
+  "11",
+  "Greater Rune of Leadership",
+  "Augment"
+ ],
+ "高階奉獻符文": [
+  "11",
+  "Greater Rune of Tithing",
+  "Augment"
+ ],
+ "高階迅捷符文": [
+  "11",
+  "Greater Rune of Alacrity",
+  "Augment"
+ ],
+ "高階崇高符文": [
+  "11",
+  "Greater Rune of Nobility",
+  "Augment"
+ ],
+ "流浪女巫艾珊德菈的智慧符文": [
+  "11",
+  "Hedgewitch Assandras Rune of Wisdom",
+  "Augment"
+ ],
+ "斯卡沃的天空符文": [
+  "11",
+  "Saqawals Rune of the Sky",
+  "Augment"
+ ],
+ "菲恩絲的苦痛符文": [
+  "11",
+  "Fenumus Rune of Agony",
+  "Augment"
+ ],
+ "費爾羅的優雅符文": [
+  "11",
+  "Farruls Rune of Grace",
+  "Augment"
+ ],
+ "費爾羅的追擊符文": [
+  "11",
+  "Farruls Rune of the Chase",
+  "Augment"
+ ],
+ "奎爾珊的守護符文": [
+  "11",
+  "Craiceanns Rune of Warding",
+  "Augment"
+ ],
+ "斯卡沃的記憶符文": [
+  "11",
+  "Saqawals Rune of Memory",
+  "Augment"
+ ],
+ "斯卡沃的侵蝕符文": [
+  "11",
+  "Saqawals Rune of Erosion",
+  "Augment"
+ ],
+ "費爾羅的狩獵符文": [
+  "11",
+  "Farruls Rune of the Hunt",
+  "Augment"
+ ],
+ "奎爾珊的恢復符文": [
+  "11",
+  "Craiceanns Rune of Recovery",
+  "Augment"
+ ],
+ "花魁蔓南的殘酷符文": [
+  "11",
+  "Courtesan Mannans Rune of Cruelty",
+  "Augment"
+ ],
+ "爵士格蘭內爾的專精符文": [
+  "11",
+  "Thane Grannells Rune of Mastery",
+  "Augment"
+ ],
+ "菲恩絲的轉動符文": [
+  "11",
+  "Fenumus Rune of Spinning",
+  "Augment"
+ ],
+ "伯爵夫人瑟絲可的箭術符文": [
+  "11",
+  "Countess Seskes Rune of Archery",
+  "Augment"
+ ],
+ "爵士格特的野性符文": [
+  "11",
+  "Thane Girts Rune of Wildness",
+  "Augment"
+ ],
+ "菲恩絲的流失符文": [
+  "11",
+  "Fenumus Rune of Draining",
+  "Augment"
+ ],
+ "爵士邁爾克的盛夏符文": [
+  "11",
+  "Thane Myrks Rune of Summer",
+  "Augment"
+ ],
+ "赫絲緹菈女士的寒冬符文": [
+  "11",
+  "Lady Hestras Rune of Winter",
+  "Augment"
+ ],
+ "爵士勒爾德的暖春符文": [
+  "11",
+  "Thane Lelds Rune of Spring",
+  "Augment"
+ ],
+ "巨狼之爪符文": [
+  "11",
+  "The Greatwolfs Rune of Claws",
+  "Augment"
+ ],
+ "巨狼意志符文": [
+  "11",
+  "The Greatwolfs Rune of Willpower",
+  "Augment"
+ ],
+ "匠鍛符文": [
+  "11",
+  "Masterwork Rune",
+  "Augment"
+ ],
+ "席里斯魔偶": [
+  "11",
+  "Idol of Sirrius",
+  "Augment"
+ ],
+ "特盧達納魔偶": [
+  "11",
+  "Idol of Thruldana",
+  "Augment"
+ ],
+ "格羅德魔偶": [
+  "11",
+  "Idol of Grold",
+  "Augment"
+ ],
+ "義許塔魔偶": [
+  "11",
+  "Idol of Eeshta",
+  "Augment"
+ ],
+ "埃格林魔偶": [
+  "11",
+  "Idol of Egrin",
+  "Augment"
+ ],
+ "瑪薩里歐斯魔偶": [
+  "11",
+  "Idol of Maxarius",
+  "Charms"
+ ],
+ "芮勒蓋許魔偶": [
+  "11",
+  "Idol of Ralakesh",
+  "Augment"
+ ],
+ "古斯特魔偶": [
+  "11",
+  "Idol of Greust",
+  "Augment"
+ ],
+ "伊娜魔偶": [
+  "11",
+  "Idol of Yeena",
+  "Augment"
+ ],
+ "艾米爾魔偶": [
+  "11",
+  "Idol of Eramir",
+  "Charms"
+ ],
+ "歐克魔偶": [
+  "11",
+  "Idol of Oak",
+  "Augment"
+ ],
+ "阿莉亞魔偶": [
+  "11",
+  "Idol of Alira",
+  "Augment"
+ ],
+ "克雷頓魔偶": [
+  "11",
+  "Idol of Kraityn",
+  "Augment"
+ ],
+ "斯克魔偶": [
+  "11",
+  "Idol of Silk",
+  "Augment"
+ ],
+ "奉承魔偶": [
+  "11",
+  "Idol of the Sycophant",
+  "Augment"
+ ],
+ "烈士魔偶": [
+  "11",
+  "Idol of the Martyr",
+  "Augment"
+ ],
+ "偽善魔偶": [
+  "11",
+  "Idol of the Pharisee",
+  "Augment"
+ ],
+ "花豹魔偶": [
+  "11",
+  "Panther Idol",
+  "Augment"
+ ],
+ "翔鷹魔偶": [
+  "11",
+  "Hawk Idol",
+  "Augment"
+ ],
+ "白鼬魔偶": [
+  "11",
+  "Stoat Idol",
+  "Augment"
+ ],
+ "蝙蝠魔偶": [
+  "11",
+  "Bat Idol",
+  "Augment"
+ ],
+ "荷霖蔡的隔熱靈魂核心": [
+  "11",
+  "Hayoxis Soul Core of Heatproofing",
+  "Augment"
+ ],
+ "札爾特的絕緣靈魂核心": [
+  "11",
+  "Zalatls Soul Core of Insulation",
+  "Augment"
+ ],
+ "托波譚提的阻挫靈魂核心": [
+  "11",
+  "Topotantes Soul Core of Dampening",
+  "Augment"
+ ],
+ "艾特瑪哈的撤退靈魂核心": [
+  "11",
+  "Atmohuas Soul Core of Retreat",
+  "Foci"
+ ],
+ "克特帕托的流動靈魂核心": [
+  "11",
+  "Quipolatls Soul Core of Flow",
+  "Augment"
+ ],
+ "薩摩特的狂暴靈魂核心": [
+  "11",
+  "Tzamotos Soul Core of Ferocity",
+  "Augment"
+ ],
+ "烏爾摩堤的消減靈魂核心": [
+  "11",
+  "Uromotis Soul Core of Attenuation",
+  "Augment"
+ ],
+ "歐派理堤的攻擊靈魂核心": [
+  "11",
+  "Opilotis Soul Core of Assault",
+  "Augment"
+ ],
+ "瓜特利斯的的耐久靈魂核心": [
+  "11",
+  "Guatelitzis Soul Core of Endurance",
+  "Augment"
+ ],
+ "柔派克的力量靈魂核心": [
+  "11",
+  "Xopecs Soul Core of Power",
+  "Augment"
+ ],
+ "艾斯祖太的康復靈魂核心": [
+  "11",
+  "Estazuntis Soul Core of Convalescence",
+  "Augment"
+ ],
+ "特卡蒂的苦痛靈魂核心": [
+  "11",
+  "Tacatis Soul Core of Affliction",
+  "Augment"
+ ],
+ "斯拉托的戰爭靈魂核心": [
+  "11",
+  "Cholotls Soul Core of War",
+  "Augment"
+ ],
+ "希特克拉多的腐壞靈魂核心": [
+  "11",
+  "Citaqualotls Soul Core of Foulness",
+  "Augment"
+ ],
+ "賽匹卡托的支配靈魂核心": [
+  "11",
+  "Xipocados Soul Core of Dominion",
+  "Augment"
+ ],
+ "吉卡尼的自動化靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Automation",
+  "Augment"
+ ],
+ "吉卡尼的惡語靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Malediction",
+  "Augment"
+ ],
+ "吉卡尼的索敵靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Targeting",
+  "Augment"
+ ],
+ "吉卡尼的號召靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Rallying",
+  "Augment"
+ ],
+ "吉卡尼的輝耀靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Radiance",
+  "Augment"
+ ],
+ "吉卡尼的斷切靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Severing",
+  "Augment"
+ ],
+ "吉卡尼的漣漪靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Rippling",
+  "Augment"
+ ],
+ "吉卡尼的震顫靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Quaking",
+  "Augment"
+ ],
+ "吉卡尼的彈藥靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Munitions",
+  "Augment"
+ ],
+ "吉卡尼的陷阱靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Snares",
+  "Augment"
+ ],
+ "吉卡尼的豐饒靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Abundance",
+  "Augment"
+ ],
+ "吉卡尼的狂風靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Squalls",
+  "Augment"
+ ],
+ "吉卡尼的雷鳴靈魂核心": [
+  "11",
+  "Jiquanis Soul Core of Thundering",
+  "Augment"
+ ],
+ "阿茲里的奉獻靈魂核心": [
+  "11",
+  "Atziris Soul Core of Devotion",
+  "Augment"
+ ],
+ "阿茲里的活力靈魂核心": [
+  "11",
+  "Atziris Soul Core of Vitality",
+  "Augment"
+ ],
+ "阿茲里的敏捷靈魂核心": [
+  "11",
+  "Atziris Soul Core of Alacrity",
+  "Augment"
+ ],
+ "阿茲里的免疫靈魂核心": [
+  "11",
+  "Atziris Soul Core of Inoculation",
+  "Augment"
+ ],
+ "威索瑪靈魂核心": [
+  "11",
+  "Soul Core of Vizoma",
+  "Augment"
+ ],
+ "特卡蒂靈魂核心": [
+  "11",
+  "Soul Core of Tacati",
+  "Augment"
+ ],
+ "歐派理堤靈魂核心": [
+  "11",
+  "Soul Core of Opiloti",
+  "Augment"
+ ],
+ "吉卡尼靈魂核心": [
+  "11",
+  "Soul Core of Jiquani",
+  "Augment"
+ ],
+ "札爾特靈魂核心": [
+  "11",
+  "Soul Core of Zalatl",
+  "Augment"
+ ],
+ "希特克拉多靈魂核心": [
+  "11",
+  "Soul Core of Citaqualotl",
+  "Augment"
+ ],
+ "普希瓦爾靈魂核心": [
+  "11",
+  "Soul Core of Puhuarte",
+  "Augment"
+ ],
+ "薩摩特靈魂核心": [
+  "11",
+  "Soul Core of Tzamoto",
+  "Augment"
+ ],
+ "柔派克靈魂核心": [
+  "11",
+  "Soul Core of Xopec",
+  "Augment"
+ ],
+ "艾斯卡巴靈魂核心": [
+  "11",
+  "Soul Core of Azcapa",
+  "Augment"
+ ],
+ "塔普塔特靈魂核心": [
+  "11",
+  "Soul Core of Topotante",
+  "Augment"
+ ],
+ "克特帕托靈魂核心": [
+  "11",
+  "Soul Core of Quipolatl",
+  "Augment"
+ ],
+ "堤卡巴靈魂核心": [
+  "11",
+  "Soul Core of Ticaba",
+  "Augment"
+ ],
+ "艾特瑪哈靈魂核心": [
+  "11",
+  "Soul Core of Atmohua",
+  "Augment"
+ ],
+ "斯拉托靈魂核心": [
+  "11",
+  "Soul Core of Cholotl",
+  "Augment"
+ ],
+ "善堤比靈魂核心": [
+  "11",
+  "Soul Core of Zantipi",
+  "Augment"
+ ],
+ "蝮蛇魔偶": [
+  "11",
+  "Snake Idol",
+  "Augment"
+ ],
+ "靈長魔偶": [
+  "11",
+  "Primate Idol",
+  "Augment"
+ ],
+ "夜梟魔偶": [
+  "11",
+  "Owl Idol",
+  "Augment"
+ ],
+ "靈貓魔偶": [
+  "11",
+  "Cat Idol",
+  "Charms"
+ ],
+ "野狼魔偶": [
+  "11",
+  "Wolf Idol",
+  "Augment"
+ ],
+ "雄鹿魔偶": [
+  "11",
+  "Stag Idol",
+  "Augment"
+ ],
+ "野豬魔偶": [
+  "11",
+  "Boar Idol",
+  "Augment"
+ ],
+ "巨熊魔偶": [
+  "11",
+  "Bear Idol",
+  "Augment"
+ ],
+ "公牛魔偶": [
+  "11",
+  "Ox Idol",
+  "Augment"
+ ],
+ "狡兔魔偶": [
+  "11",
+  "Rabbit Idol",
+  "Augment"
+ ],
+ "狐狸魔偶": [
+  "11",
+  "Fox Idol",
+  "Augment"
+ ],
+ "阿姆那姆的邪眼": [
+  "11",
+  "Amanamus Gaze",
+  "Augment"
+ ],
+ "特克羅德的邪眼": [
+  "11",
+  "Tecrods Gaze",
+  "Augment"
+ ],
+ "柯戈的邪眼": [
+  "11",
+  "Kurgals Gaze",
+  "Augment"
+ ],
+ "烏拉曼的邪眼": [
+  "11",
+  "Ulamans Gaze",
+  "Augment"
+ ],
+ "瓜特利斯的假說": [
+  "11",
+  "Guatelitzis Thesis",
+  "Augment"
+ ],
+ "希特克拉多的假說": [
+  "11",
+  "Citaqualotls Thesis",
+  "Augment"
+ ],
+ "吉卡尼的假說": [
+  "11",
+  "Jiquanis Thesis",
+  "Augment"
+ ],
+ "克特帕托的假說": [
+  "11",
+  "Quipolatls Thesis",
+  "Augment"
+ ],
+ "活力湧現": [
+  "11",
+  "Emergent Vigour",
+  "Augment"
+ ],
+ "潛能湧現": [
+  "11",
+  "Emergent Possibility",
+  "Augment"
+ ],
+ "護佑湧現": [
+  "11",
+  "Emergent Protection",
+  "Augment"
+ ],
+ "直覺湧現": [
+  "11",
+  "Emergent Instinct",
+  "Augment"
+ ],
+ "雕紋狡詰": [
+  "11",
+  "Carved Cunning",
+  "Augment"
+ ],
+ "雕紋威嚴": [
+  "11",
+  "Carved Majesty",
+  "Augment"
+ ],
+ "雕紋惡戲": [
+  "11",
+  "Carved Mischief",
+  "Augment"
+ ],
+ "雕紋堅韌": [
+  "11",
+  "Carved Tenacity",
+  "Augment"
+ ],
+ "渡鴉碎片": [
+  "11",
+  "Raven-Touched Shard",
+  "Augment"
+ ],
+ "低階保護符文": [
+  "11",
+  "Lesser Ward Rune",
+  "Augment"
+ ],
+ "保護符文": [
+  "11",
+  "Ward Rune",
+  "Augment"
+ ],
+ "高階保護符文": [
+  "11",
+  "Greater Ward Rune",
+  "Augment"
+ ],
+ "完美保護符文": [
+  "11",
+  "Perfect Ward Rune",
+  "Augment"
+ ],
+ "低階充能符文": [
+  "11",
+  "Lesser Charging Rune",
+  "Augment"
+ ],
+ "充能符文": [
+  "11",
+  "Charging Rune",
+  "Augment"
+ ],
+ "高階充能符文": [
+  "11",
+  "Greater Charging Rune",
+  "Augment"
+ ],
+ "完美充能符文": [
+  "11",
+  "Perfect Charging Rune",
+  "Augment"
+ ],
+ "增援保護符文": [
+  "11",
+  "Warding Rune of Reinforcement",
+  "Augment"
+ ],
+ "護佑保護符文": [
+  "11",
+  "Warding Rune of Protection",
+  "Augment"
+ ],
+ "崩解保護符文": [
+  "11",
+  "Warding Rune of Disintegration",
+  "Augment"
+ ],
+ "絕望保護符文": [
+  "11",
+  "Warding Rune of Desperation",
+  "Augment"
+ ],
+ "共生保護符文": [
+  "11",
+  "Warding Rune of Symbiosis",
+  "Augment"
+ ],
+ "勇氣保護符文": [
+  "11",
+  "Warding Rune of Courage",
+  "Augment"
+ ],
+ "穩定保護符文": [
+  "11",
+  "Warding Rune of Stability",
+  "Augment"
+ ],
+ "斜擦保護符文": [
+  "11",
+  "Warding Rune of Glancing",
+  "Augment"
+ ],
+ "心源保護符文": [
+  "11",
+  "Warding Rune of Heart",
+  "Augment"
+ ],
+ "滋養保護符文": [
+  "11",
+  "Warding Rune of Nourishment",
+  "Augment"
+ ],
+ "殲滅保護符文": [
+  "11",
+  "Warding Rune of Annihilation",
+  "Augment"
+ ],
+ "鎧甲保護符文": [
+  "11",
+  "Warding Rune of Armature",
+  "Augment"
+ ],
+ "執念保護符文": [
+  "11",
+  "Warding Rune of Obsession",
+  "Augment"
+ ],
+ "均衡保護符文": [
+  "11",
+  "Warding Rune of Equinox",
+  "Augment"
+ ],
+ "救援保護符文": [
+  "11",
+  "Warding Rune of Salvaging",
+  "Augment"
+ ],
+ "護衛保護符文": [
+  "11",
+  "Warding Rune of Bodyguards",
+  "Augment"
+ ],
+ "空蝕保護符文": [
+  "11",
+  "Warding Rune of Hollowing",
+  "Augment"
+ ],
+ "阿德爾的熱情": [
+  "11",
+  "Passion of Aldur",
+  "Augment"
+ ],
+ "阿德爾的吐息": [
+  "11",
+  "Breath of Aldur",
+  "Augment"
+ ],
+ "阿德爾的聖怒": [
+  "11",
+  "Ire of Aldur",
+  "Augment"
+ ],
+ "阿德爾的背叛": [
+  "11",
+  "Betrayal of Aldur",
+  "Augment"
+ ],
+ "遠古分裂符文": [
+  "11",
+  "Ancient Rune of Splinters",
+  "Augment"
+ ],
+ "遠古決鬥符文": [
+  "11",
+  "Ancient Rune of Dueling",
+  "Augment"
+ ],
+ "遠古泰坦符文": [
+  "11",
+  "Ancient Rune of the Titan",
+  "Augment"
+ ],
+ "遠古粉碎符文": [
+  "11",
+  "Ancient Rune of Shattering",
+  "Augment"
+ ],
+ "遠古卓越符文": [
+  "11",
+  "Ancient Rune of Prowess",
+  "Augment"
+ ],
+ "遠古控制符文": [
+  "11",
+  "Ancient Rune of Control",
+  "Augment"
+ ],
+ "遠古探索符文": [
+  "11",
+  "Ancient Rune of Discovery",
+  "Augment"
+ ],
+ "遠古腐朽符文": [
+  "11",
+  "Ancient Rune of Decay",
+  "Augment"
+ ],
+ "遠古巫術符文": [
+  "11",
+  "Ancient Rune of Witchcraft",
+  "Augment"
+ ],
+ "遠古部族符文": [
+  "11",
+  "Ancient Rune of the Horde",
+  "Augment"
+ ],
+ "遠古敵意符文": [
+  "11",
+  "Ancient Rune of Animosity",
+  "Augment"
+ ],
+ "遠古引爆符文": [
+  "11",
+  "Ancient Rune of Detonation",
+  "Crossbows"
+ ],
+ "遠古復仇符文": [
+  "11",
+  "Ancient Rune of Retaliation",
+  "Augment"
+ ],
+ "崇敬活力符文": [
+  "11",
+  "Rune of Vitality",
+  "Augment"
+ ],
+ "崇敬狩獵符文": [
+  "11",
+  "Rune of the Hunt",
+  "Augment"
+ ],
+ "崇敬解放符文": [
+  "11",
+  "Rune of Liberation",
+  "Charms"
+ ],
+ "崇敬終點符文": [
+  "11",
+  "Rune of Culmination",
+  "Augment"
+ ],
+ "崇敬聲望符文": [
+  "11",
+  "Rune of Renown",
+  "Augment"
+ ],
+ "崇敬積累符文": [
+  "11",
+  "Rune of Accumulation",
+  "Augment"
+ ],
+ "崇敬基準符文": [
+  "11",
+  "Rune of Foundations",
+  "Augment"
+ ],
+ "崇敬稜鏡符文": [
+  "11",
+  "Rune of the Prism",
+  "Augment"
+ ],
+ "崇敬精通符文": [
+  "11",
+  "Rune of the Blossom",
+  "Augment"
+ ],
+ "崇敬連貫符文": [
+  "11",
+  "Rune of Consistency",
+  "Augment"
+ ],
+ "崇敬觸及符文": [
+  "11",
+  "Rune of Reach",
+  "Augment"
+ ],
+ "崇敬生命火焰符文": [
+  "11",
+  "Rune of Vital Flame",
+  "Augment"
+ ],
+ "崇敬對峙符文": [
+  "11",
+  "Rune of Confrontation",
+  "Augment"
+ ],
+ "遠古榨取符文": [
+  "11",
+  "Ancient Rune of Extraction",
+  "Augment"
+ ],
+ "遠古刀刃符文": [
+  "11",
+  "Ancient Rune of Blades",
+  "Augment"
+ ],
+ "遠古機關符文": [
+  "11",
+  "Ancient Rune of Mechanism",
+  "Traps"
+ ],
+ "瑟雷的凱旋": [
+  "11",
+  "Serles Triumph",
+  "Augment"
+ ],
+ "卡迪根的頓悟": [
+  "11",
+  "Cadigans Epiphany",
+  "Jewels"
+ ],
+ "阿斯垂德的創造": [
+  "11",
+  "Astrids Creativity",
+  "Augment"
+ ],
+ "烏特雷的星空": [
+  "11",
+  "Uhtreds Sidereus",
+  "Augment"
+ ],
+ "克洛爾的狩獵": [
+  "11",
+  "Kolrs Hunt",
+  "Augment"
+ ],
+ "沃拉娜的殘殺": [
+  "11",
+  "Voranas Carnage",
+  "Augment"
+ ],
+ "索魯德的強權": [
+  "11",
+  "Thruds Might",
+  "Augment"
+ ],
+ "梅德偉的照料": [
+  "11",
+  "Medveds Tending",
+  "Augment"
+ ],
+ "卡特拉的愁悵": [
+  "11",
+  "Katlas Gloom",
+  "Augment"
+ ],
+ "阿德爾的傳承": [
+  "11",
+  "Aldurs Legacy",
+  "Augment"
+ ],
+ "傳承．刺棘寶甲": [
+  "11",
+  "Legacy of Bramblejack",
+  "Augment"
+ ],
+ "傳承．黑辮": [
+  "11",
+  "Legacy of Blackbraid",
+  "Augment"
+ ],
+ "傳承．埃狄恩的曲牙": [
+  "11",
+  "Legacy of Edyrns Tusks",
+  "Augment"
+ ],
+ "傳承．皇家衛甲": [
+  "11",
+  "Legacy of Kingsguard",
+  "Augment"
+ ],
+ "傳承．鬃豬": [
+  "11",
+  "Legacy of Bristleboar",
+  "Augment"
+ ],
+ "傳承．狐毛鎧": [
+  "11",
+  "Legacy of Foxshade",
+  "Augment"
+ ],
+ "傳承．拂燼": [
+  "11",
+  "Legacy of Ashrend",
+  "Augment"
+ ],
+ "傳承．荒途": [
+  "11",
+  "Legacy of Briskwrap",
+  "Augment"
+ ],
+ "傳承．束縛": [
+  "11",
+  "Legacy of The Unleashed",
+  "Augment"
+ ],
+ "傳承．賓登之角": [
+  "11",
+  "Legacy of Horns of Brynden",
+  "Augment"
+ ],
+ "傳承．凱林之翼": [
+  "11",
+  "Legacy of Wings of Caelyn",
+  "Augment"
+ ],
+ "傳承．艾茲麥的榮光": [
+  "11",
+  "Legacy of Ezomyte Peak",
+  "Augment"
+ ],
+ "傳承．喪鐘": [
+  "11",
+  "Legacy of Deidbell",
+  "Augment"
+ ],
+ "傳承．愛勒弗": [
+  "11",
+  "Legacy of Elevore",
+  "Charms"
+ ],
+ "傳承．斯塔空加之首": [
+  "11",
+  "Legacy of Starkonjas Head",
+  "Augment"
+ ],
+ "傳承．刺棘之冠": [
+  "11",
+  "Legacy of Crown of Thorns",
+  "Augment"
+ ],
+ "傳承．灰製": [
+  "11",
+  "Legacy of Greymake",
+  "Augment"
+ ],
+ "傳承．埃里安的鵝卵石": [
+  "11",
+  "Legacy of Erians Cobble",
+  "Augment"
+ ],
+ "傳承．微笑騎士": [
+  "11",
+  "Legacy of The Smiling Knight",
+  "Augment"
+ ],
+ "傳承．惡劣騎士": [
+  "11",
+  "Legacy of The Vile Knight",
+  "Augment"
+ ],
+ "傳承．北方之爪": [
+  "11",
+  "Legacy of Northpaw",
+  "Augment"
+ ],
+ "傳承．製燭者": [
+  "11",
+  "Legacy of Candlemaker",
+  "Augment"
+ ],
+ "傳承．致命一擊": [
+  "11",
+  "Legacy of Deathblow",
+  "Augment"
+ ],
+ "傳承．帝國之靴": [
+  "11",
+  "Legacy of Legionstride",
+  "Augment"
+ ],
+ "傳承．踐踏之鞋": [
+  "11",
+  "Legacy of Trampletoe",
+  "Augment"
+ ],
+ "傳承．薔薇眼罩": [
+  "11",
+  "Legacy of Briarpatch",
+  "Augment"
+ ],
+ "傳承．突襲": [
+  "11",
+  "Legacy of Bushwhack",
+  "Augment"
+ ],
+ "傳承．苦行之履": [
+  "11",
+  "Legacy of Wanderlust",
+  "Augment"
+ ],
+ "傳承．漂泊騎士": [
+  "11",
+  "Legacy of The Knight-errant",
+  "Augment"
+ ],
+ "傳承．歐伯恩的壁壘": [
+  "11",
+  "Legacy of Oberns Bastion",
+  "Augment"
+ ],
+ "傳承．捍衛者": [
+  "11",
+  "Legacy of Dionadair",
+  "Augment"
+ ],
+ "傳承．狼之禍": [
+  "11",
+  "Legacy of Wulfsbane",
+  "Augment"
+ ],
+ "傳承．五芒屏障": [
+  "11",
+  "Legacy of Chernobogs Pillar",
+  "Augment"
+ ],
+ "傳承．神諭": [
+  "11",
+  "Legacy of Alkem Eira",
+  "Augment"
+ ],
+ "傳承．橡誓者": [
+  "11",
+  "Legacy of Oaksworn",
+  "Augment"
+ ],
+ "傳承．唐克哈特": [
+  "11",
+  "Legacy of Dunkelhalt",
+  "Augment"
+ ],
+ "傳承．隆德爾．德．艾佐": [
+  "11",
+  "Legacy of Rondel de Ezo",
+  "Augment"
+ ],
+ "傳承．布林漢的印記": [
+  "11",
+  "Legacy of Brynhands Mark",
+  "Augment"
+ ],
+ "傳承．壕溝之音": [
+  "11",
+  "Legacy of Trenchtimbre",
+  "Augment"
+ ],
+ "傳承．沉默之雷": [
+  "11",
+  "Legacy of Mj%C3%B6lner",
+  "Augment"
+ ],
+ "傳承．畸變星穹": [
+  "11",
+  "Legacy of Twisted Empyrean",
+  "Augment"
+ ],
+ "傳承．獵豬": [
+  "11",
+  "Legacy of Hoghunt",
+  "Augment"
+ ],
+ "傳承．雷姆諾的奪命樂具": [
+  "11",
+  "Legacy of Hrimnors Hymn",
+  "Augment"
+ ],
+ "傳承．腦亂者": [
+  "11",
+  "Legacy of Brain Rattler",
+  "Augment"
+ ],
+ "傳承．生機之記": [
+  "11",
+  "Legacy of Lifesprig",
+  "Augment"
+ ],
+ "傳承．二元性": [
+  "11",
+  "Legacy of Duality",
+  "Augment"
+ ],
+ "傳承．暴政之握": [
+  "11",
+  "Legacy of Tyrannys Grip",
+  "Augment"
+ ],
+ "傳承．哨兵": [
+  "11",
+  "Legacy of The Sentry",
+  "Augment"
+ ],
+ "傳承．艾多尼亞的自負": [
+  "11",
+  "Legacy of Adonias Ego",
+  "Augment"
+ ],
+ "傳承．咒刻者": [
+  "11",
+  "Legacy of Cursecarver",
+  "Augment"
+ ],
+ "傳承．暗暮守夜": [
+  "11",
+  "Legacy of Dusk Vigil",
+  "Augment"
+ ],
+ "傳承．血棘": [
+  "11",
+  "Legacy of The Blood Thorn",
+  "Augment"
+ ],
+ "傳承．驟雨之弦": [
+  "11",
+  "Legacy of Quill Rain",
+  "Augment"
+ ],
+ "傳承．鐵縛者": [
+  "11",
+  "Legacy of Ironbound",
+  "Augment"
+ ],
+ "傳承．阿莫爾．曼德拉戈拉": [
+  "11",
+  "Legacy of Amor Mandragora",
+  "Augment"
+ ],
+ "傳承．怨毒花蕊": [
+  "11",
+  "Legacy of Spiteful Floret",
+  "Augment"
+ ],
+ "傳承．史瓦林": [
+  "11",
+  "Legacy of Svalinn",
+  "Augment"
+ ],
+ "傳承．弧之守護者": [
+  "11",
+  "Legacy of Keeper of the Arc",
+  "Augment"
+ ],
+ "傳承．歐洛瓦沙拉": [
+  "11",
+  "Legacy of Olrovasara",
+  "Augment"
+ ],
+ "傳承．符文之父的視界": [
+  "11",
+  "Legacy of Eyes of the Runefather",
+  "Augment"
+ ],
+ "傳承．瑟雷之握": [
+  "11",
+  "Legacy of Serles Grit",
+  "Augment"
+ ],
+ "傳承．符文探求者之喚": [
+  "11",
+  "Legacy of Runeseekers Call",
+  "Augment"
+ ],
+ "傳承．毀面者": [
+  "11",
+  "Legacy of Facebreaker",
+  "Augment"
+ ],
+ "傳承．寒冬嚙蝕": [
+  "11",
+  "Legacy of Winters Bite",
+  "Augment"
+ ],
+ "傳承．寒光劍": [
+  "11",
+  "Legacy of Shiversting",
+  "Augment"
+ ],
+ "傳承．綠獠牙": [
+  "11",
+  "Legacy of Greentusk",
+  "Augment"
+ ],
+ "傳承．藍舌": [
+  "11",
+  "Legacy of Bluetongue",
+  "Augment"
+ ],
+ "傳承．赤紅短刃": [
+  "11",
+  "Legacy of Redbeak",
+  "Augment"
+ ],
+ "傳承．幻芒聖盾": [
+  "11",
+  "Legacy of Aegis Aurora",
+  "Augment"
+ ],
+ "傳承．殞落之形": [
+  "11",
+  "Legacy of The Fallen Formation",
+  "Augment"
+ ],
+ "傳承．瑟絲可的湯匙": [
+  "11",
+  "Legacy of Seskes Spoon",
+  "Augment"
+ ],
+ "傳承．厄維格之杖": [
+  "11",
+  "Legacy of Ervigs Cane",
+  "Augment"
+ ],
+ "傳承．破門者": [
+  "11",
+  "Legacy of Gatecrasher",
+  "Augment"
+ ],
+ "金羽腰帶": [
+  "21",
+  "Golden Obi",
+  "Belts"
+ ],
+ "生皮腰帶": [
+  "21",
+  "Rawhide Belt",
+  "Belts"
+ ],
+ "麻布腰帶": [
+  "21",
+  "Linen Belt",
+  "Belts"
+ ],
+ "寬大腰帶": [
+  "21",
+  "Wide Belt",
+  "Belts"
+ ],
+ "長腰帶": [
+  "21",
+  "Long Belt",
+  "Belts"
+ ],
+ "板甲腰帶": [
+  "21",
+  "Plate Belt",
+  "Belts"
+ ],
+ "華麗腰帶": [
+  "21",
+  "Ornate Belt",
+  "Belts"
+ ],
+ "鎖甲腰帶": [
+  "21",
+  "Mail Belt",
+  "Belts"
+ ],
+ "雙層腰帶": [
+  "21",
+  "Double Belt",
+  "Belts"
+ ],
+ "重革腰帶": [
+  "21",
+  "Heavy Belt",
+  "Belts"
+ ],
+ "符煉重革腰帶": [
+  "21",
+  "Runemastered Heavy Belt",
+  "Belts"
+ ],
+ "實用腰帶": [
+  "21",
+  "Utility Belt",
+  "Belts"
+ ],
+ "精良腰帶": [
+  "21",
+  "Fine Belt",
+  "Belts"
+ ],
+ "負載重腰": [
+  "21",
+  "Loaded Belt",
+  "Belts"
+ ],
+ "獵跡腰帶": [
+  "21",
+  "Stalking Belt",
+  "Belts"
+ ],
+ "祈喚腰帶": [
+  "21",
+  "Invoking Belt",
+  "Belts"
+ ],
+ "韌筋腰帶": [
+  "21",
+  "Sinew Belt",
+  "Belts"
+ ],
+ "歧路腰帶": [
+  "21",
+  "Forking Belt",
+  "Belts"
+ ],
+ "黃金戰甲": [
+  "23",
+  "Golden Mantle",
+  "Body_Armours"
+ ],
+ "生鏽胸甲": [
+  "23",
+  "Rusted Cuirass",
+  "Body_Armours"
+ ],
+ "毛皮鎧甲": [
+  "23",
+  "Fur Plate",
+  "Body_Armours"
+ ],
+ "鍛鐵胸甲": [
+  "23",
+  "Iron Cuirass",
+  "Body_Armours"
+ ],
+ "俠客鎧甲": [
+  "23",
+  "Raider Plate",
+  "Body_Armours"
+ ],
+ "馬拉克斯胸甲": [
+  "23",
+  "Maraketh Cuirass",
+  "Body_Armours"
+ ],
+ "堅鋼鎧甲": [
+  "23",
+  "Steel Plate",
+  "Body_Armours"
+ ],
+ "連身鎧甲": [
+  "23",
+  "Full Plate",
+  "Body_Armours"
+ ],
+ "瓦爾胸甲": [
+  "23",
+  "Vaal Cuirass",
+  "Body_Armours"
+ ],
+ "勇士鎧甲": [
+  "23",
+  "Juggernaut Plate",
+  "Body_Armours"
+ ],
+ "酋長胸甲": [
+  "23",
+  "Chieftain Cuirass",
+  "Body_Armours"
+ ],
+ "決鬥之鎧": [
+  "23",
+  "Colosseum Plate",
+  "Body_Armours"
+ ],
+ "冠軍胸甲": [
+  "23",
+  "Champion Cuirass",
+  "Body_Armours"
+ ],
+ "榮耀戰鎧": [
+  "23",
+  "Glorious Plate",
+  "Body_Armours"
+ ],
+ "征服者鎧甲": [
+  "23",
+  "Conqueror Plate",
+  "Body_Armours"
+ ],
+ "深淵胸甲": [
+  "23",
+  "Abyssal Cuirass",
+  "Body_Armours"
+ ],
+ "皮革背心": [
+  "23",
+  "Leather Vest",
+  "Body_Armours"
+ ],
+ "襯墊背心": [
+  "23",
+  "Quilted Vest",
+  "Body_Armours"
+ ],
+ "追獵者外套": [
+  "23",
+  "Pathfinder Coat",
+  "Body_Armours"
+ ],
+ "籠罩背心": [
+  "23",
+  "Shrouded Vest",
+  "Body_Armours"
+ ],
+ "恐喙鳥皮外套": [
+  "23",
+  "Rhoahide Coat",
+  "Body_Armours"
+ ],
+ "鑲釘背心": [
+  "23",
+  "Studded Vest",
+  "Body_Armours"
+ ],
+ "斥侯背心": [
+  "23",
+  "Scouts Vest",
+  "Body_Armours"
+ ],
+ "蛇鱗外套": [
+  "23",
+  "Serpentscale Coat",
+  "Body_Armours"
+ ],
+ "海盜背心": [
+  "23",
+  "Corsair Vest",
+  "Body_Armours"
+ ],
+ "走私者外套": [
+  "23",
+  "Smuggler Coat",
+  "Body_Armours"
+ ],
+ "疾行者背心": [
+  "23",
+  "Strider Vest",
+  "Body_Armours"
+ ],
+ "硬皮外套": [
+  "23",
+  "Hardleather Coat",
+  "Body_Armours"
+ ],
+ "精美背心": [
+  "23",
+  "Exquisite Vest",
+  "Body_Armours"
+ ],
+ "束帶外套": [
+  "23",
+  "Belted Coat",
+  "Body_Armours"
+ ],
+ "飾裝大衣": [
+  "23",
+  "Adorned Coat",
+  "Body_Armours"
+ ],
+ "殘破長袍": [
+  "23",
+  "Tattered Robe",
+  "Body_Armours"
+ ],
+ "羽毛長袍": [
+  "23",
+  "Feathered Robe",
+  "Body_Armours"
+ ],
+ "咒術師長袍": [
+  "23",
+  "Hexers Robe",
+  "Body_Armours"
+ ],
+ "骸骨之衣": [
+  "23",
+  "Bone Raiment",
+  "Body_Armours"
+ ],
+ "絲質之袍": [
+  "23",
+  "Silk Robe",
+  "Body_Armours"
+ ],
+ "凱斯之衣": [
+  "23",
+  "Keth Raiment",
+  "Body_Armours"
+ ],
+ "還願之衣": [
+  "23",
+  "Votive Raiment",
+  "Body_Armours"
+ ],
+ "祭壇長袍": [
+  "23",
+  "Altar Robe",
+  "Body_Armours"
+ ],
+ "元素使長袍": [
+  "23",
+  "Elementalist Robe",
+  "Body_Armours"
+ ],
+ "神秘之衣": [
+  "23",
+  "Mystic Raiment",
+  "Body_Armours"
+ ],
+ "帝國長袍": [
+  "23",
+  "Imperial Robe",
+  "Body_Armours"
+ ],
+ "學士法衣": [
+  "23",
+  "Scholars Raiment",
+  "Body_Armours"
+ ],
+ "禍害之衣": [
+  "23",
+  "Havoc Raiment",
+  "Body_Armours"
+ ],
+ "奧術之衣": [
+  "23",
+  "Arcane Raiment",
+  "Body_Armours"
+ ],
+ "啟蒙長袍": [
+  "23",
+  "Enlightened Robe",
+  "Body_Armours"
+ ],
+ "鎖鍊鎖甲": [
+  "23",
+  "Chain Mail",
+  "Body_Armours"
+ ],
+ "盜賊護甲": [
+  "23",
+  "Rogue Armour",
+  "Body_Armours"
+ ],
+ "流浪者護甲": [
+  "23",
+  "Vagabond Armour",
+  "Body_Armours"
+ ],
+ "斗篷鎖甲": [
+  "23",
+  "Cloaked Mail",
+  "Body_Armours"
+ ],
+ "探索者護甲": [
+  "23",
+  "Explorer Armour",
+  "Body_Armours"
+ ],
+ "鱗片鎖甲": [
+  "23",
+  "Scale Mail",
+  "Body_Armours"
+ ],
+ "騎士護甲": [
+  "23",
+  "Knight Armour",
+  "Body_Armours"
+ ],
+ "先祖鎖甲": [
+  "23",
+  "Ancestral Mail",
+  "Body_Armours"
+ ],
+ "分層鎖甲": [
+  "23",
+  "Lamellar Mail",
+  "Body_Armours"
+ ],
+ "衛士護甲": [
+  "23",
+  "Gladiator Armour",
+  "Body_Armours"
+ ],
+ "英雄護甲": [
+  "23",
+  "Heroic Armour",
+  "Body_Armours"
+ ],
+ "競技鎖甲": [
+  "23",
+  "Tournament Mail",
+  "Body_Armours"
+ ],
+ "超載護甲": [
+  "23",
+  "Overclad Armour",
+  "Body_Armours"
+ ],
+ "朝聖者法衣": [
+  "23",
+  "Pilgrim Vestments",
+  "Body_Armours"
+ ],
+ "堅皮披肩": [
+  "23",
+  "Pelt Mantle",
+  "Body_Armours"
+ ],
+ "鎖甲法衣": [
+  "23",
+  "Mail Vestments",
+  "Body_Armours"
+ ],
+ "薩滿披肩": [
+  "23",
+  "Shaman Mantle",
+  "Body_Armours"
+ ],
+ "鐵甲法衣": [
+  "23",
+  "Ironclad Vestments",
+  "Body_Armours"
+ ],
+ "獻祭披肩": [
+  "23",
+  "Sacrificial Mantle",
+  "Body_Armours"
+ ],
+ "教士法衣": [
+  "23",
+  "Cleric Vestments",
+  "Body_Armours"
+ ],
+ "潮汐先知披肩": [
+  "23",
+  "Tideseer Mantle",
+  "Body_Armours"
+ ],
+ "鍍金法衣": [
+  "23",
+  "Gilded Vestments",
+  "Body_Armours"
+ ],
+ "崇敬披肩": [
+  "23",
+  "Venerated Mantle",
+  "Body_Armours"
+ ],
+ "尊敬法衣": [
+  "23",
+  "Revered Vestments",
+  "Body_Armours"
+ ],
+ "烏鴉披肩": [
+  "23",
+  "Corvus Mantle",
+  "Body_Armours"
+ ],
+ "極盛法衣": [
+  "23",
+  "Zenith Vestments",
+  "Body_Armours"
+ ],
+ "華貴環甲": [
+  "23",
+  "Ornate Ringmail",
+  "Body_Armours"
+ ],
+ "遠古鎖甲": [
+  "23",
+  "Ancient Mail",
+  "Body_Armours"
+ ],
+ "隱士裝束": [
+  "23",
+  "Hermit Garb",
+  "Body_Armours"
+ ],
+ "打蠟外衣": [
+  "23",
+  "Waxed Jacket",
+  "Body_Armours"
+ ],
+ "修士裝束": [
+  "23",
+  "Marabout Garb",
+  "Body_Armours"
+ ],
+ "旅人外衣": [
+  "23",
+  "Wayfarer Jacket",
+  "Body_Armours"
+ ],
+ "隱者裝束": [
+  "23",
+  "Anchorite Garb",
+  "Body_Armours"
+ ],
+ "投機者外衣": [
+  "23",
+  "Scalpers Jacket",
+  "Body_Armours"
+ ],
+ "流氓外衣": [
+  "23",
+  "Scoundrel Jacket",
+  "Body_Armours"
+ ],
+ "苦行者裝束": [
+  "23",
+  "Ascetic Garb",
+  "Body_Armours"
+ ],
+ "隱蔽外衣": [
+  "23",
+  "Clandestine Jacket",
+  "Body_Armours"
+ ],
+ "僧侶裝束": [
+  "23",
+  "Monastic Garb",
+  "Body_Armours"
+ ],
+ "制裁者外衣": [
+  "23",
+  "Reckoner Jacket",
+  "Body_Armours"
+ ],
+ "虔誠裝束": [
+  "23",
+  "Umbral Garb",
+  "Body_Armours"
+ ],
+ "刺客裝束": [
+  "23",
+  "Assassin Garb",
+  "Body_Armours"
+ ],
+ "服裝": [
+  "23",
+  "Garment",
+  "Body_Armours"
+ ],
+ "宏偉華服": [
+  "23",
+  "Grand Regalia",
+  "Body_Armours"
+ ],
+ "獻祭法衣": [
+  "23",
+  "Sacrificial Regalia",
+  "Body_Armours"
+ ],
+ "貪婪鎧甲": [
+  "23",
+  "Grasping Mail",
+  "Body_Armours"
+ ],
+ "符鍛貪婪鎧甲": [
+  "23",
+  "Runeforged Grasping Mail",
+  "Body_Armours"
+ ],
+ "符煉貪婪鎧甲": [
+  "23",
+  "Runemastered Grasping Mail",
+  "Body_Armours"
+ ],
+ "符文之父的貪婪鎧甲": [
+  "23",
+  "Runefathers Grasping Mail",
+  "Body_Armours"
+ ],
+ "黃金鎧甲": [
+  "23",
+  "Golden Plate",
+  "Body_Armours"
+ ],
+ "野蠻人鎧甲": [
+  "23",
+  "Barbarian Plate",
+  "Body_Armours"
+ ],
+ "堅實胸甲": [
+  "23",
+  "Rugged Cuirass",
+  "Body_Armours"
+ ],
+ "沙誓胸甲": [
+  "23",
+  "Sandsworn Cuirass",
+  "Body_Armours"
+ ],
+ "優雅鎧甲": [
+  "23",
+  "Elegant Plate",
+  "Body_Armours"
+ ],
+ "重型鎧甲": [
+  "23",
+  "Heavy Plate",
+  "Body_Armours"
+ ],
+ "岩石胸甲": [
+  "23",
+  "Stone Cuirass",
+  "Body_Armours"
+ ],
+ "拼湊背心": [
+  "23",
+  "Patchwork Vest",
+  "Body_Armours"
+ ],
+ "狩獵外套": [
+  "23",
+  "Hunting Coat",
+  "Body_Armours"
+ ],
+ "騎乘外套": [
+  "23",
+  "Riding Coat",
+  "Body_Armours"
+ ],
+ "分層背心": [
+  "23",
+  "Layered Vest",
+  "Body_Armours"
+ ],
+ "奔走者背心": [
+  "23",
+  "Runner Vest",
+  "Body_Armours"
+ ],
+ "蜥蜴鱗外套": [
+  "23",
+  "Lizardscale Coat",
+  "Body_Armours"
+ ],
+ "飛羽長袍": [
+  "23",
+  "Avian Robe",
+  "Body_Armours"
+ ],
+ "詛咒語者長袍": [
+  "23",
+  "Cursespeakers Robe",
+  "Body_Armours"
+ ],
+ "奢華長袍": [
+  "23",
+  "Luxurious Robe",
+  "Body_Armours"
+ ],
+ "河流之衣": [
+  "23",
+  "River Raiment",
+  "Body_Armours"
+ ],
+ "信徒之衣": [
+  "23",
+  "Adherents Raiment",
+  "Body_Armours"
+ ],
+ "儀式長袍": [
+  "23",
+  "Ceremonial Robe",
+  "Body_Armours"
+ ],
+ "鐵環鎖甲": [
+  "23",
+  "Ring Mail",
+  "Body_Armours"
+ ],
+ "惡棍護甲": [
+  "23",
+  "Scoundrel Armour",
+  "Body_Armours"
+ ],
+ "漫遊者護甲": [
+  "23",
+  "Wanderer Armour",
+  "Body_Armours"
+ ],
+ "披風鎖甲": [
+  "23",
+  "Mantled Mail",
+  "Body_Armours"
+ ],
+ "開拓者護甲": [
+  "23",
+  "Trailblazer Armour",
+  "Body_Armours"
+ ],
+ "耀金鎖甲": [
+  "23",
+  "Golden Mail",
+  "Body_Armours"
+ ],
+ "聖騎士法衣": [
+  "23",
+  "Templar Vestments",
+  "Body_Armours"
+ ],
+ "熊皮披肩": [
+  "23",
+  "Bearskin Mantle",
+  "Body_Armours"
+ ],
+ "鎖鏈法衣": [
+  "23",
+  "Chain Vestments",
+  "Body_Armours"
+ ],
+ "秘術披肩": [
+  "23",
+  "Occultist Mantle",
+  "Body_Armours"
+ ],
+ "鎧甲法衣": [
+  "23",
+  "Plated Vestments",
+  "Body_Armours"
+ ],
+ "雕心者披肩": [
+  "23",
+  "Heartcarver Mantle",
+  "Body_Armours"
+ ],
+ "上油外衣": [
+  "23",
+  "Oiled Jacket",
+  "Body_Armours"
+ ],
+ "傳道者裝束": [
+  "23",
+  "Evangelist Garb",
+  "Body_Armours"
+ ],
+ "遊歷者外衣": [
+  "23",
+  "Itinerant Jacket",
+  "Body_Armours"
+ ],
+ "靈語者裝束": [
+  "23",
+  "Hatungo Garb",
+  "Body_Armours"
+ ],
+ "飼鷹者外衣": [
+  "23",
+  "Hawkers Jacket",
+  "Body_Armours"
+ ],
+ "士兵胸甲": [
+  "23",
+  "Soldier Cuirass",
+  "Body_Armours"
+ ],
+ "華麗鎧甲": [
+  "23",
+  "Ornate Plate",
+  "Body_Armours"
+ ],
+ "奧札爾胸甲": [
+  "23",
+  "Utzaal Cuirass",
+  "Body_Armours"
+ ],
+ "總督胸甲": [
+  "23",
+  "Warlord Cuirass",
+  "Body_Armours"
+ ],
+ "迅疾潛獵者外套": [
+  "23",
+  "Swiftstalker Coat",
+  "Body_Armours"
+ ],
+ "快速打擊背心": [
+  "23",
+  "Slipstrike Vest",
+  "Body_Armours"
+ ],
+ "龍鱗外套": [
+  "23",
+  "Wyrmscale Coat",
+  "Body_Armours"
+ ],
+ "海盜外套": [
+  "23",
+  "Corsair Coat",
+  "Body_Armours"
+ ],
+ "惡毒長袍": [
+  "23",
+  "Vile Robe",
+  "Body_Armours"
+ ],
+ "奔流之衣": [
+  "23",
+  "Flowing Raiment",
+  "Body_Armours"
+ ],
+ "聖禮長袍": [
+  "23",
+  "Sacramental Robe",
+  "Body_Armours"
+ ],
+ "羽絨之衣": [
+  "23",
+  "Feathered Raiment",
+  "Body_Armours"
+ ],
+ "惡徒護甲": [
+  "23",
+  "Dastard Armour",
+  "Body_Armours"
+ ],
+ "遮蔽鎖甲": [
+  "23",
+  "Shrouded Mail",
+  "Body_Armours"
+ ],
+ "死亡鎖甲": [
+  "23",
+  "Death Mail",
+  "Body_Armours"
+ ],
+ "領主鎖甲": [
+  "23",
+  "Thane Mail",
+  "Body_Armours"
+ ],
+ "聖賢重鎧": [
+  "23",
+  "Maji Platemail",
+  "Body_Armours"
+ ],
+ "狼皮披肩": [
+  "23",
+  "Wolfskin Mantle",
+  "Body_Armours"
+ ],
+ "巫術師披肩": [
+  "23",
+  "Conjurer Mantle",
+  "Body_Armours"
+ ],
+ "死亡披肩": [
+  "23",
+  "Death Mantle",
+  "Body_Armours"
+ ],
+ "海洋風暴披肩": [
+  "23",
+  "Seastorm Mantle",
+  "Body_Armours"
+ ],
+ "光滑外衣": [
+  "23",
+  "Sleek Jacket",
+  "Body_Armours"
+ ],
+ "漫步者外衣": [
+  "23",
+  "Rambler Jacket",
+  "Body_Armours"
+ ],
+ "訓鷹者外衣": [
+  "23",
+  "Falconers Jacket",
+  "Body_Armours"
+ ],
+ "樸素裝束": [
+  "23",
+  "Austere Garb",
+  "Body_Armours"
+ ],
+ "野性標記": [
+  "23",
+  "Primal Markings",
+  "Body_Armours"
+ ],
+ "符鍛生鏽胸甲": [
+  "23",
+  "Runeforged Rusted Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛毛皮鎧甲": [
+  "23",
+  "Runeforged Fur Plate",
+  "Body_Armours"
+ ],
+ "符鍛鍛鐵胸甲": [
+  "23",
+  "Runeforged Iron Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛俠客鎧甲": [
+  "23",
+  "Runeforged Raider Plate",
+  "Body_Armours"
+ ],
+ "符鍛馬拉克斯胸甲": [
+  "23",
+  "Runeforged Maraketh Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛堅鋼鎧甲": [
+  "23",
+  "Runeforged Steel Plate",
+  "Body_Armours"
+ ],
+ "符鍛連身鎧甲": [
+  "23",
+  "Runeforged Full Plate",
+  "Body_Armours"
+ ],
+ "符鍛瓦爾胸甲": [
+  "23",
+  "Runeforged Vaal Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛勇士鎧甲": [
+  "23",
+  "Runeforged Juggernaut Plate",
+  "Body_Armours"
+ ],
+ "符鍛酋長胸甲": [
+  "23",
+  "Runeforged Chieftain Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛決鬥之鎧": [
+  "23",
+  "Runeforged Colosseum Plate",
+  "Body_Armours"
+ ],
+ "符鍛冠軍胸甲": [
+  "23",
+  "Runeforged Champion Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛榮耀戰鎧": [
+  "23",
+  "Runeforged Glorious Plate",
+  "Body_Armours"
+ ],
+ "符鍛征服者鎧甲": [
+  "23",
+  "Runeforged Conqueror Plate",
+  "Body_Armours"
+ ],
+ "符鍛深淵胸甲": [
+  "23",
+  "Runeforged Abyssal Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛皮革背心": [
+  "23",
+  "Runeforged Leather Vest",
+  "Body_Armours"
+ ],
+ "符鍛襯墊背心": [
+  "23",
+  "Runeforged Quilted Vest",
+  "Body_Armours"
+ ],
+ "符鍛追獵者外套": [
+  "23",
+  "Runeforged Pathfinder Coat",
+  "Body_Armours"
+ ],
+ "符鍛籠罩背心": [
+  "23",
+  "Runeforged Shrouded Vest",
+  "Body_Armours"
+ ],
+ "符鍛恐喙鳥皮外套": [
+  "23",
+  "Runeforged Rhoahide Coat",
+  "Body_Armours"
+ ],
+ "符鍛鑲釘背心": [
+  "23",
+  "Runeforged Studded Vest",
+  "Body_Armours"
+ ],
+ "符鍛斥侯背心": [
+  "23",
+  "Runeforged Scouts Vest",
+  "Body_Armours"
+ ],
+ "符鍛蛇鱗外套": [
+  "23",
+  "Runeforged Serpentscale Coat",
+  "Body_Armours"
+ ],
+ "符鍛海盜背心": [
+  "23",
+  "Runeforged Corsair Vest",
+  "Body_Armours"
+ ],
+ "符鍛走私者外套": [
+  "23",
+  "Runeforged Smuggler Coat",
+  "Body_Armours"
+ ],
+ "符鍛疾行者背心": [
+  "23",
+  "Runeforged Strider Vest",
+  "Body_Armours"
+ ],
+ "符鍛硬皮外套": [
+  "23",
+  "Runeforged Hardleather Coat",
+  "Body_Armours"
+ ],
+ "符鍛精美背心": [
+  "23",
+  "Runeforged Exquisite Vest",
+  "Body_Armours"
+ ],
+ "符鍛束帶外套": [
+  "23",
+  "Runeforged Belted Coat",
+  "Body_Armours"
+ ],
+ "符鍛飾裝大衣": [
+  "23",
+  "Runeforged Adorned Coat",
+  "Body_Armours"
+ ],
+ "符鍛殘破長袍": [
+  "23",
+  "Runeforged Tattered Robe",
+  "Body_Armours"
+ ],
+ "符鍛羽毛長袍": [
+  "23",
+  "Runeforged Feathered Robe",
+  "Body_Armours"
+ ],
+ "符鍛咒術師長袍": [
+  "23",
+  "Runeforged Hexers Robe",
+  "Body_Armours"
+ ],
+ "符鍛骸骨之衣": [
+  "23",
+  "Runeforged Bone Raiment",
+  "Body_Armours"
+ ],
+ "符鍛絲質之袍": [
+  "23",
+  "Runeforged Silk Robe",
+  "Body_Armours"
+ ],
+ "符鍛凱斯之衣": [
+  "23",
+  "Runeforged Keth Raiment",
+  "Body_Armours"
+ ],
+ "符鍛還願之衣": [
+  "23",
+  "Runeforged Votive Raiment",
+  "Body_Armours"
+ ],
+ "符鍛祭壇長袍": [
+  "23",
+  "Runeforged Altar Robe",
+  "Body_Armours"
+ ],
+ "符鍛元素使長袍": [
+  "23",
+  "Runeforged Elementalist Robe",
+  "Body_Armours"
+ ],
+ "符鍛神秘之衣": [
+  "23",
+  "Runeforged Mystic Raiment",
+  "Body_Armours"
+ ],
+ "符鍛帝國長袍": [
+  "23",
+  "Runeforged Imperial Robe",
+  "Body_Armours"
+ ],
+ "符鍛學士法衣": [
+  "23",
+  "Runeforged Scholars Raiment",
+  "Body_Armours"
+ ],
+ "符鍛禍害之衣": [
+  "23",
+  "Runeforged Havoc Raiment",
+  "Body_Armours"
+ ],
+ "符鍛奧術之衣": [
+  "23",
+  "Runeforged Arcane Raiment",
+  "Body_Armours"
+ ],
+ "符鍛啟蒙長袍": [
+  "23",
+  "Runeforged Enlightened Robe",
+  "Body_Armours"
+ ],
+ "符鍛鎖鍊鎖甲": [
+  "23",
+  "Runeforged Chain Mail",
+  "Body_Armours"
+ ],
+ "符鍛盜賊護甲": [
+  "23",
+  "Runeforged Rogue Armour",
+  "Body_Armours"
+ ],
+ "符鍛流浪者護甲": [
+  "23",
+  "Runeforged Vagabond Armour",
+  "Body_Armours"
+ ],
+ "符鍛斗篷鎖甲": [
+  "23",
+  "Runeforged Cloaked Mail",
+  "Body_Armours"
+ ],
+ "符鍛探索者護甲": [
+  "23",
+  "Runeforged Explorer Armour",
+  "Body_Armours"
+ ],
+ "符鍛鱗片鎖甲": [
+  "23",
+  "Runeforged Scale Mail",
+  "Body_Armours"
+ ],
+ "符鍛騎士護甲": [
+  "23",
+  "Runeforged Knight Armour",
+  "Body_Armours"
+ ],
+ "符鍛先祖鎖甲": [
+  "23",
+  "Runeforged Ancestral Mail",
+  "Body_Armours"
+ ],
+ "符鍛分層鎖甲": [
+  "23",
+  "Runeforged Lamellar Mail",
+  "Body_Armours"
+ ],
+ "符鍛衛士護甲": [
+  "23",
+  "Runeforged Gladiator Armour",
+  "Body_Armours"
+ ],
+ "符鍛英雄護甲": [
+  "23",
+  "Runeforged Heroic Armour",
+  "Body_Armours"
+ ],
+ "符鍛競技鎖甲": [
+  "23",
+  "Runeforged Tournament Mail",
+  "Body_Armours"
+ ],
+ "符鍛超載護甲": [
+  "23",
+  "Runeforged Overclad Armour",
+  "Body_Armours"
+ ],
+ "符鍛朝聖者法衣": [
+  "23",
+  "Runeforged Pilgrim Vestments",
+  "Body_Armours"
+ ],
+ "符鍛堅皮披肩": [
+  "23",
+  "Runeforged Pelt Mantle",
+  "Body_Armours"
+ ],
+ "符鍛鎖甲法衣": [
+  "23",
+  "Runeforged Mail Vestments",
+  "Body_Armours"
+ ],
+ "符鍛薩滿披肩": [
+  "23",
+  "Runeforged Shaman Mantle",
+  "Body_Armours"
+ ],
+ "符鍛鐵甲法衣": [
+  "23",
+  "Runeforged Ironclad Vestments",
+  "Body_Armours"
+ ],
+ "符鍛獻祭披肩": [
+  "23",
+  "Runeforged Sacrificial Mantle",
+  "Body_Armours"
+ ],
+ "符鍛教士法衣": [
+  "23",
+  "Runeforged Cleric Vestments",
+  "Body_Armours"
+ ],
+ "符鍛潮汐先知披肩": [
+  "23",
+  "Runeforged Tideseer Mantle",
+  "Body_Armours"
+ ],
+ "符鍛鍍金法衣": [
+  "23",
+  "Runeforged Gilded Vestments",
+  "Body_Armours"
+ ],
+ "符鍛崇敬披肩": [
+  "23",
+  "Runeforged Venerated Mantle",
+  "Body_Armours"
+ ],
+ "符鍛尊敬法衣": [
+  "23",
+  "Runeforged Revered Vestments",
+  "Body_Armours"
+ ],
+ "符鍛烏鴉披肩": [
+  "23",
+  "Runeforged Corvus Mantle",
+  "Body_Armours"
+ ],
+ "符鍛極盛法衣": [
+  "23",
+  "Runeforged Zenith Vestments",
+  "Body_Armours"
+ ],
+ "符鍛隱士裝束": [
+  "23",
+  "Runeforged Hermit Garb",
+  "Body_Armours"
+ ],
+ "符鍛打蠟外衣": [
+  "23",
+  "Runeforged Waxed Jacket",
+  "Body_Armours"
+ ],
+ "符鍛修士裝束": [
+  "23",
+  "Runeforged Marabout Garb",
+  "Body_Armours"
+ ],
+ "符鍛旅人外衣": [
+  "23",
+  "Runeforged Wayfarer Jacket",
+  "Body_Armours"
+ ],
+ "符鍛隱者裝束": [
+  "23",
+  "Runeforged Anchorite Garb",
+  "Body_Armours"
+ ],
+ "符鍛投機者外衣": [
+  "23",
+  "Runeforged Scalpers Jacket",
+  "Body_Armours"
+ ],
+ "符鍛流氓外衣": [
+  "23",
+  "Runeforged Scoundrel Jacket",
+  "Body_Armours"
+ ],
+ "符鍛苦行者裝束": [
+  "23",
+  "Runeforged Ascetic Garb",
+  "Body_Armours"
+ ],
+ "符鍛隱蔽外衣": [
+  "23",
+  "Runeforged Clandestine Jacket",
+  "Body_Armours"
+ ],
+ "符鍛僧侶裝束": [
+  "23",
+  "Runeforged Monastic Garb",
+  "Body_Armours"
+ ],
+ "符鍛制裁者外衣": [
+  "23",
+  "Runeforged Reckoner Jacket",
+  "Body_Armours"
+ ],
+ "符鍛虔誠裝束": [
+  "23",
+  "Runeforged Umbral Garb",
+  "Body_Armours"
+ ],
+ "符鍛刺客裝束": [
+  "23",
+  "Runeforged Assassin Garb",
+  "Body_Armours"
+ ],
+ "符鍛服裝": [
+  "23",
+  "Runeforged Garment",
+  "Body_Armours"
+ ],
+ "符鍛宏偉華服": [
+  "23",
+  "Runeforged Grand Regalia",
+  "Body_Armours"
+ ],
+ "符鍛獻祭法衣": [
+  "23",
+  "Runeforged Sacrificial Regalia",
+  "Body_Armours"
+ ],
+ "符鍛優雅鎧甲": [
+  "23",
+  "Runeforged Elegant Plate",
+  "Body_Armours"
+ ],
+ "符鍛重型鎧甲": [
+  "23",
+  "Runeforged Heavy Plate",
+  "Body_Armours"
+ ],
+ "符鍛岩石胸甲": [
+  "23",
+  "Runeforged Stone Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛分層背心": [
+  "23",
+  "Runeforged Layered Vest",
+  "Body_Armours"
+ ],
+ "符鍛奔走者背心": [
+  "23",
+  "Runeforged Runner Vest",
+  "Body_Armours"
+ ],
+ "符鍛蜥蜴鱗外套": [
+  "23",
+  "Runeforged Lizardscale Coat",
+  "Body_Armours"
+ ],
+ "符鍛河流之衣": [
+  "23",
+  "Runeforged River Raiment",
+  "Body_Armours"
+ ],
+ "符鍛信徒之衣": [
+  "23",
+  "Runeforged Adherents Raiment",
+  "Body_Armours"
+ ],
+ "符鍛儀式長袍": [
+  "23",
+  "Runeforged Ceremonial Robe",
+  "Body_Armours"
+ ],
+ "符鍛披風鎖甲": [
+  "23",
+  "Runeforged Mantled Mail",
+  "Body_Armours"
+ ],
+ "符鍛開拓者護甲": [
+  "23",
+  "Runeforged Trailblazer Armour",
+  "Body_Armours"
+ ],
+ "符鍛耀金鎖甲": [
+  "23",
+  "Runeforged Golden Mail",
+  "Body_Armours"
+ ],
+ "符鍛秘術披肩": [
+  "23",
+  "Runeforged Occultist Mantle",
+  "Body_Armours"
+ ],
+ "符鍛鎧甲法衣": [
+  "23",
+  "Runeforged Plated Vestments",
+  "Body_Armours"
+ ],
+ "符鍛雕心者披肩": [
+  "23",
+  "Runeforged Heartcarver Mantle",
+  "Body_Armours"
+ ],
+ "符鍛遊歷者外衣": [
+  "23",
+  "Runeforged Itinerant Jacket",
+  "Body_Armours"
+ ],
+ "符鍛靈語者裝束": [
+  "23",
+  "Runeforged Hatungo Garb",
+  "Body_Armours"
+ ],
+ "符鍛飼鷹者外衣": [
+  "23",
+  "Runeforged Hawkers Jacket",
+  "Body_Armours"
+ ],
+ "符鍛原始印記": [
+  "23",
+  "Runeforged Primal Markings",
+  "Body_Armours"
+ ],
+ "符鍛士兵胸甲": [
+  "23",
+  "Runeforged Soldier Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛華麗鎧甲": [
+  "23",
+  "Runeforged Ornate Plate",
+  "Body_Armours"
+ ],
+ "符鍛奧札爾胸甲": [
+  "23",
+  "Runeforged Utzaal Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛總督胸甲": [
+  "23",
+  "Runeforged Warlord Cuirass",
+  "Body_Armours"
+ ],
+ "符鍛迅疾潛獵者外套": [
+  "23",
+  "Runeforged Swiftstalker Coat",
+  "Body_Armours"
+ ],
+ "符鍛快速打擊背心": [
+  "23",
+  "Runeforged Slipstrike Vest",
+  "Body_Armours"
+ ],
+ "符鍛龍鱗外套": [
+  "23",
+  "Runeforged Wyrmscale Coat",
+  "Body_Armours"
+ ],
+ "符鍛海盜外套": [
+  "23",
+  "Runeforged Corsair Coat",
+  "Body_Armours"
+ ],
+ "符鍛惡毒長袍": [
+  "23",
+  "Runeforged Vile Robe",
+  "Body_Armours"
+ ],
+ "符鍛奔流之衣": [
+  "23",
+  "Runeforged Flowing Raiment",
+  "Body_Armours"
+ ],
+ "符鍛聖禮長袍": [
+  "23",
+  "Runeforged Sacramental Robe",
+  "Body_Armours"
+ ],
+ "符鍛羽絨之衣": [
+  "23",
+  "Runeforged Feathered Raiment",
+  "Body_Armours"
+ ],
+ "符鍛惡徒護甲": [
+  "23",
+  "Runeforged Dastard Armour",
+  "Body_Armours"
+ ],
+ "符鍛遮蔽鎖甲": [
+  "23",
+  "Runeforged Shrouded Mail",
+  "Body_Armours"
+ ],
+ "符鍛死亡鎖甲": [
+  "23",
+  "Runeforged Death Mail",
+  "Body_Armours"
+ ],
+ "符鍛領主鎖甲": [
+  "23",
+  "Runeforged Thane Mail",
+  "Body_Armours"
+ ],
+ "符鍛狼皮披肩": [
+  "23",
+  "Runeforged Wolfskin Mantle",
+  "Body_Armours"
+ ],
+ "符鍛巫術師披肩": [
+  "23",
+  "Runeforged Conjurer Mantle",
+  "Body_Armours"
+ ],
+ "符鍛死亡披肩": [
+  "23",
+  "Runeforged Death Mantle",
+  "Body_Armours"
+ ],
+ "符鍛海洋風暴披肩": [
+  "23",
+  "Runeforged Seastorm Mantle",
+  "Body_Armours"
+ ],
+ "符鍛光滑外衣": [
+  "23",
+  "Runeforged Sleek Jacket",
+  "Body_Armours"
+ ],
+ "符鍛漫步者外衣": [
+  "23",
+  "Runeforged Rambler Jacket",
+  "Body_Armours"
+ ],
+ "符鍛訓鷹者外衣": [
+  "23",
+  "Runeforged Falconers Jacket",
+  "Body_Armours"
+ ],
+ "符鍛樸素裝束": [
+  "23",
+  "Runeforged Austere Garb",
+  "Body_Armours"
+ ],
+ "符煉生鏽胸甲": [
+  "23",
+  "Runemastered Rusted Cuirass",
+  "Body_Armours"
+ ],
+ "符煉鍛鐵胸甲": [
+  "23",
+  "Runemastered Iron Cuirass",
+  "Body_Armours"
+ ],
+ "符煉俠客鎧甲": [
+  "23",
+  "Runemastered Raider Plate",
+  "Body_Armours"
+ ],
+ "符煉馬拉克斯胸甲": [
+  "23",
+  "Runemastered Maraketh Cuirass",
+  "Body_Armours"
+ ],
+ "符煉堅鋼鎧甲": [
+  "23",
+  "Runemastered Steel Plate",
+  "Body_Armours"
+ ],
+ "符煉連身鎧甲": [
+  "23",
+  "Runemastered Full Plate",
+  "Body_Armours"
+ ],
+ "符煉瓦爾胸甲": [
+  "23",
+  "Runemastered Vaal Cuirass",
+  "Body_Armours"
+ ],
+ "符煉皮革背心": [
+  "23",
+  "Runemastered Leather Vest",
+  "Body_Armours"
+ ],
+ "符煉襯墊背心": [
+  "23",
+  "Runemastered Quilted Vest",
+  "Body_Armours"
+ ],
+ "符煉追獵者外套": [
+  "23",
+  "Runemastered Pathfinder Coat",
+  "Body_Armours"
+ ],
+ "符煉籠罩背心": [
+  "23",
+  "Runemastered Shrouded Vest",
+  "Body_Armours"
+ ],
+ "符煉恐喙鳥皮外套": [
+  "23",
+  "Runemastered Rhoahide Coat",
+  "Body_Armours"
+ ],
+ "符煉鑲釘背心": [
+  "23",
+  "Runemastered Studded Vest",
+  "Body_Armours"
+ ],
+ "符煉斥侯背心": [
+  "23",
+  "Runemastered Scouts Vest",
+  "Body_Armours"
+ ],
+ "符煉蛇鱗外套": [
+  "23",
+  "Runemastered Serpentscale Coat",
+  "Body_Armours"
+ ],
+ "符煉走私者外套": [
+  "23",
+  "Runemastered Smuggler Coat",
+  "Body_Armours"
+ ],
+ "符煉疾行者背心": [
+  "23",
+  "Runemastered Strider Vest",
+  "Body_Armours"
+ ],
+ "符煉精美背心": [
+  "23",
+  "Runemastered Exquisite Vest",
+  "Body_Armours"
+ ],
+ "符煉飾裝大衣": [
+  "23",
+  "Runemastered Adorned Coat",
+  "Body_Armours"
+ ],
+ "符煉殘破長袍": [
+  "23",
+  "Runemastered Tattered Robe",
+  "Body_Armours"
+ ],
+ "符煉羽毛長袍": [
+  "23",
+  "Runemastered Feathered Robe",
+  "Body_Armours"
+ ],
+ "符煉咒術師長袍": [
+  "23",
+  "Runemastered Hexers Robe",
+  "Body_Armours"
+ ],
+ "符煉骸骨之衣": [
+  "23",
+  "Runemastered Bone Raiment",
+  "Body_Armours"
+ ],
+ "符煉絲質之袍": [
+  "23",
+  "Runemastered Silk Robe",
+  "Body_Armours"
+ ],
+ "符煉凱斯之衣": [
+  "23",
+  "Runemastered Keth Raiment",
+  "Body_Armours"
+ ],
+ "符煉還願之衣": [
+  "23",
+  "Runemastered Votive Raiment",
+  "Body_Armours"
+ ],
+ "符煉祭壇長袍": [
+  "23",
+  "Runemastered Altar Robe",
+  "Body_Armours"
+ ],
+ "符煉元素使長袍": [
+  "23",
+  "Runemastered Elementalist Robe",
+  "Body_Armours"
+ ],
+ "符煉學士法衣": [
+  "23",
+  "Runemastered Scholars Raiment",
+  "Body_Armours"
+ ],
+ "符煉禍害之衣": [
+  "23",
+  "Runemastered Havoc Raiment",
+  "Body_Armours"
+ ],
+ "符煉奧術之衣": [
+  "23",
+  "Runemastered Arcane Raiment",
+  "Body_Armours"
+ ],
+ "符煉鎖鍊鎖甲": [
+  "23",
+  "Runemastered Chain Mail",
+  "Body_Armours"
+ ],
+ "符煉盜賊護甲": [
+  "23",
+  "Runemastered Rogue Armour",
+  "Body_Armours"
+ ],
+ "符煉流浪者護甲": [
+  "23",
+  "Runemastered Vagabond Armour",
+  "Body_Armours"
+ ],
+ "符煉斗篷鎖甲": [
+  "23",
+  "Runemastered Cloaked Mail",
+  "Body_Armours"
+ ],
+ "符煉探索者護甲": [
+  "23",
+  "Runemastered Explorer Armour",
+  "Body_Armours"
+ ],
+ "符煉鱗片鎖甲": [
+  "23",
+  "Runemastered Scale Mail",
+  "Body_Armours"
+ ],
+ "符煉騎士護甲": [
+  "23",
+  "Runemastered Knight Armour",
+  "Body_Armours"
+ ],
+ "符煉先祖鎖甲": [
+  "23",
+  "Runemastered Ancestral Mail",
+  "Body_Armours"
+ ],
+ "符煉英雄護甲": [
+  "23",
+  "Runemastered Heroic Armour",
+  "Body_Armours"
+ ],
+ "符煉聖賢重鎧": [
+  "23",
+  "Runemastered Maji Platemail",
+  "Body_Armours"
+ ],
+ "符煉朝聖者法衣": [
+  "23",
+  "Runemastered Pilgrim Vestments",
+  "Body_Armours"
+ ],
+ "符煉鎖甲法衣": [
+  "23",
+  "Runemastered Mail Vestments",
+  "Body_Armours"
+ ],
+ "符煉薩滿披肩": [
+  "23",
+  "Runemastered Shaman Mantle",
+  "Body_Armours"
+ ],
+ "符煉鐵甲法衣": [
+  "23",
+  "Runemastered Ironclad Vestments",
+  "Body_Armours"
+ ],
+ "符煉獻祭披肩": [
+  "23",
+  "Runemastered Sacrificial Mantle",
+  "Body_Armours"
+ ],
+ "符煉教士法衣": [
+  "23",
+  "Runemastered Cleric Vestments",
+  "Body_Armours"
+ ],
+ "符煉潮汐先知披肩": [
+  "23",
+  "Runemastered Tideseer Mantle",
+  "Body_Armours"
+ ],
+ "符煉鍍金法衣": [
+  "23",
+  "Runemastered Gilded Vestments",
+  "Body_Armours"
+ ],
+ "符煉尊敬法衣": [
+  "23",
+  "Runemastered Revered Vestments",
+  "Body_Armours"
+ ],
+ "符煉烏鴉披肩": [
+  "23",
+  "Runemastered Corvus Mantle",
+  "Body_Armours"
+ ],
+ "符煉華貴環甲": [
+  "23",
+  "Runemastered Ornate Ringmail",
+  "Body_Armours"
+ ],
+ "符煉遠古鎖甲": [
+  "23",
+  "Runemastered Ancient Mail",
+  "Body_Armours"
+ ],
+ "符煉隱士裝束": [
+  "23",
+  "Runemastered Hermit Garb",
+  "Body_Armours"
+ ],
+ "符煉打蠟外衣": [
+  "23",
+  "Runemastered Waxed Jacket",
+  "Body_Armours"
+ ],
+ "符煉修士裝束": [
+  "23",
+  "Runemastered Marabout Garb",
+  "Body_Armours"
+ ],
+ "符煉旅人外衣": [
+  "23",
+  "Runemastered Wayfarer Jacket",
+  "Body_Armours"
+ ],
+ "符煉隱者裝束": [
+  "23",
+  "Runemastered Anchorite Garb",
+  "Body_Armours"
+ ],
+ "符煉投機者外衣": [
+  "23",
+  "Runemastered Scalpers Jacket",
+  "Body_Armours"
+ ],
+ "符煉制裁者外衣": [
+  "23",
+  "Runemastered Reckoner Jacket",
+  "Body_Armours"
+ ],
+ "符煉刺客裝束": [
+  "23",
+  "Runemastered Assassin Garb",
+  "Body_Armours"
+ ],
+ "符煉服裝": [
+  "23",
+  "Runemastered Garment",
+  "Body_Armours"
+ ],
+ "符煉宏偉華服": [
+  "23",
+  "Runemastered Grand Regalia",
+  "Body_Armours"
+ ],
+ "符煉獻祭法衣": [
+  "23",
+  "Runemastered Sacrificial Regalia",
+  "Body_Armours"
+ ],
+ "符煉野性標記": [
+  "23",
+  "Runemastered Primal Markings",
+  "Body_Armours"
+ ],
+ "符煉酋長胸甲": [
+  "23",
+  "Runemastered Chieftain Cuirass",
+  "Body_Armours"
+ ],
+ "符煉分層鎖甲": [
+  "23",
+  "Runemastered Lamellar Mail",
+  "Body_Armours"
+ ],
+ "符煉衛士護甲": [
+  "23",
+  "Runemastered Gladiator Armour",
+  "Body_Armours"
+ ],
+ "符煉苦行者裝束": [
+  "23",
+  "Runemastered Ascetic Garb",
+  "Body_Armours"
+ ],
+ "黃金纏鞋": [
+  "22",
+  "Golden Caligae",
+  "Boots"
+ ],
+ "粗糙脛甲": [
+  "22",
+  "Rough Greaves",
+  "Boots"
+ ],
+ "鐵鍛脛甲": [
+  "22",
+  "Iron Greaves",
+  "Boots"
+ ],
+ "青銅脛甲": [
+  "22",
+  "Bronze Greaves",
+  "Boots"
+ ],
+ "鑲邊脛甲": [
+  "22",
+  "Trimmed Greaves",
+  "Boots"
+ ],
+ "岩石脛甲": [
+  "22",
+  "Stone Greaves",
+  "Boots"
+ ],
+ "礁鋼脛甲": [
+  "22",
+  "Reefsteel Greaves",
+  "Boots"
+ ],
+ "豐碑脛甲": [
+  "22",
+  "Monument Greaves",
+  "Boots"
+ ],
+ "圖騰脛甲": [
+  "22",
+  "Totemic Greaves",
+  "Boots"
+ ],
+ "生皮長靴": [
+  "22",
+  "Rawhide Boots",
+  "Boots"
+ ],
+ "飾帶長靴": [
+  "22",
+  "Laced Boots",
+  "Boots"
+ ],
+ "浮雕長靴": [
+  "22",
+  "Embossed Boots",
+  "Boots"
+ ],
+ "鉚釘長靴": [
+  "22",
+  "Studded Boots",
+  "Boots"
+ ],
+ "蜥蜴鱗長靴": [
+  "22",
+  "Lizardscale Boots",
+  "Boots"
+ ],
+ "閃耀長靴": [
+  "22",
+  "Flared Boots",
+  "Boots"
+ ],
+ "皮甲長靴": [
+  "22",
+  "Leatherplate Boots",
+  "Boots"
+ ],
+ "刺繡長靴": [
+  "22",
+  "Embroidered Boots",
+  "Boots"
+ ],
+ "羽翼輕鞋": [
+  "22",
+  "Featherweight Boots",
+  "Boots"
+ ],
+ "乾草便鞋": [
+  "22",
+  "Straw Sandals",
+  "Boots"
+ ],
+ "裹腳便鞋": [
+  "22",
+  "Wrapped Sandals",
+  "Boots"
+ ],
+ "格子便鞋": [
+  "22",
+  "Lattice Sandals",
+  "Boots"
+ ],
+ "絲綢便鞋": [
+  "22",
+  "Silk Slippers",
+  "Boots"
+ ],
+ "羽毛便鞋": [
+  "22",
+  "Feathered Sandals",
+  "Boots"
+ ],
+ "亞麻便鞋": [
+  "22",
+  "Flax Sandals",
+  "Boots"
+ ],
+ "鑲釘便鞋": [
+  "22",
+  "Studded Sandals",
+  "Boots"
+ ],
+ "精美便鞋": [
+  "22",
+  "Elaborate Sandals",
+  "Boots"
+ ],
+ "鎖甲鎧靴": [
+  "22",
+  "Mail Sabatons",
+  "Boots"
+ ],
+ "加固鎧靴": [
+  "22",
+  "Braced Sabatons",
+  "Boots"
+ ],
+ "疊層鎧靴": [
+  "22",
+  "Stacked Sabatons",
+  "Boots"
+ ],
+ "遮蓋鎧靴": [
+  "22",
+  "Covered Sabatons",
+  "Boots"
+ ],
+ "易曲鎧靴": [
+  "22",
+  "Flexile Sabatons",
+  "Boots"
+ ],
+ "醒目鎧靴": [
+  "22",
+  "Bold Sabatons",
+  "Boots"
+ ],
+ "襯墊護腿": [
+  "22",
+  "Padded Leggings",
+  "Boots"
+ ],
+ "牢固護腿": [
+  "22",
+  "Secured Leggings",
+  "Boots"
+ ],
+ "堅皮護腿": [
+  "22",
+  "Pelt Leggings",
+  "Boots"
+ ],
+ "編織者護腿": [
+  "22",
+  "Weaver Leggings",
+  "Boots"
+ ],
+ "鍍金護腿": [
+  "22",
+  "Gilt Leggings",
+  "Boots"
+ ],
+ "虔誠護腿": [
+  "22",
+  "Pious Leggings",
+  "Boots"
+ ],
+ "遠古護腿": [
+  "22",
+  "Ancient Leggings",
+  "Boots"
+ ],
+ "磨損輕鞋": [
+  "22",
+  "Frayed Shoes",
+  "Boots"
+ ],
+ "縫紉輕鞋": [
+  "22",
+  "Threaded Shoes",
+  "Boots"
+ ],
+ "狩獵輕鞋": [
+  "22",
+  "Hunting Shoes",
+  "Boots"
+ ],
+ "鋼尖輕鞋": [
+  "22",
+  "Steelpoint Shoes",
+  "Boots"
+ ],
+ "絲絨輕鞋": [
+  "22",
+  "Velour Shoes",
+  "Boots"
+ ],
+ "片狀輕鞋": [
+  "22",
+  "Bladed Shoes",
+  "Boots"
+ ],
+ "宏偉腿甲": [
+  "22",
+  "Grand Cuisses",
+  "Boots"
+ ],
+ "黃金脛甲": [
+  "22",
+  "Golden Greaves",
+  "Boots"
+ ],
+ "鎧甲脛甲": [
+  "22",
+  "Plated Greaves",
+  "Boots"
+ ],
+ "獅心脛甲": [
+  "22",
+  "Lionheart Greaves",
+  "Boots"
+ ],
+ "優雅脛甲": [
+  "22",
+  "Elegant Greaves",
+  "Boots"
+ ],
+ "雕刻脛甲": [
+  "22",
+  "Carved Greaves",
+  "Boots"
+ ],
+ "綑綁長靴": [
+  "22",
+  "Bound Boots",
+  "Boots"
+ ],
+ "光滑長靴": [
+  "22",
+  "Sleek Boots",
+  "Boots"
+ ],
+ "鑲釘長靴": [
+  "22",
+  "Studded Boots",
+  "Boots"
+ ],
+ "蛇鱗長靴": [
+  "22",
+  "Serpentscale Boots",
+  "Boots"
+ ],
+ "飾帶便鞋": [
+  "22",
+  "Laced Sandals",
+  "Boots"
+ ],
+ "鐲子便鞋": [
+  "22",
+  "Bangled Sandals",
+  "Boots"
+ ],
+ "優雅便鞋": [
+  "22",
+  "Elegant Slippers",
+  "Boots"
+ ],
+ "沙丘行者便鞋": [
+  "22",
+  "Dunerunner Sandals",
+  "Boots"
+ ],
+ "軍旅鎧靴": [
+  "22",
+  "Soldiering Sabatons",
+  "Boots"
+ ],
+ "金刺繡鎧靴": [
+  "22",
+  "Goldwork Sabatons",
+  "Boots"
+ ],
+ "堅堡鎧靴": [
+  "22",
+  "Bastion Sabatons",
+  "Boots"
+ ],
+ "信徒護腿": [
+  "22",
+  "Adherent Leggings",
+  "Boots"
+ ],
+ "綑綁護腿": [
+  "22",
+  "Bound Leggings",
+  "Boots"
+ ],
+ "薩滿護腿": [
+  "22",
+  "Shamanistic Leggings",
+  "Boots"
+ ],
+ "旅行者輕鞋": [
+  "22",
+  "Wayfarer Shoes",
+  "Boots"
+ ],
+ "銀扣輕鞋": [
+  "22",
+  "Silverbuckled Shoes",
+  "Boots"
+ ],
+ "樹行者輕鞋": [
+  "22",
+  "Treerunner Shoes",
+  "Boots"
+ ],
+ "壁壘脛甲": [
+  "22",
+  "Bulwark Greaves",
+  "Boots"
+ ],
+ "華麗脛甲": [
+  "22",
+  "Ornate Greaves",
+  "Boots"
+ ],
+ "瓦爾脛甲": [
+  "22",
+  "Vaal Greaves",
+  "Boots"
+ ],
+ "塔薩里奧脛甲": [
+  "22",
+  "Tasalian Greaves",
+  "Boots"
+ ],
+ "繫帶長靴": [
+  "22",
+  "Cinched Boots",
+  "Boots"
+ ],
+ "騎兵長靴": [
+  "22",
+  "Cavalry Boots",
+  "Boots"
+ ],
+ "龍鱗長靴": [
+  "22",
+  "Dragonscale Boots",
+  "Boots"
+ ],
+ "龍膚長靴": [
+  "22",
+  "Drakeskin Boots",
+  "Boots"
+ ],
+ "綑綁便鞋": [
+  "22",
+  "Bound Sandals",
+  "Boots"
+ ],
+ "奢華便鞋": [
+  "22",
+  "Luxurious Slippers",
+  "Boots"
+ ],
+ "沙誓便鞋": [
+  "22",
+  "Sandsworn Sandals",
+  "Boots"
+ ],
+ "絲克瑪便鞋": [
+  "22",
+  "Sekhema Sandals",
+  "Boots"
+ ],
+ "老兵鎧靴": [
+  "22",
+  "Veteran Sabatons",
+  "Boots"
+ ],
+ "高貴鎧靴": [
+  "22",
+  "Noble Sabatons",
+  "Boots"
+ ],
+ "要塞鎧靴": [
+  "22",
+  "Fortress Sabatons",
+  "Boots"
+ ],
+ "烏鋼鎧靴": [
+  "22",
+  "Blacksteel Sabatons",
+  "Boots"
+ ],
+ "信仰護腿": [
+  "22",
+  "Faithful Leggings",
+  "Boots"
+ ],
+ "使徒護腿": [
+  "22",
+  "Apostle Leggings",
+  "Boots"
+ ],
+ "術士護腿": [
+  "22",
+  "Warlock Leggings",
+  "Boots"
+ ],
+ "隱祕護腿": [
+  "22",
+  "Cryptic Leggings",
+  "Boots"
+ ],
+ "漫遊者輕鞋": [
+  "22",
+  "Wanderer Shoes",
+  "Boots"
+ ],
+ "護符輕鞋": [
+  "22",
+  "Charmed Shoes",
+  "Boots"
+ ],
+ "速行輕鞋": [
+  "22",
+  "Quickslip Shoes",
+  "Boots"
+ ],
+ "捷足輕鞋": [
+  "22",
+  "Daggerfoot Shoes",
+  "Boots"
+ ],
+ "符鍛粗糙脛甲": [
+  "22",
+  "Runeforged Rough Greaves",
+  "Boots"
+ ],
+ "符鍛鐵鍛脛甲": [
+  "22",
+  "Runeforged Iron Greaves",
+  "Boots"
+ ],
+ "符鍛青銅脛甲": [
+  "22",
+  "Runeforged Bronze Greaves",
+  "Boots"
+ ],
+ "符鍛鑲邊脛甲": [
+  "22",
+  "Runeforged Trimmed Greaves",
+  "Boots"
+ ],
+ "符鍛岩石脛甲": [
+  "22",
+  "Runeforged Stone Greaves",
+  "Boots"
+ ],
+ "符鍛礁鋼脛甲": [
+  "22",
+  "Runeforged Reefsteel Greaves",
+  "Boots"
+ ],
+ "符鍛豐碑脛甲": [
+  "22",
+  "Runeforged Monument Greaves",
+  "Boots"
+ ],
+ "符鍛圖騰脛甲": [
+  "22",
+  "Runeforged Totemic Greaves",
+  "Boots"
+ ],
+ "符鍛生皮長靴": [
+  "22",
+  "Runeforged Rawhide Boots",
+  "Boots"
+ ],
+ "符鍛飾帶長靴": [
+  "22",
+  "Runeforged Laced Boots",
+  "Boots"
+ ],
+ "符鍛浮雕長靴": [
+  "22",
+  "Runeforged Embossed Boots",
+  "Boots"
+ ],
+ "符鍛鉚釘長靴": [
+  "22",
+  "Runeforged Studded Boots",
+  "Boots"
+ ],
+ "符鍛蜥蜴鱗長靴": [
+  "22",
+  "Runeforged Lizardscale Boots",
+  "Boots"
+ ],
+ "符鍛閃耀長靴": [
+  "22",
+  "Runeforged Flared Boots",
+  "Boots"
+ ],
+ "符鍛皮甲長靴": [
+  "22",
+  "Runeforged Leatherplate Boots",
+  "Boots"
+ ],
+ "符鍛刺繡長靴": [
+  "22",
+  "Runeforged Embroidered Boots",
+  "Boots"
+ ],
+ "符鍛乾草便鞋": [
+  "22",
+  "Runeforged Straw Sandals",
+  "Boots"
+ ],
+ "符鍛裹腳便鞋": [
+  "22",
+  "Runeforged Wrapped Sandals",
+  "Boots"
+ ],
+ "符鍛格子便鞋": [
+  "22",
+  "Runeforged Lattice Sandals",
+  "Boots"
+ ],
+ "符鍛絲綢便鞋": [
+  "22",
+  "Runeforged Silk Slippers",
+  "Boots"
+ ],
+ "符鍛羽毛便鞋": [
+  "22",
+  "Runeforged Feathered Sandals",
+  "Boots"
+ ],
+ "符鍛亞麻便鞋": [
+  "22",
+  "Runeforged Flax Sandals",
+  "Boots"
+ ],
+ "符鍛鑲釘便鞋": [
+  "22",
+  "Runeforged Studded Sandals",
+  "Boots"
+ ],
+ "符鍛精美便鞋": [
+  "22",
+  "Runeforged Elaborate Sandals",
+  "Boots"
+ ],
+ "符鍛鎖甲鎧靴": [
+  "22",
+  "Runeforged Mail Sabatons",
+  "Boots"
+ ],
+ "符鍛加固鎧靴": [
+  "22",
+  "Runeforged Braced Sabatons",
+  "Boots"
+ ],
+ "符鍛疊層鎧靴": [
+  "22",
+  "Runeforged Stacked Sabatons",
+  "Boots"
+ ],
+ "符鍛遮蓋鎧靴": [
+  "22",
+  "Runeforged Covered Sabatons",
+  "Boots"
+ ],
+ "符鍛易曲鎧靴": [
+  "22",
+  "Runeforged Flexile Sabatons",
+  "Boots"
+ ],
+ "符鍛醒目鎧靴": [
+  "22",
+  "Runeforged Bold Sabatons",
+  "Boots"
+ ],
+ "符鍛襯墊護腿": [
+  "22",
+  "Runeforged Padded Leggings",
+  "Boots"
+ ],
+ "符鍛牢固護腿": [
+  "22",
+  "Runeforged Secured Leggings",
+  "Boots"
+ ],
+ "符鍛堅皮護腿": [
+  "22",
+  "Runeforged Pelt Leggings",
+  "Boots"
+ ],
+ "符鍛編織者護腿": [
+  "22",
+  "Runeforged Weaver Leggings",
+  "Boots"
+ ],
+ "符鍛鍍金護腿": [
+  "22",
+  "Runeforged Gilt Leggings",
+  "Boots"
+ ],
+ "符鍛虔誠護腿": [
+  "22",
+  "Runeforged Pious Leggings",
+  "Boots"
+ ],
+ "符鍛磨損輕鞋": [
+  "22",
+  "Runeforged Frayed Shoes",
+  "Boots"
+ ],
+ "符鍛縫紉輕鞋": [
+  "22",
+  "Runeforged Threaded Shoes",
+  "Boots"
+ ],
+ "符鍛狩獵輕鞋": [
+  "22",
+  "Runeforged Hunting Shoes",
+  "Boots"
+ ],
+ "符鍛鋼尖輕鞋": [
+  "22",
+  "Runeforged Steelpoint Shoes",
+  "Boots"
+ ],
+ "符鍛絲絨輕鞋": [
+  "22",
+  "Runeforged Velour Shoes",
+  "Boots"
+ ],
+ "符鍛片狀輕鞋": [
+  "22",
+  "Runeforged Bladed Shoes",
+  "Boots"
+ ],
+ "符鍛優雅脛甲": [
+  "22",
+  "Runeforged Elegant Greaves",
+  "Boots"
+ ],
+ "符鍛雕刻脛甲": [
+  "22",
+  "Runeforged Carved Greaves",
+  "Boots"
+ ],
+ "符鍛鑲釘長靴": [
+  "22",
+  "Runeforged Studded Boots",
+  "Boots"
+ ],
+ "符鍛蛇鱗長靴": [
+  "22",
+  "Runeforged Serpentscale Boots",
+  "Boots"
+ ],
+ "符鍛優雅便鞋": [
+  "22",
+  "Runeforged Elegant Slippers",
+  "Boots"
+ ],
+ "符鍛沙丘行者便鞋": [
+  "22",
+  "Runeforged Dunerunner Sandals",
+  "Boots"
+ ],
+ "符鍛堅堡鎧靴": [
+  "22",
+  "Runeforged Bastion Sabatons",
+  "Boots"
+ ],
+ "符鍛薩滿護腿": [
+  "22",
+  "Runeforged Shamanistic Leggings",
+  "Boots"
+ ],
+ "符鍛樹行者輕鞋": [
+  "22",
+  "Runeforged Treerunner Shoes",
+  "Boots"
+ ],
+ "符鍛宏偉腿甲": [
+  "22",
+  "Runeforged Grand Cuisses",
+  "Boots"
+ ],
+ "符鍛壁壘脛甲": [
+  "22",
+  "Runeforged Bulwark Greaves",
+  "Boots"
+ ],
+ "符鍛華麗脛甲": [
+  "22",
+  "Runeforged Ornate Greaves",
+  "Boots"
+ ],
+ "符鍛瓦爾脛甲": [
+  "22",
+  "Runeforged Vaal Greaves",
+  "Boots"
+ ],
+ "符鍛塔薩里奧脛甲": [
+  "22",
+  "Runeforged Tasalian Greaves",
+  "Boots"
+ ],
+ "符鍛繫帶長靴": [
+  "22",
+  "Runeforged Cinched Boots",
+  "Boots"
+ ],
+ "符鍛騎兵長靴": [
+  "22",
+  "Runeforged Cavalry Boots",
+  "Boots"
+ ],
+ "符鍛龍鱗長靴": [
+  "22",
+  "Runeforged Dragonscale Boots",
+  "Boots"
+ ],
+ "符鍛龍膚長靴": [
+  "22",
+  "Runeforged Drakeskin Boots",
+  "Boots"
+ ],
+ "符鍛綑綁便鞋": [
+  "22",
+  "Runeforged Bound Sandals",
+  "Boots"
+ ],
+ "符鍛奢華便鞋": [
+  "22",
+  "Runeforged Luxurious Slippers",
+  "Boots"
+ ],
+ "符鍛沙誓便鞋": [
+  "22",
+  "Runeforged Sandsworn Sandals",
+  "Boots"
+ ],
+ "符鍛絲克瑪便鞋": [
+  "22",
+  "Runeforged Sekhema Sandals",
+  "Boots"
+ ],
+ "符鍛老兵鎧靴": [
+  "22",
+  "Runeforged Veteran Sabatons",
+  "Boots"
+ ],
+ "符鍛高貴鎧靴": [
+  "22",
+  "Runeforged Noble Sabatons",
+  "Boots"
+ ],
+ "符鍛要塞鎧靴": [
+  "22",
+  "Runeforged Fortress Sabatons",
+  "Boots"
+ ],
+ "符鍛烏鋼鎧靴": [
+  "22",
+  "Runeforged Blacksteel Sabatons",
+  "Boots"
+ ],
+ "符鍛信仰護腿": [
+  "22",
+  "Runeforged Faithful Leggings",
+  "Boots"
+ ],
+ "符鍛使徒護腿": [
+  "22",
+  "Runeforged Apostle Leggings",
+  "Boots"
+ ],
+ "符鍛術士護腿": [
+  "22",
+  "Runeforged Warlock Leggings",
+  "Boots"
+ ],
+ "符鍛隱祕護腿": [
+  "22",
+  "Runeforged Cryptic Leggings",
+  "Boots"
+ ],
+ "符鍛漫遊者輕鞋": [
+  "22",
+  "Runeforged Wanderer Shoes",
+  "Boots"
+ ],
+ "符鍛護符輕鞋": [
+  "22",
+  "Runeforged Charmed Shoes",
+  "Boots"
+ ],
+ "符鍛速行輕鞋": [
+  "22",
+  "Runeforged Quickslip Shoes",
+  "Boots"
+ ],
+ "符鍛捷足輕鞋": [
+  "22",
+  "Runeforged Daggerfoot Shoes",
+  "Boots"
+ ],
+ "符煉粗糙脛甲": [
+  "22",
+  "Runemastered Rough Greaves",
+  "Boots"
+ ],
+ "符煉鐵鍛脛甲": [
+  "22",
+  "Runemastered Iron Greaves",
+  "Boots"
+ ],
+ "符煉青銅脛甲": [
+  "22",
+  "Runemastered Bronze Greaves",
+  "Boots"
+ ],
+ "符煉鑲邊脛甲": [
+  "22",
+  "Runemastered Trimmed Greaves",
+  "Boots"
+ ],
+ "符煉岩石脛甲": [
+  "22",
+  "Runemastered Stone Greaves",
+  "Boots"
+ ],
+ "符煉飾帶長靴": [
+  "22",
+  "Runemastered Laced Boots",
+  "Boots"
+ ],
+ "符煉浮雕長靴": [
+  "22",
+  "Runemastered Embossed Boots",
+  "Boots"
+ ],
+ "符煉鉚釘長靴": [
+  "22",
+  "Runemastered Studded Boots",
+  "Boots"
+ ],
+ "符煉蜥蜴鱗長靴": [
+  "22",
+  "Runemastered Lizardscale Boots",
+  "Boots"
+ ],
+ "符煉繫帶長靴": [
+  "22",
+  "Runemastered Cinched Boots",
+  "Boots"
+ ],
+ "符煉乾草便鞋": [
+  "22",
+  "Runemastered Straw Sandals",
+  "Boots"
+ ],
+ "符煉裹腳便鞋": [
+  "22",
+  "Runemastered Wrapped Sandals",
+  "Boots"
+ ],
+ "符煉格子便鞋": [
+  "22",
+  "Runemastered Lattice Sandals",
+  "Boots"
+ ],
+ "符煉絲綢便鞋": [
+  "22",
+  "Runemastered Silk Slippers",
+  "Boots"
+ ],
+ "符煉羽毛便鞋": [
+  "22",
+  "Runemastered Feathered Sandals",
+  "Boots"
+ ],
+ "符煉鎖甲鎧靴": [
+  "22",
+  "Runemastered Mail Sabatons",
+  "Boots"
+ ],
+ "符煉加固鎧靴": [
+  "22",
+  "Runemastered Braced Sabatons",
+  "Boots"
+ ],
+ "符煉疊層鎧靴": [
+  "22",
+  "Runemastered Stacked Sabatons",
+  "Boots"
+ ],
+ "符煉遮蓋鎧靴": [
+  "22",
+  "Runemastered Covered Sabatons",
+  "Boots"
+ ],
+ "符煉牢固護腿": [
+  "22",
+  "Runemastered Secured Leggings",
+  "Boots"
+ ],
+ "符煉遠古護腿": [
+  "22",
+  "Runemastered Ancient Leggings",
+  "Boots"
+ ],
+ "符煉縫紉輕鞋": [
+  "22",
+  "Runemastered Threaded Shoes",
+  "Boots"
+ ],
+ "符煉狩獵輕鞋": [
+  "22",
+  "Runemastered Hunting Shoes",
+  "Boots"
+ ],
+ "符煉絲絨輕鞋": [
+  "22",
+  "Runemastered Velour Shoes",
+  "Boots"
+ ],
+ "符煉宏偉腿甲": [
+  "22",
+  "Runemastered Grand Cuisses",
+  "Boots"
+ ],
+ "符煉礁鋼脛甲": [
+  "22",
+  "Runemastered Reefsteel Greaves",
+  "Boots"
+ ],
+ "符煉豐碑脛甲": [
+  "22",
+  "Runemastered Monument Greaves",
+  "Boots"
+ ],
+ "符煉羽翼輕鞋": [
+  "22",
+  "Runemastered Featherweight Boots",
+  "Boots"
+ ],
+ "符煉醒目鎧靴": [
+  "22",
+  "Runemastered Bold Sabatons",
+  "Boots"
+ ],
+ "符煉磨損輕鞋": [
+  "22",
+  "Runemastered Frayed Shoes",
+  "Boots"
+ ],
+ "粗製弓": [
+  "24",
+  "Crude Bow",
+  "Bows"
+ ],
+ "短弓": [
+  "24",
+  "Shortbow",
+  "Bows"
+ ],
+ "守護者之弓": [
+  "24",
+  "Warden Bow",
+  "Bows"
+ ],
+ "反曲弓": [
+  "24",
+  "Recurve Bow",
+  "Bows"
+ ],
+ "合成弓": [
+  "24",
+  "Composite Bow",
+  "Bows"
+ ],
+ "雙弦弓": [
+  "24",
+  "Dualstring Bow",
+  "Bows"
+ ],
+ "教徒之弓": [
+  "24",
+  "Cultist Bow",
+  "Bows"
+ ],
+ "狂熱者之弓": [
+  "24",
+  "Zealot Bow",
+  "Bows"
+ ],
+ "砲火弓": [
+  "24",
+  "Artillery Bow",
+  "Bows"
+ ],
+ "部落弓": [
+  "24",
+  "Tribal Bow",
+  "Bows"
+ ],
+ "巨弓": [
+  "24",
+  "Double Limb Bow",
+  "Bows"
+ ],
+ "雙肢弓": [
+  "24",
+  "Greatbow",
+  "Bows"
+ ],
+ "重弓": [
+  "24",
+  "Heavy Bow",
+  "Bows"
+ ],
+ "蛇木短弓": [
+  "24",
+  "Snakewood Shortbow",
+  "Bows"
+ ],
+ "保衛者之弓": [
+  "24",
+  "Protector Bow",
+  "Bows"
+ ],
+ "騎士之弓": [
+  "24",
+  "Rider Bow",
+  "Bows"
+ ],
+ "雙生之弓": [
+  "24",
+  "Twin Bow",
+  "Bows"
+ ],
+ "信徒之弓": [
+  "24",
+  "Adherent Bow",
+  "Bows"
+ ],
+ "好戰者之弓": [
+  "24",
+  "Militant Bow",
+  "Bows"
+ ],
+ "符鍛粗製弓": [
+  "24",
+  "Runeforged Crude Bow",
+  "Bows"
+ ],
+ "符鍛短弓": [
+  "24",
+  "Runeforged Shortbow",
+  "Bows"
+ ],
+ "符鍛守護者之弓": [
+  "24",
+  "Runeforged Warden Bow",
+  "Bows"
+ ],
+ "符鍛反曲弓": [
+  "24",
+  "Runeforged Recurve Bow",
+  "Bows"
+ ],
+ "符鍛合成弓": [
+  "24",
+  "Runeforged Composite Bow",
+  "Bows"
+ ],
+ "符鍛雙弦弓": [
+  "24",
+  "Runeforged Dualstring Bow",
+  "Bows"
+ ],
+ "符鍛狂熱者之弓": [
+  "24",
+  "Runeforged Zealot Bow",
+  "Bows"
+ ],
+ "鐵木短弓": [
+  "24",
+  "Ironwood Shortbow",
+  "Bows"
+ ],
+ "騎兵之弓": [
+  "24",
+  "Cavalry Bow",
+  "Bows"
+ ],
+ "防衛者之弓": [
+  "24",
+  "Guardian Bow",
+  "Bows"
+ ],
+ "雙子之弓": [
+  "24",
+  "Gemini Bow",
+  "Bows"
+ ],
+ "盲信之弓": [
+  "24",
+  "Fanatic Bow",
+  "Bows"
+ ],
+ "狂戰者之弓": [
+  "24",
+  "Warmonger Bow",
+  "Bows"
+ ],
+ "毀滅者之弓": [
+  "24",
+  "Obliterator Bow",
+  "Bows"
+ ],
+ "酋長長弓": [
+  "24",
+  "Chieftain Bow",
+  "Bows"
+ ],
+ "戰弓": [
+  "24",
+  "Warbow",
+  "Bows"
+ ],
+ "赤木之弓": [
+  "24",
+  "Heartwood Shortbow",
+  "Bows"
+ ],
+ "皮革輕盾": [
+  "22",
+  "Leather Buckler",
+  "Bucklers"
+ ],
+ "木頭輕盾": [
+  "22",
+  "Wooden Buckler",
+  "Bucklers"
+ ],
+ "鋼板輕盾": [
+  "22",
+  "Plated Buckler",
+  "Bucklers"
+ ],
+ "鍛鐵輕盾": [
+  "22",
+  "Iron Buckler",
+  "Bucklers"
+ ],
+ "脊狀輕盾": [
+  "22",
+  "Ridged Buckler",
+  "Bucklers"
+ ],
+ "尖刺輕盾": [
+  "22",
+  "Spiked Buckler",
+  "Bucklers"
+ ],
+ "環紋輕盾": [
+  "22",
+  "Ringed Buckler",
+  "Bucklers"
+ ],
+ "刃緣輕盾": [
+  "22",
+  "Edged Buckler",
+  "Bucklers"
+ ],
+ "層壓輕盾": [
+  "22",
+  "Laminate Buckler",
+  "Bucklers"
+ ],
+ "珍珠輕盾": [
+  "22",
+  "Pearl Buckler",
+  "Bucklers"
+ ],
+ "華麗輕盾": [
+  "22",
+  "Ornate Buckler",
+  "Bucklers"
+ ],
+ "排列輕盾": [
+  "22",
+  "Array Buckler",
+  "Bucklers"
+ ],
+ "神禦輕盾": [
+  "22",
+  "Aegis Buckler",
+  "Bucklers"
+ ],
+ "橡木輕盾": [
+  "22",
+  "Oak Buckler",
+  "Bucklers"
+ ],
+ "彩繪輕盾": [
+  "22",
+  "Painted Buckler",
+  "Bucklers"
+ ],
+ "盤繞輕盾": [
+  "22",
+  "Coiled Buckler",
+  "Bucklers"
+ ],
+ "尖衛輕盾": [
+  "22",
+  "Spikeward Buckler",
+  "Bucklers"
+ ],
+ "響聲輕盾": [
+  "22",
+  "Jingling Buckler",
+  "Bucklers"
+ ],
+ "刃衛輕盾": [
+  "22",
+  "Bladeguard Buckler",
+  "Bucklers"
+ ],
+ "挑腸輕盾": [
+  "22",
+  "Gutspike Buckler",
+  "Bucklers"
+ ],
+ "遠古輕盾": [
+  "22",
+  "Ancient Buckler",
+  "Bucklers"
+ ],
+ "沙漠輕盾": [
+  "22",
+  "Desert Buckler",
+  "Bucklers"
+ ],
+ "符鍛皮革輕盾": [
+  "22",
+  "Runeforged Leather Buckler",
+  "Bucklers"
+ ],
+ "符鍛木頭輕盾": [
+  "22",
+  "Runeforged Wooden Buckler",
+  "Bucklers"
+ ],
+ "符鍛鋼板輕盾": [
+  "22",
+  "Runeforged Plated Buckler",
+  "Bucklers"
+ ],
+ "符鍛鍛鐵輕盾": [
+  "22",
+  "Runeforged Iron Buckler",
+  "Bucklers"
+ ],
+ "符鍛脊狀輕盾": [
+  "22",
+  "Runeforged Ridged Buckler",
+  "Bucklers"
+ ],
+ "符鍛尖刺輕盾": [
+  "22",
+  "Runeforged Spiked Buckler",
+  "Bucklers"
+ ],
+ "符鍛環紋輕盾": [
+  "22",
+  "Runeforged Ringed Buckler",
+  "Bucklers"
+ ],
+ "符鍛刃緣輕盾": [
+  "22",
+  "Runeforged Edged Buckler",
+  "Bucklers"
+ ],
+ "符鍛層壓輕盾": [
+  "22",
+  "Runeforged Laminate Buckler",
+  "Bucklers"
+ ],
+ "符鍛珍珠輕盾": [
+  "22",
+  "Runeforged Pearl Buckler",
+  "Bucklers"
+ ],
+ "符鍛華麗輕盾": [
+  "22",
+  "Runeforged Ornate Buckler",
+  "Bucklers"
+ ],
+ "符鍛排列輕盾": [
+  "22",
+  "Runeforged Array Buckler",
+  "Bucklers"
+ ],
+ "符鍛神禦輕盾": [
+  "22",
+  "Runeforged Aegis Buckler",
+  "Bucklers"
+ ],
+ "符鍛尖衛輕盾": [
+  "22",
+  "Runeforged Spikeward Buckler",
+  "Bucklers"
+ ],
+ "符鍛響聲輕盾": [
+  "22",
+  "Runeforged Jingling Buckler",
+  "Bucklers"
+ ],
+ "符鍛刃衛輕盾": [
+  "22",
+  "Runeforged Bladeguard Buckler",
+  "Bucklers"
+ ],
+ "符鍛挑腸輕盾": [
+  "22",
+  "Runeforged Gutspike Buckler",
+  "Bucklers"
+ ],
+ "符鍛遠古輕盾": [
+  "22",
+  "Runeforged Ancient Buckler",
+  "Bucklers"
+ ],
+ "符鍛沙漠輕盾": [
+  "22",
+  "Runeforged Desert Buckler",
+  "Bucklers"
+ ],
+ "符煉皮革輕盾": [
+  "22",
+  "Runemastered Leather Buckler",
+  "Bucklers"
+ ],
+ "符煉木頭輕盾": [
+  "22",
+  "Runemastered Wooden Buckler",
+  "Bucklers"
+ ],
+ "符煉鋼板輕盾": [
+  "22",
+  "Runemastered Plated Buckler",
+  "Bucklers"
+ ],
+ "符煉鍛鐵輕盾": [
+  "22",
+  "Runemastered Iron Buckler",
+  "Bucklers"
+ ],
+ "符煉脊狀輕盾": [
+  "22",
+  "Runemastered Ridged Buckler",
+  "Bucklers"
+ ],
+ "符煉尖刺輕盾": [
+  "22",
+  "Runemastered Spiked Buckler",
+  "Bucklers"
+ ],
+ "符煉華麗輕盾": [
+  "22",
+  "Runemastered Ornate Buckler",
+  "Bucklers"
+ ],
+ "符煉排列輕盾": [
+  "22",
+  "Runemastered Array Buckler",
+  "Bucklers"
+ ],
+ "符煉層壓輕盾": [
+  "22",
+  "Runemastered Laminate Buckler",
+  "Bucklers"
+ ],
+ "解凍護符": [
+  "11",
+  "Thawing Charm",
+  "Charms"
+ ],
+ "止血護符": [
+  "11",
+  "Staunching Charm",
+  "Charms"
+ ],
+ "解毒護符": [
+  "11",
+  "Antidote Charm",
+  "Charms"
+ ],
+ "滅火護符": [
+  "11",
+  "Dousing Charm",
+  "Charms"
+ ],
+ "接地護符": [
+  "11",
+  "Grounding Charm",
+  "Charms"
+ ],
+ "岩石護符": [
+  "11",
+  "Stone Charm",
+  "Charms"
+ ],
+ "白銀護符": [
+  "11",
+  "Silver Charm",
+  "Charms"
+ ],
+ "紅玉護符": [
+  "11",
+  "Ruby Charm",
+  "Charms"
+ ],
+ "藍玉護符": [
+  "11",
+  "Sapphire Charm",
+  "Charms"
+ ],
+ "黃玉護符": [
+  "11",
+  "Topaz Charm",
+  "Charms"
+ ],
+ "紫晶護符": [
+  "11",
+  "Amethyst Charm",
+  "Charms"
+ ],
+ "黃金護符": [
+  "11",
+  "Golden Charm",
+  "Charms"
+ ],
+ "淨化護符": [
+  "11",
+  "Cleansing Charm",
+  "Charms"
+ ],
+ "簡陋爪": [
+  "22",
+  "Crude Claw",
+  "Claws"
+ ],
+ "皮克特爪": [
+  "22",
+  "Pict Claw",
+  "Claws"
+ ],
+ "狼骨爪": [
+  "22",
+  "Wolfbone Claw",
+  "Claws"
+ ],
+ "叉狀爪": [
+  "22",
+  "Forked Claw",
+  "Claws"
+ ],
+ "華麗爪": [
+  "22",
+  "Plated Claw",
+  "Claws"
+ ],
+ "鋒利爪": [
+  "22",
+  "Edged Claw",
+  "Claws"
+ ],
+ "弧形爪": [
+  "22",
+  "Arced Claw",
+  "Claws"
+ ],
+ "鉤爪": [
+  "22",
+  "Hooked Claw",
+  "Claws"
+ ],
+ "剃刀玻璃爪": [
+  "22",
+  "Razorglass Claw",
+  "Claws"
+ ],
+ "鯊顎爪": [
+  "22",
+  "Sharktooth Claw",
+  "Claws"
+ ],
+ "裝甲爪": [
+  "22",
+  "Armoured Claw",
+  "Claws"
+ ],
+ "穿刺爪": [
+  "22",
+  "Piercing Claw",
+  "Claws"
+ ],
+ "猛禽爪": [
+  "22",
+  "Talon Claw",
+  "Claws"
+ ],
+ "家徽紋章盾": [
+  "23",
+  "Blazon Crest Shield",
+  "Crest_Shields"
+ ],
+ "符印紋章盾": [
+  "23",
+  "Sigil Crest Shield",
+  "Crest_Shields"
+ ],
+ "徽印紋章盾": [
+  "23",
+  "Emblem Crest Shield",
+  "Crest_Shields"
+ ],
+ "響聲紋章盾": [
+  "23",
+  "Jingling Crest Shield",
+  "Crest_Shields"
+ ],
+ "宗派紋章盾": [
+  "23",
+  "Sectarian Crest Shield",
+  "Crest_Shields"
+ ],
+ "預兆紋章盾": [
+  "23",
+  "Omen Crest Shield",
+  "Crest_Shields"
+ ],
+ "剛愎紋章盾": [
+  "23",
+  "Wayward Crest Shield",
+  "Crest_Shields"
+ ],
+ "先知紋章盾": [
+  "23",
+  "Seer Crest Shield",
+  "Crest_Shields"
+ ],
+ "堅忍紋章盾": [
+  "23",
+  "Stoic Crest Shield",
+  "Crest_Shields"
+ ],
+ "蒼天紋章盾": [
+  "23",
+  "Empyreal Crest Shield",
+  "Crest_Shields"
+ ],
+ "神化紋章盾": [
+  "23",
+  "Deified Crest Shield",
+  "Crest_Shields"
+ ],
+ "彩繪紋章盾": [
+  "23",
+  "Painted Crest Shield",
+  "Crest_Shields"
+ ],
+ "紋刻紋章盾": [
+  "23",
+  "Engraved Crest Shield",
+  "Crest_Shields"
+ ],
+ "遠見紋章盾": [
+  "23",
+  "Descry Crest Shield",
+  "Crest_Shields"
+ ],
+ "部下紋章盾": [
+  "23",
+  "Dekharan Crest Shield",
+  "Crest_Shields"
+ ],
+ "四分紋章盾": [
+  "23",
+  "Quartered Crest Shield",
+  "Crest_Shields"
+ ],
+ "怒視紋章盾": [
+  "23",
+  "Glowering Crest Shield",
+  "Crest_Shields"
+ ],
+ "錯綜紋章盾": [
+  "23",
+  "Intricate Crest Shield",
+  "Crest_Shields"
+ ],
+ "絲克瑪紋章盾": [
+  "23",
+  "Sekheman Crest Shield",
+  "Crest_Shields"
+ ],
+ "瓦爾紋章盾": [
+  "23",
+  "Vaal Crest Shield",
+  "Crest_Shields"
+ ],
+ "烏鋼紋章盾": [
+  "23",
+  "Blacksteel Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛家徽紋章盾": [
+  "23",
+  "Runeforged Blazon Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛符印紋章盾": [
+  "23",
+  "Runeforged Sigil Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛徽印紋章盾": [
+  "23",
+  "Runeforged Emblem Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛響聲紋章盾": [
+  "23",
+  "Runeforged Jingling Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛宗派紋章盾": [
+  "23",
+  "Runeforged Sectarian Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛預兆紋章盾": [
+  "23",
+  "Runeforged Omen Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛剛愎紋章盾": [
+  "23",
+  "Runeforged Wayward Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛先知紋章盾": [
+  "23",
+  "Runeforged Seer Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛堅忍紋章盾": [
+  "23",
+  "Runeforged Stoic Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛蒼天紋章盾": [
+  "23",
+  "Runeforged Empyreal Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛神化紋章盾": [
+  "23",
+  "Runeforged Deified Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛部下紋章盾": [
+  "23",
+  "Runeforged Dekharan Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛四分紋章盾": [
+  "23",
+  "Runeforged Quartered Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛怒視紋章盾": [
+  "23",
+  "Runeforged Glowering Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛錯綜紋章盾": [
+  "23",
+  "Runeforged Intricate Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛絲克瑪紋章盾": [
+  "23",
+  "Runeforged Sekheman Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛瓦爾紋章盾": [
+  "23",
+  "Runeforged Vaal Crest Shield",
+  "Crest_Shields"
+ ],
+ "符鍛烏鋼紋章盾": [
+  "23",
+  "Runeforged Blacksteel Crest Shield",
+  "Crest_Shields"
+ ],
+ "符煉家徽紋章盾": [
+  "23",
+  "Runemastered Blazon Crest Shield",
+  "Crest_Shields"
+ ],
+ "符煉符印紋章盾": [
+  "23",
+  "Runemastered Sigil Crest Shield",
+  "Crest_Shields"
+ ],
+ "符煉徽印紋章盾": [
+  "23",
+  "Runemastered Emblem Crest Shield",
+  "Crest_Shields"
+ ],
+ "符煉響聲紋章盾": [
+  "23",
+  "Runemastered Jingling Crest Shield",
+  "Crest_Shields"
+ ],
+ "符煉預兆紋章盾": [
+  "23",
+  "Runemastered Omen Crest Shield",
+  "Crest_Shields"
+ ],
+ "符煉錯綜紋章盾": [
+  "23",
+  "Runemastered Intricate Crest Shield",
+  "Crest_Shields"
+ ],
+ "符煉神化紋章盾": [
+  "23",
+  "Runemastered Deified Crest Shield",
+  "Crest_Shields"
+ ],
+ "臨時十字弓": [
+  "24",
+  "Makeshift Crossbow",
+  "Crossbows"
+ ],
+ "緊繃十字弓": [
+  "24",
+  "Taut Crossbow",
+  "Crossbows"
+ ],
+ "堅固十字弓": [
+  "24",
+  "Sturdy Crossbow",
+  "Crossbows"
+ ],
+ "亮漆十字弓": [
+  "24",
+  "Varnished Crossbow",
+  "Crossbows"
+ ],
+ "雙生十字弓": [
+  "24",
+  "Dyad Crossbow",
+  "Crossbows"
+ ],
+ "合金十字弓": [
+  "24",
+  "Alloy Crossbow",
+  "Crossbows"
+ ],
+ "轟擊十字弓": [
+  "24",
+  "Bombard Crossbow",
+  "Crossbows"
+ ],
+ "絕命十字弓": [
+  "24",
+  "Construct Crossbow",
+  "Crossbows"
+ ],
+ "黑火十字弓": [
+  "24",
+  "Blackfire Crossbow",
+  "Crossbows"
+ ],
+ "穿刺十字弓": [
+  "24",
+  "Piercing Crossbow",
+  "Crossbows"
+ ],
+ "笨重十字弓": [
+  "24",
+  "Cumbrous Crossbow",
+  "Crossbows"
+ ],
+ "精巧十字弓": [
+  "24",
+  "Dedalian Crossbow",
+  "Crossbows"
+ ],
+ "秘傳十字弓": [
+  "24",
+  "Esoteric Crossbow",
+  "Crossbows"
+ ],
+ "強健十字弓": [
+  "24",
+  "Robust Crossbow",
+  "Crossbows"
+ ],
+ "彩繪十字弓": [
+  "24",
+  "Painted Crossbow",
+  "Crossbows"
+ ],
+ "成雙十字弓": [
+  "24",
+  "Twin Crossbow",
+  "Crossbows"
+ ],
+ "砲擊十字弓": [
+  "24",
+  "Cannonade Crossbow",
+  "Crossbows"
+ ],
+ "無情十字弓": [
+  "24",
+  "Bleak Crossbow",
+  "Crossbows"
+ ],
+ "符鍛臨時十字弓": [
+  "24",
+  "Runeforged Makeshift Crossbow",
+  "Crossbows"
+ ],
+ "符鍛緊繃十字弓": [
+  "24",
+  "Runeforged Tense Crossbow",
+  "Crossbows"
+ ],
+ "符煉緊繃十字弓": [
+  "24",
+  "Runemastered Tense Crossbow",
+  "Crossbows"
+ ],
+ "符鍛堅固十字弓": [
+  "24",
+  "Runeforged Sturdy Crossbow",
+  "Crossbows"
+ ],
+ "符鍛雙生十字弓": [
+  "24",
+  "Runeforged Dyad Crossbow",
+  "Crossbows"
+ ],
+ "符煉雙生十字弓": [
+  "24",
+  "Runemastered Dyad Crossbow",
+  "Crossbows"
+ ],
+ "符鍛轟擊十字弓": [
+  "24",
+  "Runeforged Bombard Crossbow",
+  "Crossbows"
+ ],
+ "符鍛穿刺十字弓": [
+  "24",
+  "Runeforged Piercing Crossbow",
+  "Crossbows"
+ ],
+ "牢固十字弓": [
+  "24",
+  "Stout Crossbow",
+  "Crossbows"
+ ],
+ "紋刻十字弓": [
+  "24",
+  "Engraved Crossbow",
+  "Crossbows"
+ ],
+ "屈曲十字弓": [
+  "24",
+  "Flexed Crossbow",
+  "Crossbows"
+ ],
+ "雙子十字弓": [
+  "24",
+  "Gemini Crossbow",
+  "Crossbows"
+ ],
+ "錯綜十字弓": [
+  "24",
+  "Intricate Crossbow",
+  "Crossbows"
+ ],
+ "攻城十字弓": [
+  "24",
+  "Siege Crossbow",
+  "Crossbows"
+ ],
+ "蒼涼十字弓": [
+  "24",
+  "Desolate Crossbow",
+  "Crossbows"
+ ],
+ "煉獄十字弓": [
+  "24",
+  "Infernal Crossbow",
+  "Crossbows"
+ ],
+ "優雅十字弓": [
+  "24",
+  "Elegant Crossbow",
+  "Crossbows"
+ ],
+ "奢華十字弓": [
+  "24",
+  "Extravagant Crossbow",
+  "Crossbows"
+ ],
+ "特拉特斯巨砲": [
+  "24",
+  "Trarthan Cannon",
+  "Crossbows"
+ ],
+ "徵召樂器": [
+  "24",
+  "Conscripted Instrument",
+  "Crossbows"
+ ],
+ "虛空刀刃": [
+  "13",
+  "Ethereal Blade",
+  "Daggers"
+ ],
+ "玻璃利片": [
+  "13",
+  "Glass Shank",
+  "Daggers"
+ ],
+ "巫婆小刀": [
+  "13",
+  "Crone Knife",
+  "Daggers"
+ ],
+ "簡易匕首": [
+  "13",
+  "Simple Dagger",
+  "Daggers"
+ ],
+ "剝皮刀": [
+  "13",
+  "Skinning Knife",
+  "Daggers"
+ ],
+ "月之匕首": [
+  "13",
+  "Moon Dagger",
+  "Daggers"
+ ],
+ "紋刻小刀": [
+  "13",
+  "Engraved Knife",
+  "Daggers"
+ ],
+ "黑曜石匕首": [
+  "13",
+  "Obsidian Dagger",
+  "Daggers"
+ ],
+ "出血匕首": [
+  "13",
+  "Bloodletting Dagger",
+  "Daggers"
+ ],
+ "鎖甲破壞者": [
+  "13",
+  "Mail Breaker",
+  "Daggers"
+ ],
+ "幻影曲刃": [
+  "13",
+  "Phantom Kris",
+  "Daggers"
+ ],
+ "格擋匕首": [
+  "13",
+  "Parrying Dagger",
+  "Daggers"
+ ],
+ "充能短劍": [
+  "13",
+  "Charged Dirk",
+  "Daggers"
+ ],
+ "五指短劍": [
+  "13",
+  "Cinquedea",
+  "Daggers"
+ ],
+ "詛咒之刃": [
+  "24",
+  "Cursed Blade",
+  "Two_Hand_Swords"
+ ],
+ "砥鋒匕首": [
+  "13",
+  "Honed Dagger",
+  "Daggers"
+ ],
+ "新月匕首": [
+  "13",
+  "Crescent Dagger",
+  "Daggers"
+ ],
+ "華麗獵刀": [
+  "13",
+  "Ornate Knife",
+  "Daggers"
+ ],
+ "午夜短劍": [
+  "13",
+  "Midnight Dirk",
+  "Daggers"
+ ],
+ "儀式匕首": [
+  "13",
+  "Ritual Dagger",
+  "Daggers"
+ ],
+ "穿甲匕首": [
+  "13",
+  "Plate Piercer",
+  "Daggers"
+ ],
+ "靈體曲刃": [
+  "13",
+  "Spectral Kris",
+  "Daggers"
+ ],
+ "風暴匕首": [
+  "13",
+  "Storm Dagger",
+  "Daggers"
+ ],
+ "羽翼匕首": [
+  "13",
+  "Winged Dagger",
+  "Daggers"
+ ],
+ "符鍛玻璃利片": [
+  "13",
+  "Runeforged Glass Shank",
+  "Daggers"
+ ],
+ "符鍛巫婆小刀": [
+  "13",
+  "Runeforged Crone Knife",
+  "Daggers"
+ ],
+ "符鍛出血匕首": [
+  "13",
+  "Runeforged Bloodletting Dagger",
+  "Daggers"
+ ],
+ "分裂鏈錘": [
+  "23",
+  "Splintered Flail",
+  "Flails"
+ ],
+ "鎖鏈鏈錘": [
+  "23",
+  "Chain Flail",
+  "Flails"
+ ],
+ "神聖鏈錘": [
+  "23",
+  "Holy Flail",
+  "Flails"
+ ],
+ "鋼鐵鏈錘": [
+  "23",
+  "Iron Flail",
+  "Flails"
+ ],
+ "雙生鏈錘": [
+  "23",
+  "Twin Flail",
+  "Flails"
+ ],
+ "纖細鏈錘": [
+  "23",
+  "Slender Flail",
+  "Flails"
+ ],
+ "岩石鏈錘": [
+  "23",
+  "Stone Flail",
+  "Flails"
+ ],
+ "圓環鏈錘": [
+  "23",
+  "Ring Flail",
+  "Flails"
+ ],
+ "警惕鏈錘": [
+  "23",
+  "Guarded Flail",
+  "Flails"
+ ],
+ "冰錐鏈錘": [
+  "23",
+  "Icicle Flail",
+  "Flails"
+ ],
+ "撕裂鏈錘": [
+  "23",
+  "Tearing Flail",
+  "Flails"
+ ],
+ "大型鏈錘": [
+  "23",
+  "Great Flail",
+  "Flails"
+ ],
+ "深淵鏈錘": [
+  "23",
+  "Abyssal Flail",
+  "Flails"
+ ],
+ "枝條法器": [
+  "23",
+  "Twig Focus",
+  "Foci"
+ ],
+ "編織法器": [
+  "23",
+  "Woven Focus",
+  "Foci"
+ ],
+ "靈鹿法器": [
+  "23",
+  "Antler Focus",
+  "Foci"
+ ],
+ "紋刻法器": [
+  "23",
+  "Engraved Focus",
+  "Foci"
+ ],
+ "音調法器": [
+  "23",
+  "Tonal Focus",
+  "Foci"
+ ],
+ "水晶法器": [
+  "23",
+  "Crystal Focus",
+  "Foci"
+ ],
+ "巫毒法器": [
+  "23",
+  "Voodoo Focus",
+  "Foci"
+ ],
+ "羽飾法器": [
+  "23",
+  "Plumed Focus",
+  "Foci"
+ ],
+ "符文法器": [
+  "23",
+  "Runed Focus",
+  "Foci"
+ ],
+ "螺旋法器": [
+  "23",
+  "Whorl Focus",
+  "Foci"
+ ],
+ "調和法器": [
+  "23",
+  "Attuned Focus",
+  "Foci"
+ ],
+ "輝耀法器": [
+  "23",
+  "Radiant Focus",
+  "Foci"
+ ],
+ "神諭法器": [
+  "23",
+  "Oracular Focus",
+  "Foci"
+ ],
+ "花環法器": [
+  "23",
+  "Wreath Focus",
+  "Foci"
+ ],
+ "鹿角法器": [
+  "23",
+  "Staghorn Focus",
+  "Foci"
+ ],
+ "響聲法器": [
+  "23",
+  "Jingling Focus",
+  "Foci"
+ ],
+ "陣列法器": [
+  "23",
+  "Arrayed Focus",
+  "Foci"
+ ],
+ "教徒法器": [
+  "23",
+  "Cultist Focus",
+  "Foci"
+ ],
+ "聖潔法器": [
+  "23",
+  "Hallowed Focus",
+  "Foci"
+ ],
+ "德魯伊法器": [
+  "23",
+  "Druidic Focus",
+  "Foci"
+ ],
+ "地脈法器": [
+  "23",
+  "Leyline Focus",
+  "Foci"
+ ],
+ "神聖法器": [
+  "23",
+  "Sacred Focus",
+  "Foci"
+ ],
+ "塔薩里奧法器": [
+  "23",
+  "Tasalian Focus",
+  "Foci"
+ ],
+ "符鍛枝條法器": [
+  "23",
+  "Runeforged Twig Focus",
+  "Foci"
+ ],
+ "符鍛編織法器": [
+  "23",
+  "Runeforged Woven Focus",
+  "Foci"
+ ],
+ "符鍛靈鹿法器": [
+  "23",
+  "Runeforged Antler Focus",
+  "Foci"
+ ],
+ "符鍛紋刻法器": [
+  "23",
+  "Runeforged Engraved Focus",
+  "Foci"
+ ],
+ "符鍛音調法器": [
+  "23",
+  "Runeforged Tonal Focus",
+  "Foci"
+ ],
+ "符鍛水晶法器": [
+  "23",
+  "Runeforged Crystal Focus",
+  "Foci"
+ ],
+ "符鍛巫毒法器": [
+  "23",
+  "Runeforged Voodoo Focus",
+  "Foci"
+ ],
+ "符鍛羽飾法器": [
+  "23",
+  "Runeforged Plumed Focus",
+  "Foci"
+ ],
+ "符鍛符文法器": [
+  "23",
+  "Runeforged Runed Focus",
+  "Foci"
+ ],
+ "符鍛螺旋法器": [
+  "23",
+  "Runeforged Whorl Focus",
+  "Foci"
+ ],
+ "符鍛高雅法器": [
+  "23",
+  "Runeforged Elegant Focus",
+  "Foci"
+ ],
+ "符鍛調和法器": [
+  "23",
+  "Runeforged Attuned Focus",
+  "Foci"
+ ],
+ "符鍛瑪格思法器": [
+  "23",
+  "Runeforged Magus Focus",
+  "Foci"
+ ],
+ "符鍛陣列法器": [
+  "23",
+  "Runeforged Arrayed Focus",
+  "Foci"
+ ],
+ "符鍛教徒法器": [
+  "23",
+  "Runeforged Cultist Focus",
+  "Foci"
+ ],
+ "符鍛聖潔法器": [
+  "23",
+  "Runeforged Hallowed Focus",
+  "Foci"
+ ],
+ "符鍛德魯伊法器": [
+  "23",
+  "Runeforged Druidic Focus",
+  "Foci"
+ ],
+ "符鍛地脈法器": [
+  "23",
+  "Runeforged Leyline Focus",
+  "Foci"
+ ],
+ "符鍛神聖法器": [
+  "23",
+  "Runeforged Sacred Focus",
+  "Foci"
+ ],
+ "符鍛塔薩里奧法器": [
+  "23",
+  "Runeforged Tasalian Focus",
+  "Foci"
+ ],
+ "符煉枝條法器": [
+  "23",
+  "Runemastered Twig Focus",
+  "Foci"
+ ],
+ "符煉編織法器": [
+  "23",
+  "Runemastered Woven Focus",
+  "Foci"
+ ],
+ "符煉靈鹿法器": [
+  "23",
+  "Runemastered Antler Focus",
+  "Foci"
+ ],
+ "符煉紋刻法器": [
+  "23",
+  "Runemastered Engraved Focus",
+  "Foci"
+ ],
+ "符煉音調法器": [
+  "23",
+  "Runemastered Tonal Focus",
+  "Foci"
+ ],
+ "符煉水晶法器": [
+  "23",
+  "Runemastered Crystal Focus",
+  "Foci"
+ ],
+ "符煉巫毒法器": [
+  "23",
+  "Runemastered Voodoo Focus",
+  "Foci"
+ ],
+ "符煉羽飾法器": [
+  "23",
+  "Runemastered Plumed Focus",
+  "Foci"
+ ],
+ "黃金臂甲": [
+  "22",
+  "Golden Bracers",
+  "Gloves"
+ ],
+ "結實長手套": [
+  "22",
+  "Stocky Mitts",
+  "Gloves"
+ ],
+ "鉚接長手套": [
+  "22",
+  "Riveted Mitts",
+  "Gloves"
+ ],
+ "淬鍊長手套": [
+  "22",
+  "Tempered Mitts",
+  "Gloves"
+ ],
+ "加固長手套": [
+  "22",
+  "Bolstered Mitts",
+  "Gloves"
+ ],
+ "鑄模長手套": [
+  "22",
+  "Moulded Mitts",
+  "Gloves"
+ ],
+ "精細長手套": [
+  "22",
+  "Detailed Mitts",
+  "Gloves"
+ ],
+ "泰坦長手套": [
+  "22",
+  "Titan Mitts",
+  "Gloves"
+ ],
+ "殘毀手套": [
+  "22",
+  "Destroyer Mitts",
+  "Gloves"
+ ],
+ "麂皮護腕": [
+  "22",
+  "Suede Bracers",
+  "Gloves"
+ ],
+ "穩固護腕": [
+  "22",
+  "Firm Bracers",
+  "Gloves"
+ ],
+ "緊縛護腕": [
+  "22",
+  "Bound Bracers",
+  "Gloves"
+ ],
+ "分段護腕": [
+  "22",
+  "Sectioned Bracers",
+  "Gloves"
+ ],
+ "棘刺護腕": [
+  "22",
+  "Spined Bracers",
+  "Gloves"
+ ],
+ "精良護腕": [
+  "22",
+  "Fine Bracers",
+  "Gloves"
+ ],
+ "硬化護腕": [
+  "22",
+  "Hardened Bracers",
+  "Gloves"
+ ],
+ "紋刻護腕": [
+  "22",
+  "Engraved Bracers",
+  "Gloves"
+ ],
+ "撕裂手套": [
+  "22",
+  "Torn Gloves",
+  "Gloves"
+ ],
+ "暗淡手套": [
+  "22",
+  "Sombre Gloves",
+  "Gloves"
+ ],
+ "縫合手套": [
+  "22",
+  "Stitched Gloves",
+  "Gloves"
+ ],
+ "寶石手套": [
+  "22",
+  "Jewelled Gloves",
+  "Gloves"
+ ],
+ "精妙手套": [
+  "22",
+  "Intricate Gloves",
+  "Gloves"
+ ],
+ "海靈鱗手套": [
+  "22",
+  "Pauascale Gloves",
+  "Gloves"
+ ],
+ "刺繡手套": [
+  "22",
+  "Embroidered Gloves",
+  "Gloves"
+ ],
+ "奢華手套": [
+  "22",
+  "Adorned Gloves",
+  "Gloves"
+ ],
+ "環鎖護手": [
+  "22",
+  "Ringmail Gauntlets",
+  "Gloves"
+ ],
+ "層板護手": [
+  "22",
+  "Layered Gauntlets",
+  "Gloves"
+ ],
+ "雙層護手": [
+  "22",
+  "Doubled Gauntlets",
+  "Gloves"
+ ],
+ "鎧甲護手": [
+  "22",
+  "Plate Gauntlets",
+  "Gloves"
+ ],
+ "拋光護手": [
+  "22",
+  "Burnished Gauntlets",
+  "Gloves"
+ ],
+ "華麗護手": [
+  "22",
+  "Ornate Gauntlets",
+  "Gloves"
+ ],
+ "遠古護手": [
+  "22",
+  "Ancient Gauntlets",
+  "Gloves"
+ ],
+ "繩索腕帶": [
+  "22",
+  "Rope Cuffs",
+  "Gloves"
+ ],
+ "陳舊腕帶": [
+  "22",
+  "Aged Cuffs",
+  "Gloves"
+ ],
+ "金鑄腕帶": [
+  "22",
+  "Goldcast Cuffs",
+  "Gloves"
+ ],
+ "卡爾葛腕帶": [
+  "22",
+  "Kalguuran Cuffs",
+  "Gloves"
+ ],
+ "正義腕帶": [
+  "22",
+  "Righteous Cuffs",
+  "Gloves"
+ ],
+ "徽印腕帶": [
+  "22",
+  "Signet Cuffs",
+  "Gloves"
+ ],
+ "紗布裹手": [
+  "22",
+  "Gauze Wraps",
+  "Gloves"
+ ],
+ "麻布裹手": [
+  "22",
+  "Linen Wraps",
+  "Gloves"
+ ],
+ "盤繞裹手": [
+  "22",
+  "Spiral Wraps",
+  "Gloves"
+ ],
+ "帶扣裹手": [
+  "22",
+  "Buckled Wraps",
+  "Gloves"
+ ],
+ "隱秘裹手": [
+  "22",
+  "Furtive Wraps",
+  "Gloves"
+ ],
+ "實用裹手": [
+  "22",
+  "Utility Wraps",
+  "Gloves"
+ ],
+ "宏偉手鐲": [
+  "22",
+  "Grand Manchettes",
+  "Gloves"
+ ],
+ "鎧甲長手套": [
+  "22",
+  "Plated Mitts",
+  "Gloves"
+ ],
+ "優雅長手套": [
+  "22",
+  "Elegant Mitts",
+  "Gloves"
+ ],
+ "遠古長手套": [
+  "22",
+  "Ancient Mitts",
+  "Gloves"
+ ],
+ "羽毛長手套": [
+  "22",
+  "Feathered Mitts",
+  "Gloves"
+ ],
+ "狩獵護腕": [
+  "22",
+  "Hunting Bracers",
+  "Gloves"
+ ],
+ "迅疾護腕": [
+  "22",
+  "Swift Bracers",
+  "Gloves"
+ ],
+ "精製護腕": [
+  "22",
+  "Refined Bracers",
+  "Gloves"
+ ],
+ "尖刺護腕": [
+  "22",
+  "Spiked Bracers",
+  "Gloves"
+ ],
+ "惡兆手套": [
+  "22",
+  "Ominous Gloves",
+  "Gloves"
+ ],
+ "點綴手套": [
+  "22",
+  "Embellished Gloves",
+  "Gloves"
+ ],
+ "巴洛克手套": [
+  "22",
+  "Baroque Gloves",
+  "Gloves"
+ ],
+ "黃金手套": [
+  "22",
+  "Gold Gloves",
+  "Gloves"
+ ],
+ "鐵鎖護手": [
+  "22",
+  "Ironmail Gauntlets",
+  "Gloves"
+ ],
+ "隊長護手": [
+  "22",
+  "Captain Gauntlets",
+  "Gloves"
+ ],
+ "狂熱護手": [
+  "22",
+  "Zealot Gauntlets",
+  "Gloves"
+ ],
+ "編織腕帶": [
+  "22",
+  "Braided Cuffs",
+  "Gloves"
+ ],
+ "家傳腕帶": [
+  "22",
+  "Heirloom Cuffs",
+  "Gloves"
+ ],
+ "華麗腕帶": [
+  "22",
+  "Ornate Cuffs",
+  "Gloves"
+ ],
+ "繃帶裹手": [
+  "22",
+  "Bandage Wraps",
+  "Gloves"
+ ],
+ "棉布裹手": [
+  "22",
+  "Cambric Wraps",
+  "Gloves"
+ ],
+ "裝飾裹手": [
+  "22",
+  "Adorned Wraps",
+  "Gloves"
+ ],
+ "騎士長手套": [
+  "22",
+  "Knightly Mitts",
+  "Gloves"
+ ],
+ "華麗長手套": [
+  "22",
+  "Ornate Mitts",
+  "Gloves"
+ ],
+ "瓦爾長手套": [
+  "22",
+  "Vaal Mitts",
+  "Gloves"
+ ],
+ "巨型長手套": [
+  "22",
+  "Massive Mitts",
+  "Gloves"
+ ],
+ "潛獵護腕": [
+  "22",
+  "Stalking Bracers",
+  "Gloves"
+ ],
+ "宏偉護腕": [
+  "22",
+  "Grand Bracers",
+  "Gloves"
+ ],
+ "鉤刺護腕": [
+  "22",
+  "Barbed Bracers",
+  "Gloves"
+ ],
+ "亮澤護腕": [
+  "22",
+  "Polished Bracers",
+  "Gloves"
+ ],
+ "冷酷手套": [
+  "22",
+  "Grim Gloves",
+  "Gloves"
+ ],
+ "奢靡手套": [
+  "22",
+  "Opulent Gloves",
+  "Gloves"
+ ],
+ "瓦爾手套": [
+  "22",
+  "Vaal Gloves",
+  "Gloves"
+ ],
+ "海妖鱗手套": [
+  "22",
+  "Sirenscale Gloves",
+  "Gloves"
+ ],
+ "鋼鎖護手": [
+  "22",
+  "Steelmail Gauntlets",
+  "Gloves"
+ ],
+ "指揮官護手": [
+  "22",
+  "Commander Gauntlets",
+  "Gloves"
+ ],
+ "教徒護手": [
+  "22",
+  "Cultist Gauntlets",
+  "Gloves"
+ ],
+ "烏鐵護手": [
+  "22",
+  "Blacksteel Gauntlets",
+  "Gloves"
+ ],
+ "綑綁腕帶": [
+  "22",
+  "Bound Cuffs",
+  "Gloves"
+ ],
+ "遠古腕帶": [
+  "22",
+  "Ancient Cuffs",
+  "Gloves"
+ ],
+ "輝光腕帶": [
+  "22",
+  "Gleaming Cuffs",
+  "Gloves"
+ ],
+ "追隨者腕帶": [
+  "22",
+  "Adherent Cuffs",
+  "Gloves"
+ ],
+ "解脫纏帶": [
+  "22",
+  "Tethering Bands",
+  "Gloves"
+ ],
+ "戰爭裹手": [
+  "22",
+  "War Wraps",
+  "Gloves"
+ ],
+ "優雅裹手": [
+  "22",
+  "Elegant Wraps",
+  "Gloves"
+ ],
+ "瓦爾裹手": [
+  "22",
+  "Vaal Wraps",
+  "Gloves"
+ ],
+ "牢固裹手": [
+  "22",
+  "Secured Wraps",
+  "Gloves"
+ ],
+ "磐石之拳": [
+  "22",
+  "Fists of Stone",
+  "Gloves"
+ ],
+ "符鍛磐石之拳": [
+  "22",
+  "Runeforged Fists of Stone",
+  "Gloves"
+ ],
+ "符鍛結實長手套": [
+  "22",
+  "Runeforged Stocky Mitts",
+  "Gloves"
+ ],
+ "符鍛鉚接長手套": [
+  "22",
+  "Runeforged Riveted Mitts",
+  "Gloves"
+ ],
+ "符鍛淬鍊長手套": [
+  "22",
+  "Runeforged Tempered Mitts",
+  "Gloves"
+ ],
+ "符鍛加固長手套": [
+  "22",
+  "Runeforged Bolstered Mitts",
+  "Gloves"
+ ],
+ "符鍛鑄模長手套": [
+  "22",
+  "Runeforged Moulded Mitts",
+  "Gloves"
+ ],
+ "符鍛精細長手套": [
+  "22",
+  "Runeforged Detailed Mitts",
+  "Gloves"
+ ],
+ "符鍛泰坦長手套": [
+  "22",
+  "Runeforged Titan Mitts",
+  "Gloves"
+ ],
+ "符鍛殘毀手套": [
+  "22",
+  "Runeforged Destroyer Mitts",
+  "Gloves"
+ ],
+ "符鍛麂皮護腕": [
+  "22",
+  "Runeforged Suede Bracers",
+  "Gloves"
+ ],
+ "符鍛穩固護腕": [
+  "22",
+  "Runeforged Firm Bracers",
+  "Gloves"
+ ],
+ "符鍛緊縛護腕": [
+  "22",
+  "Runeforged Bound Bracers",
+  "Gloves"
+ ],
+ "符鍛分段護腕": [
+  "22",
+  "Runeforged Sectioned Bracers",
+  "Gloves"
+ ],
+ "符鍛棘刺護腕": [
+  "22",
+  "Runeforged Spined Bracers",
+  "Gloves"
+ ],
+ "符鍛精良護腕": [
+  "22",
+  "Runeforged Fine Bracers",
+  "Gloves"
+ ],
+ "符鍛硬化護腕": [
+  "22",
+  "Runeforged Hardened Bracers",
+  "Gloves"
+ ],
+ "符鍛紋刻護腕": [
+  "22",
+  "Runeforged Engraved Bracers",
+  "Gloves"
+ ],
+ "符鍛撕裂手套": [
+  "22",
+  "Runeforged Torn Gloves",
+  "Gloves"
+ ],
+ "符鍛暗淡手套": [
+  "22",
+  "Runeforged Sombre Gloves",
+  "Gloves"
+ ],
+ "符鍛縫合手套": [
+  "22",
+  "Runeforged Stitched Gloves",
+  "Gloves"
+ ],
+ "符鍛寶石手套": [
+  "22",
+  "Runeforged Jewelled Gloves",
+  "Gloves"
+ ],
+ "符鍛精妙手套": [
+  "22",
+  "Runeforged Intricate Gloves",
+  "Gloves"
+ ],
+ "符鍛海靈鱗手套": [
+  "22",
+  "Runeforged Pauascale Gloves",
+  "Gloves"
+ ],
+ "符鍛刺繡手套": [
+  "22",
+  "Runeforged Embroidered Gloves",
+  "Gloves"
+ ],
+ "符鍛奢華手套": [
+  "22",
+  "Runeforged Adorned Gloves",
+  "Gloves"
+ ],
+ "符鍛環鎖護手": [
+  "22",
+  "Runeforged Ringmail Gauntlets",
+  "Gloves"
+ ],
+ "符鍛層板護手": [
+  "22",
+  "Runeforged Layered Gauntlets",
+  "Gloves"
+ ],
+ "符鍛雙層護手": [
+  "22",
+  "Runeforged Doubled Gauntlets",
+  "Gloves"
+ ],
+ "符鍛鎧甲護手": [
+  "22",
+  "Runeforged Plate Gauntlets",
+  "Gloves"
+ ],
+ "符鍛拋光護手": [
+  "22",
+  "Runeforged Burnished Gauntlets",
+  "Gloves"
+ ],
+ "符鍛華麗護手": [
+  "22",
+  "Runeforged Ornate Gauntlets",
+  "Gloves"
+ ],
+ "符鍛繩索腕帶": [
+  "22",
+  "Runeforged Rope Cuffs",
+  "Gloves"
+ ],
+ "符鍛陳舊腕帶": [
+  "22",
+  "Runeforged Aged Cuffs",
+  "Gloves"
+ ],
+ "符鍛金鑄腕帶": [
+  "22",
+  "Runeforged Goldcast Cuffs",
+  "Gloves"
+ ],
+ "符鍛卡爾葛腕帶": [
+  "22",
+  "Runeforged Kalguuran Cuffs",
+  "Gloves"
+ ],
+ "符鍛正義腕帶": [
+  "22",
+  "Runeforged Righteous Cuffs",
+  "Gloves"
+ ],
+ "符鍛徽印腕帶": [
+  "22",
+  "Runeforged Signet Cuffs",
+  "Gloves"
+ ],
+ "符鍛紗布裹手": [
+  "22",
+  "Runeforged Gauze Wraps",
+  "Gloves"
+ ],
+ "符鍛麻布裹手": [
+  "22",
+  "Runeforged Linen Wraps",
+  "Gloves"
+ ],
+ "符鍛盤繞裹手": [
+  "22",
+  "Runeforged Spiral Wraps",
+  "Gloves"
+ ],
+ "符鍛帶扣裹手": [
+  "22",
+  "Runeforged Buckled Wraps",
+  "Gloves"
+ ],
+ "符鍛隱秘裹手": [
+  "22",
+  "Runeforged Furtive Wraps",
+  "Gloves"
+ ],
+ "符鍛實用裹手": [
+  "22",
+  "Runeforged Utility Wraps",
+  "Gloves"
+ ],
+ "符鍛遠古長手套": [
+  "22",
+  "Runeforged Ancient Mitts",
+  "Gloves"
+ ],
+ "符鍛羽毛長手套": [
+  "22",
+  "Runeforged Feathered Mitts",
+  "Gloves"
+ ],
+ "符鍛精製護腕": [
+  "22",
+  "Runeforged Refined Bracers",
+  "Gloves"
+ ],
+ "符鍛尖刺護腕": [
+  "22",
+  "Runeforged Spiked Bracers",
+  "Gloves"
+ ],
+ "符鍛巴洛克手套": [
+  "22",
+  "Runeforged Baroque Gloves",
+  "Gloves"
+ ],
+ "符鍛黃金手套": [
+  "22",
+  "Runeforged Gold Gloves",
+  "Gloves"
+ ],
+ "符鍛狂熱護手": [
+  "22",
+  "Runeforged Zealot Gauntlets",
+  "Gloves"
+ ],
+ "符鍛華麗腕帶": [
+  "22",
+  "Runeforged Ornate Cuffs",
+  "Gloves"
+ ],
+ "符鍛裝飾裹手": [
+  "22",
+  "Runeforged Adorned Wraps",
+  "Gloves"
+ ],
+ "符鍛宏偉手鐲": [
+  "22",
+  "Runeforged Grand Manchettes",
+  "Gloves"
+ ],
+ "符鍛騎士長手套": [
+  "22",
+  "Runeforged Knightly Mitts",
+  "Gloves"
+ ],
+ "符鍛華麗長手套": [
+  "22",
+  "Runeforged Ornate Mitts",
+  "Gloves"
+ ],
+ "符鍛瓦爾長手套": [
+  "22",
+  "Runeforged Vaal Mitts",
+  "Gloves"
+ ],
+ "符鍛巨型長手套": [
+  "22",
+  "Runeforged Massive Mitts",
+  "Gloves"
+ ],
+ "符鍛潛獵護腕": [
+  "22",
+  "Runeforged Stalking Bracers",
+  "Gloves"
+ ],
+ "符鍛宏偉護腕": [
+  "22",
+  "Runeforged Grand Bracers",
+  "Gloves"
+ ],
+ "符鍛鉤刺護腕": [
+  "22",
+  "Runeforged Barbed Bracers",
+  "Gloves"
+ ],
+ "符鍛亮澤護腕": [
+  "22",
+  "Runeforged Polished Bracers",
+  "Gloves"
+ ],
+ "符鍛冷酷手套": [
+  "22",
+  "Runeforged Grim Gloves",
+  "Gloves"
+ ],
+ "符鍛奢靡手套": [
+  "22",
+  "Runeforged Opulent Gloves",
+  "Gloves"
+ ],
+ "符鍛瓦爾手套": [
+  "22",
+  "Runeforged Vaal Gloves",
+  "Gloves"
+ ],
+ "符鍛海妖鱗手套": [
+  "22",
+  "Runeforged Sirenscale Gloves",
+  "Gloves"
+ ],
+ "符鍛鋼鎖護手": [
+  "22",
+  "Runeforged Steelmail Gauntlets",
+  "Gloves"
+ ],
+ "符鍛指揮官護手": [
+  "22",
+  "Runeforged Commander Gauntlets",
+  "Gloves"
+ ],
+ "符鍛教徒護手": [
+  "22",
+  "Runeforged Cultist Gauntlets",
+  "Gloves"
+ ],
+ "符鍛烏鐵護手": [
+  "22",
+  "Runeforged Blacksteel Gauntlets",
+  "Gloves"
+ ],
+ "符鍛綑綁腕帶": [
+  "22",
+  "Runeforged Bound Cuffs",
+  "Gloves"
+ ],
+ "符鍛遠古腕帶": [
+  "22",
+  "Runeforged Ancient Cuffs",
+  "Gloves"
+ ],
+ "符鍛輝光腕帶": [
+  "22",
+  "Runeforged Gleaming Cuffs",
+  "Gloves"
+ ],
+ "符鍛追隨者腕帶": [
+  "22",
+  "Runeforged Adherent Cuffs",
+  "Gloves"
+ ],
+ "符鍛戰爭裹手": [
+  "22",
+  "Runeforged War Wraps",
+  "Gloves"
+ ],
+ "符鍛優雅裹手": [
+  "22",
+  "Runeforged Elegant Wraps",
+  "Gloves"
+ ],
+ "符鍛瓦爾裹手": [
+  "22",
+  "Runeforged Vaal Wraps",
+  "Gloves"
+ ],
+ "符鍛牢固裹手": [
+  "22",
+  "Runeforged Secured Wraps",
+  "Gloves"
+ ],
+ "符煉結實長手套": [
+  "22",
+  "Runemastered Stocky Mitts",
+  "Gloves"
+ ],
+ "符煉鉚接長手套": [
+  "22",
+  "Runemastered Riveted Mitts",
+  "Gloves"
+ ],
+ "符煉淬鍊長手套": [
+  "22",
+  "Runemastered Tempered Mitts",
+  "Gloves"
+ ],
+ "符煉加固長手套": [
+  "22",
+  "Runemastered Bolstered Mitts",
+  "Gloves"
+ ],
+ "符煉鑄模長手套": [
+  "22",
+  "Runemastered Moulded Mitts",
+  "Gloves"
+ ],
+ "符煉泰坦長手套": [
+  "22",
+  "Runemastered Titan Mitts",
+  "Gloves"
+ ],
+ "符煉麂皮護腕": [
+  "22",
+  "Runemastered Suede Bracers",
+  "Gloves"
+ ],
+ "符煉穩固護腕": [
+  "22",
+  "Runemastered Firm Bracers",
+  "Gloves"
+ ],
+ "符煉分段護腕": [
+  "22",
+  "Runemastered Sectioned Bracers",
+  "Gloves"
+ ],
+ "符煉棘刺護腕": [
+  "22",
+  "Runemastered Spined Bracers",
+  "Gloves"
+ ],
+ "符煉精良護腕": [
+  "22",
+  "Runemastered Fine Bracers",
+  "Gloves"
+ ],
+ "符煉撕裂手套": [
+  "22",
+  "Runemastered Torn Gloves",
+  "Gloves"
+ ],
+ "符煉暗淡手套": [
+  "22",
+  "Runemastered Sombre Gloves",
+  "Gloves"
+ ],
+ "符煉縫合手套": [
+  "22",
+  "Runemastered Stitched Gloves",
+  "Gloves"
+ ],
+ "符煉寶石手套": [
+  "22",
+  "Runemastered Jewelled Gloves",
+  "Gloves"
+ ],
+ "符煉精妙手套": [
+  "22",
+  "Runemastered Intricate Gloves",
+  "Gloves"
+ ],
+ "符煉海靈鱗手套": [
+  "22",
+  "Runemastered Pauascale Gloves",
+  "Gloves"
+ ],
+ "符煉刺繡手套": [
+  "22",
+  "Runemastered Embroidered Gloves",
+  "Gloves"
+ ],
+ "符煉環鎖護手": [
+  "22",
+  "Runemastered Ringmail Gauntlets",
+  "Gloves"
+ ],
+ "符煉層板護手": [
+  "22",
+  "Runemastered Layered Gauntlets",
+  "Gloves"
+ ],
+ "符煉雙層護手": [
+  "22",
+  "Runemastered Doubled Gauntlets",
+  "Gloves"
+ ],
+ "符煉鎧甲護手": [
+  "22",
+  "Runemastered Plate Gauntlets",
+  "Gloves"
+ ],
+ "符煉拋光護手": [
+  "22",
+  "Runemastered Burnished Gauntlets",
+  "Gloves"
+ ],
+ "符煉繩索腕帶": [
+  "22",
+  "Runemastered Rope Cuffs",
+  "Gloves"
+ ],
+ "符煉陳舊腕帶": [
+  "22",
+  "Runemastered Aged Cuffs",
+  "Gloves"
+ ],
+ "符煉金鑄腕帶": [
+  "22",
+  "Runemastered Goldcast Cuffs",
+  "Gloves"
+ ],
+ "符煉維里西姆腕帶": [
+  "22",
+  "Runemastered Verisium Cuffs",
+  "Gloves"
+ ],
+ "符煉紗布裹手": [
+  "22",
+  "Runemastered Gauze Wraps",
+  "Gloves"
+ ],
+ "符煉麻布裹手": [
+  "22",
+  "Runemastered Linen Wraps",
+  "Gloves"
+ ],
+ "符煉盤繞裹手": [
+  "22",
+  "Runemastered Spiral Wraps",
+  "Gloves"
+ ],
+ "符煉帶扣裹手": [
+  "22",
+  "Runemastered Buckled Wraps",
+  "Gloves"
+ ],
+ "符煉隱秘裹手": [
+  "22",
+  "Runemastered Furtive Wraps",
+  "Gloves"
+ ],
+ "符煉實用裹手": [
+  "22",
+  "Runemastered Utility Wraps",
+  "Gloves"
+ ],
+ "符煉宏偉手鐲": [
+  "22",
+  "Runemastered Grand Manchettes",
+  "Gloves"
+ ],
+ "符煉殘毀手套": [
+  "22",
+  "Runemastered Destroyer Mitts",
+  "Gloves"
+ ],
+ "金黃花環": [
+  "22",
+  "Golden Wreath",
+  "Helmets"
+ ],
+ "黃金面紗": [
+  "22",
+  "Golden Visage",
+  "Helmets"
+ ],
+ "鏽蝕巨盔": [
+  "22",
+  "Rusted Greathelm",
+  "Helmets"
+ ],
+ "士兵巨盔": [
+  "22",
+  "Soldier Greathelm",
+  "Helmets"
+ ],
+ "纏繞巨盔": [
+  "22",
+  "Wrapped Greathelm",
+  "Helmets"
+ ],
+ "尖頂巨盔": [
+  "22",
+  "Spired Greathelm",
+  "Helmets"
+ ],
+ "菁英巨盔": [
+  "22",
+  "Elite Greathelm",
+  "Helmets"
+ ],
+ "戰士巨盔": [
+  "22",
+  "Warrior Greathelm",
+  "Helmets"
+ ],
+ "指揮官巨盔": [
+  "22",
+  "Commander Greathelm",
+  "Helmets"
+ ],
+ "兇猛巨盔": [
+  "22",
+  "Fierce Greathelm",
+  "Helmets"
+ ],
+ "守望巨盔": [
+  "22",
+  "Sentinel Greathelm",
+  "Helmets"
+ ],
+ "巨靈巨盔": [
+  "22",
+  "Goliath Greathelm",
+  "Helmets"
+ ],
+ "守護者巨盔": [
+  "22",
+  "Guardian Greathelm",
+  "Helmets"
+ ],
+ "破舊兜帽": [
+  "22",
+  "Shabby Hood",
+  "Helmets"
+ ],
+ "毛氈便帽": [
+  "22",
+  "Felt Cap",
+  "Helmets"
+ ],
+ "綁帶兜帽": [
+  "22",
+  "Lace Hood",
+  "Helmets"
+ ],
+ "裹頭便帽": [
+  "22",
+  "Swathed Cap",
+  "Helmets"
+ ],
+ "獵者之兜": [
+  "22",
+  "Hunter Hood",
+  "Helmets"
+ ],
+ "毒蛇便帽": [
+  "22",
+  "Viper Cap",
+  "Helmets"
+ ],
+ "海盜便帽": [
+  "22",
+  "Corsair Cap",
+  "Helmets"
+ ],
+ "皮革兜帽": [
+  "22",
+  "Leatherbound Hood",
+  "Helmets"
+ ],
+ "天鵝絨便帽": [
+  "22",
+  "Velvet Cap",
+  "Helmets"
+ ],
+ "隱蔽兜帽": [
+  "22",
+  "Covert Hood",
+  "Helmets"
+ ],
+ "羽毛便帽": [
+  "22",
+  "Plumed Cap",
+  "Helmets"
+ ],
+ "嫩枝頭環": [
+  "22",
+  "Twig Circlet",
+  "Helmets"
+ ],
+ "枝條頭冠": [
+  "22",
+  "Wicker Tiara",
+  "Helmets"
+ ],
+ "串珠頭環": [
+  "22",
+  "Beaded Circlet",
+  "Helmets"
+ ],
+ "鎖鍊頭冠": [
+  "22",
+  "Chain Tiara",
+  "Helmets"
+ ],
+ "羽毛頭冠": [
+  "22",
+  "Feathered Tiara",
+  "Helmets"
+ ],
+ "黃金頭環": [
+  "22",
+  "Gold Circlet",
+  "Helmets"
+ ],
+ "鍍金頭環": [
+  "22",
+  "Vermeil Circlet",
+  "Helmets"
+ ],
+ "翠玉頭冠": [
+  "22",
+  "Jade Tiara",
+  "Helmets"
+ ],
+ "貴族頭環": [
+  "22",
+  "Noble Circlet",
+  "Helmets"
+ ],
+ "暮光頭冠": [
+  "22",
+  "Twilight Tiara",
+  "Helmets"
+ ],
+ "瑪格思頭冠": [
+  "22",
+  "Magus Tiara",
+  "Helmets"
+ ],
+ "邊緣之盔": [
+  "22",
+  "Brimmed Helm",
+  "Helmets"
+ ],
+ "警惕之盔": [
+  "22",
+  "Guarded Helm",
+  "Helmets"
+ ],
+ "假面之盔": [
+  "22",
+  "Visored Helm",
+  "Helmets"
+ ],
+ "斗篷之盔": [
+  "22",
+  "Cowled Helm",
+  "Helmets"
+ ],
+ "庇護之盔": [
+  "22",
+  "Shielded Helm",
+  "Helmets"
+ ],
+ "緊閉之盔": [
+  "22",
+  "Closed Helm",
+  "Helmets"
+ ],
+ "裝飾之盔": [
+  "22",
+  "Decorated Helm",
+  "Helmets"
+ ],
+ "無畏之盔": [
+  "22",
+  "Gallant Helm",
+  "Helmets"
+ ],
+ "遠古護面盔": [
+  "22",
+  "Ancient Visor",
+  "Helmets"
+ ],
+ "鍛鐵之冠": [
+  "22",
+  "Iron Crown",
+  "Helmets"
+ ],
+ "犄角之冠": [
+  "22",
+  "Horned Crown",
+  "Helmets"
+ ],
+ "教徒之冠": [
+  "22",
+  "Cultist Crown",
+  "Helmets"
+ ],
+ "殉難之冠": [
+  "22",
+  "Martyr Crown",
+  "Helmets"
+ ],
+ "沉重之冠": [
+  "22",
+  "Heavy Crown",
+  "Helmets"
+ ],
+ "魂骨之冠": [
+  "22",
+  "Spiritbone Crown",
+  "Helmets"
+ ],
+ "奢華之冠": [
+  "22",
+  "Lavish Crown",
+  "Helmets"
+ ],
+ "統治者之冠": [
+  "22",
+  "Archon Crown",
+  "Helmets"
+ ],
+ "幽暗寶冠": [
+  "22",
+  "Tenebrous Crown",
+  "Helmets"
+ ],
+ "粗製之面": [
+  "22",
+  "Hewn Mask",
+  "Helmets"
+ ],
+ "護臉之面": [
+  "22",
+  "Face Mask",
+  "Helmets"
+ ],
+ "風帽之面": [
+  "22",
+  "Hooded Mask",
+  "Helmets"
+ ],
+ "隱匿之面": [
+  "22",
+  "Veiled Mask",
+  "Helmets"
+ ],
+ "部落之面": [
+  "22",
+  "Tribal Mask",
+  "Helmets"
+ ],
+ "堅固之面": [
+  "22",
+  "Solid Mask",
+  "Helmets"
+ ],
+ "陰影之面": [
+  "22",
+  "Shaded Mask",
+  "Helmets"
+ ],
+ "死亡之面": [
+  "22",
+  "Death Mask",
+  "Helmets"
+ ],
+ "宏偉面紗": [
+  "22",
+  "Grand Visage",
+  "Helmets"
+ ],
+ "腐蝕巨盔": [
+  "22",
+  "Corroded Greathelm",
+  "Helmets"
+ ],
+ "傭兵巨盔": [
+  "22",
+  "Mercenary Greathelm",
+  "Helmets"
+ ],
+ "家園守衛巨盔": [
+  "22",
+  "Homeguard Greathelm",
+  "Helmets"
+ ],
+ "優雅巨盔": [
+  "22",
+  "Elegant Greathelm",
+  "Helmets"
+ ],
+ "高貴巨盔": [
+  "22",
+  "Noble Greathelm",
+  "Helmets"
+ ],
+ "破爛兜帽": [
+  "22",
+  "Rotted Hood",
+  "Helmets"
+ ],
+ "羊毛便帽": [
+  "22",
+  "Wool Cap",
+  "Helmets"
+ ],
+ "狹窄兜帽": [
+  "22",
+  "Narrow Hood",
+  "Helmets"
+ ],
+ "纏繞便帽": [
+  "22",
+  "Wrapped Cap",
+  "Helmets"
+ ],
+ "獵鹿者之兜": [
+  "22",
+  "Deerstalker Hood",
+  "Helmets"
+ ],
+ "德魯伊頭環": [
+  "22",
+  "Druidic Circlet",
+  "Helmets"
+ ],
+ "飛羽頭冠": [
+  "22",
+  "Avian Tiara",
+  "Helmets"
+ ],
+ "沙漠頭環": [
+  "22",
+  "Desert Circlet",
+  "Helmets"
+ ],
+ "沙誓頭冠": [
+  "22",
+  "Sandsworn Tiara",
+  "Helmets"
+ ],
+ "叢林頭冠": [
+  "22",
+  "Jungle Tiara",
+  "Helmets"
+ ],
+ "圓頂之盔": [
+  "22",
+  "Domed Helm",
+  "Helmets"
+ ],
+ "紋刻之盔": [
+  "22",
+  "Engraved Helm",
+  "Helmets"
+ ],
+ "士兵之盔": [
+  "22",
+  "Soldier Helm",
+  "Helmets"
+ ],
+ "秘術師之盔": [
+  "22",
+  "Cabalist Helm",
+  "Helmets"
+ ],
+ "卡賽斯之盔": [
+  "22",
+  "Cassis Helm",
+  "Helmets"
+ ],
+ "鎖甲之冠": [
+  "22",
+  "Mailed Crown",
+  "Helmets"
+ ],
+ "森林之冠": [
+  "22",
+  "Forest Crown",
+  "Helmets"
+ ],
+ "狂熱之冠": [
+  "22",
+  "Zealot Crown",
+  "Helmets"
+ ],
+ "聖潔之冠": [
+  "22",
+  "Hallowed Crown",
+  "Helmets"
+ ],
+ "判官之冠": [
+  "22",
+  "Inquisitor Crown",
+  "Helmets"
+ ],
+ "橡木之面": [
+  "22",
+  "Oak Mask",
+  "Helmets"
+ ],
+ "盜賊之面": [
+  "22",
+  "Bandit Mask",
+  "Helmets"
+ ],
+ "潛伏之面": [
+  "22",
+  "Skulking Mask",
+  "Helmets"
+ ],
+ "輕蔑之面": [
+  "22",
+  "Pariah Mask",
+  "Helmets"
+ ],
+ "飛羽之面": [
+  "22",
+  "Avian Mask",
+  "Helmets"
+ ],
+ "狂戰者巨盔": [
+  "22",
+  "Warmonger Greathelm",
+  "Helmets"
+ ],
+ "假面巨盔": [
+  "22",
+  "Masked Greathelm",
+  "Helmets"
+ ],
+ "楷模巨盔": [
+  "22",
+  "Paragon Greathelm",
+  "Helmets"
+ ],
+ "帝國巨盔": [
+  "22",
+  "Imperial Greathelm",
+  "Helmets"
+ ],
+ "編織便帽": [
+  "22",
+  "Woven Cap",
+  "Helmets"
+ ],
+ "沙漠便帽": [
+  "22",
+  "Desert Cap",
+  "Helmets"
+ ],
+ "捕獵者之兜": [
+  "22",
+  "Trapper Hood",
+  "Helmets"
+ ],
+ "劫掠者便帽": [
+  "22",
+  "Freebooter Cap",
+  "Helmets"
+ ],
+ "天冠頭冠": [
+  "22",
+  "Skycrown Tiara",
+  "Helmets"
+ ],
+ "巫術頭冠": [
+  "22",
+  "Sorcerous Tiara",
+  "Helmets"
+ ],
+ "卡瑪薩頭冠": [
+  "22",
+  "Kamasan Tiara",
+  "Helmets"
+ ],
+ "先祖頭冠": [
+  "22",
+  "Ancestral Tiara",
+  "Helmets"
+ ],
+ "保衛之盔": [
+  "22",
+  "Warded Helm",
+  "Helmets"
+ ],
+ "隱秘之盔": [
+  "22",
+  "Cryptic Helm",
+  "Helmets"
+ ],
+ "勇士之盔": [
+  "22",
+  "Champion Helm",
+  "Helmets"
+ ],
+ "衛士之盔": [
+  "22",
+  "Gladiatorial Helm",
+  "Helmets"
+ ],
+ "德魯伊之冠": [
+  "22",
+  "Druidic Crown",
+  "Helmets"
+ ],
+ "聖徒之冠": [
+  "22",
+  "Saintly Crown",
+  "Helmets"
+ ],
+ "神聖之冠": [
+  "22",
+  "Divine Crown",
+  "Helmets"
+ ],
+ "隱祕之冠": [
+  "22",
+  "Cryptic Crown",
+  "Helmets"
+ ],
+ "強盜之面": [
+  "22",
+  "Brigand Mask",
+  "Helmets"
+ ],
+ "法里登之面": [
+  "22",
+  "Faridun Mask",
+  "Helmets"
+ ],
+ "翱翔之面": [
+  "22",
+  "Soaring Mask",
+  "Helmets"
+ ],
+ "獰笑之面": [
+  "22",
+  "Grinning Mask",
+  "Helmets"
+ ],
+ "符鍛鏽蝕巨盔": [
+  "22",
+  "Runeforged Rusted Greathelm",
+  "Helmets"
+ ],
+ "符鍛士兵巨盔": [
+  "22",
+  "Runeforged Soldier Greathelm",
+  "Helmets"
+ ],
+ "符鍛纏繞巨盔": [
+  "22",
+  "Runeforged Wrapped Greathelm",
+  "Helmets"
+ ],
+ "符鍛尖頂巨盔": [
+  "22",
+  "Runeforged Spired Greathelm",
+  "Helmets"
+ ],
+ "符鍛菁英巨盔": [
+  "22",
+  "Runeforged Elite Greathelm",
+  "Helmets"
+ ],
+ "符鍛戰士巨盔": [
+  "22",
+  "Runeforged Warrior Greathelm",
+  "Helmets"
+ ],
+ "符鍛指揮官巨盔": [
+  "22",
+  "Runeforged Commander Greathelm",
+  "Helmets"
+ ],
+ "符鍛兇猛巨盔": [
+  "22",
+  "Runeforged Fierce Greathelm",
+  "Helmets"
+ ],
+ "符鍛守望巨盔": [
+  "22",
+  "Runeforged Sentinel Greathelm",
+  "Helmets"
+ ],
+ "符鍛巨靈巨盔": [
+  "22",
+  "Runeforged Goliath Greathelm",
+  "Helmets"
+ ],
+ "符鍛守護者巨盔": [
+  "22",
+  "Runeforged Guardian Greathelm",
+  "Helmets"
+ ],
+ "符鍛破舊兜帽": [
+  "22",
+  "Runeforged Shabby Hood",
+  "Helmets"
+ ],
+ "符鍛毛氈便帽": [
+  "22",
+  "Runeforged Felt Cap",
+  "Helmets"
+ ],
+ "符鍛綁帶兜帽": [
+  "22",
+  "Runeforged Lace Hood",
+  "Helmets"
+ ],
+ "符鍛裹頭便帽": [
+  "22",
+  "Runeforged Swathed Cap",
+  "Helmets"
+ ],
+ "符鍛獵者之兜": [
+  "22",
+  "Runeforged Hunter Hood",
+  "Helmets"
+ ],
+ "符鍛毒蛇便帽": [
+  "22",
+  "Runeforged Viper Cap",
+  "Helmets"
+ ],
+ "符鍛海盜便帽": [
+  "22",
+  "Runeforged Corsair Cap",
+  "Helmets"
+ ],
+ "符鍛皮革兜帽": [
+  "22",
+  "Runeforged Leatherbound Hood",
+  "Helmets"
+ ],
+ "符鍛天鵝絨便帽": [
+  "22",
+  "Runeforged Velvet Cap",
+  "Helmets"
+ ],
+ "符鍛隱蔽兜帽": [
+  "22",
+  "Runeforged Covert Hood",
+  "Helmets"
+ ],
+ "符鍛羽毛便帽": [
+  "22",
+  "Runeforged Plumed Cap",
+  "Helmets"
+ ],
+ "符鍛嫩枝頭環": [
+  "22",
+  "Runeforged Twig Circlet",
+  "Helmets"
+ ],
+ "符鍛枝條頭冠": [
+  "22",
+  "Runeforged Wicker Tiara",
+  "Helmets"
+ ],
+ "符鍛串珠頭環": [
+  "22",
+  "Runeforged Beaded Circlet",
+  "Helmets"
+ ],
+ "符鍛鎖鍊頭冠": [
+  "22",
+  "Runeforged Chain Tiara",
+  "Helmets"
+ ],
+ "符鍛羽毛頭冠": [
+  "22",
+  "Runeforged Feathered Tiara",
+  "Helmets"
+ ],
+ "符鍛黃金頭環": [
+  "22",
+  "Runeforged Gold Circlet",
+  "Helmets"
+ ],
+ "符鍛鍍金頭環": [
+  "22",
+  "Runeforged Vermeil Circlet",
+  "Helmets"
+ ],
+ "符鍛翠玉頭冠": [
+  "22",
+  "Runeforged Jade Tiara",
+  "Helmets"
+ ],
+ "符鍛貴族頭環": [
+  "22",
+  "Runeforged Noble Circlet",
+  "Helmets"
+ ],
+ "符鍛暮光頭冠": [
+  "22",
+  "Runeforged Twilight Tiara",
+  "Helmets"
+ ],
+ "符鍛瑪格思頭冠": [
+  "22",
+  "Runeforged Magus Tiara",
+  "Helmets"
+ ],
+ "符鍛邊緣之盔": [
+  "22",
+  "Runeforged Brimmed Helm",
+  "Helmets"
+ ],
+ "符鍛警惕之盔": [
+  "22",
+  "Runeforged Guarded Helm",
+  "Helmets"
+ ],
+ "符鍛假面之盔": [
+  "22",
+  "Runeforged Visored Helm",
+  "Helmets"
+ ],
+ "符鍛斗篷之盔": [
+  "22",
+  "Runeforged Cowled Helm",
+  "Helmets"
+ ],
+ "符鍛庇護之盔": [
+  "22",
+  "Runeforged Shielded Helm",
+  "Helmets"
+ ],
+ "符鍛緊閉之盔": [
+  "22",
+  "Runeforged Closed Helm",
+  "Helmets"
+ ],
+ "符鍛裝飾之盔": [
+  "22",
+  "Runeforged Decorated Helm",
+  "Helmets"
+ ],
+ "符鍛無畏之盔": [
+  "22",
+  "Runeforged Gallant Helm",
+  "Helmets"
+ ],
+ "符鍛鍛鐵之冠": [
+  "22",
+  "Runeforged Iron Crown",
+  "Helmets"
+ ],
+ "符鍛犄角之冠": [
+  "22",
+  "Runeforged Horned Crown",
+  "Helmets"
+ ],
+ "符鍛教徒之冠": [
+  "22",
+  "Runeforged Cultist Crown",
+  "Helmets"
+ ],
+ "符鍛殉難之冠": [
+  "22",
+  "Runeforged Martyr Crown",
+  "Helmets"
+ ],
+ "符鍛沉重之冠": [
+  "22",
+  "Runeforged Heavy Crown",
+  "Helmets"
+ ],
+ "符鍛魂骨之冠": [
+  "22",
+  "Runeforged Spiritbone Crown",
+  "Helmets"
+ ],
+ "符鍛奢華之冠": [
+  "22",
+  "Runeforged Lavish Crown",
+  "Helmets"
+ ],
+ "符鍛統治者之冠": [
+  "22",
+  "Runeforged Archon Crown",
+  "Helmets"
+ ],
+ "符鍛粗製之面": [
+  "22",
+  "Runeforged Hewn Mask",
+  "Helmets"
+ ],
+ "符鍛護臉之面": [
+  "22",
+  "Runeforged Face Mask",
+  "Helmets"
+ ],
+ "符鍛風帽之面": [
+  "22",
+  "Runeforged Hooded Mask",
+  "Helmets"
+ ],
+ "符鍛隱匿之面": [
+  "22",
+  "Runeforged Veiled Mask",
+  "Helmets"
+ ],
+ "符鍛部落之面": [
+  "22",
+  "Runeforged Tribal Mask",
+  "Helmets"
+ ],
+ "符鍛堅固之面": [
+  "22",
+  "Runeforged Solid Mask",
+  "Helmets"
+ ],
+ "符鍛陰影之面": [
+  "22",
+  "Runeforged Shaded Mask",
+  "Helmets"
+ ],
+ "符鍛死亡之面": [
+  "22",
+  "Runeforged Death Mask",
+  "Helmets"
+ ],
+ "符鍛優雅巨盔": [
+  "22",
+  "Runeforged Elegant Greathelm",
+  "Helmets"
+ ],
+ "符鍛高貴巨盔": [
+  "22",
+  "Runeforged Noble Greathelm",
+  "Helmets"
+ ],
+ "符鍛纏繞便帽": [
+  "22",
+  "Runeforged Wrapped Cap",
+  "Helmets"
+ ],
+ "符鍛獵鹿者之兜": [
+  "22",
+  "Runeforged Deerstalker Hood",
+  "Helmets"
+ ],
+ "符鍛沙誓頭冠": [
+  "22",
+  "Runeforged Sandsworn Tiara",
+  "Helmets"
+ ],
+ "符鍛叢林頭冠": [
+  "22",
+  "Runeforged Jungle Tiara",
+  "Helmets"
+ ],
+ "符鍛秘術師之盔": [
+  "22",
+  "Runeforged Cabalist Helm",
+  "Helmets"
+ ],
+ "符鍛衛士之盔": [
+  "22",
+  "Runeforged Gladiatorial Helm",
+  "Helmets"
+ ],
+ "符鍛聖潔之冠": [
+  "22",
+  "Runeforged Hallowed Crown",
+  "Helmets"
+ ],
+ "符鍛判官之冠": [
+  "22",
+  "Runeforged Inquisitor Crown",
+  "Helmets"
+ ],
+ "符鍛輕蔑之面": [
+  "22",
+  "Runeforged Pariah Mask",
+  "Helmets"
+ ],
+ "符鍛飛羽之面": [
+  "22",
+  "Runeforged Avian Mask",
+  "Helmets"
+ ],
+ "符鍛宏偉面紗": [
+  "22",
+  "Runeforged Grand Visage",
+  "Helmets"
+ ],
+ "符鍛狂戰者巨盔": [
+  "22",
+  "Runeforged Warmonger Greathelm",
+  "Helmets"
+ ],
+ "符鍛假面巨盔": [
+  "22",
+  "Runeforged Masked Greathelm",
+  "Helmets"
+ ],
+ "符鍛楷模巨盔": [
+  "22",
+  "Runeforged Paragon Greathelm",
+  "Helmets"
+ ],
+ "符鍛帝國巨盔": [
+  "22",
+  "Runeforged Imperial Greathelm",
+  "Helmets"
+ ],
+ "符鍛編織便帽": [
+  "22",
+  "Runeforged Woven Cap",
+  "Helmets"
+ ],
+ "符鍛沙漠便帽": [
+  "22",
+  "Runeforged Desert Cap",
+  "Helmets"
+ ],
+ "符鍛符鍛捕獵者之兜": [
+  "22",
+  "Runeforged Trapper Hood",
+  "Helmets"
+ ],
+ "符鍛符鍛劫掠者便帽": [
+  "22",
+  "Runeforged Freebooter Cap",
+  "Helmets"
+ ],
+ "符鍛天冠頭冠": [
+  "22",
+  "Runeforged Skycrown Tiara",
+  "Helmets"
+ ],
+ "符鍛巫術頭冠": [
+  "22",
+  "Runeforged Sorcerous Tiara",
+  "Helmets"
+ ],
+ "符鍛卡瑪薩頭冠": [
+  "22",
+  "Runeforged Kamasan Tiara",
+  "Helmets"
+ ],
+ "符鍛先祖頭冠": [
+  "22",
+  "Runeforged Ancestral Tiara",
+  "Helmets"
+ ],
+ "符鍛保衛之盔": [
+  "22",
+  "Runeforged Warded Helm",
+  "Helmets"
+ ],
+ "符鍛隱秘之盔": [
+  "22",
+  "Runeforged Cryptic Helm",
+  "Helmets"
+ ],
+ "符鍛勇士之盔": [
+  "22",
+  "Runeforged Champion Helm",
+  "Helmets"
+ ],
+ "符鍛德魯伊之冠": [
+  "22",
+  "Runeforged Druidic Crown",
+  "Helmets"
+ ],
+ "符鍛聖徒之冠": [
+  "22",
+  "Runeforged Saintly Crown",
+  "Helmets"
+ ],
+ "符鍛神聖之冠": [
+  "22",
+  "Runeforged Divine Crown",
+  "Helmets"
+ ],
+ "符鍛隱祕之冠": [
+  "22",
+  "Runeforged Cryptic Crown",
+  "Helmets"
+ ],
+ "符鍛強盜之面": [
+  "22",
+  "Runeforged Brigand Mask",
+  "Helmets"
+ ],
+ "符鍛法里登之面": [
+  "22",
+  "Runeforged Faridun Mask",
+  "Helmets"
+ ],
+ "符鍛翱翔之面": [
+  "22",
+  "Runeforged Soaring Mask",
+  "Helmets"
+ ],
+ "符鍛獰笑之面": [
+  "22",
+  "Runeforged Grinning Mask",
+  "Helmets"
+ ],
+ "符煉綁帶兜帽": [
+  "22",
+  "Runemastered Lace Hood",
+  "Helmets"
+ ],
+ "符煉鏽蝕巨盔": [
+  "22",
+  "Runemastered Rusted Greathelm",
+  "Helmets"
+ ],
+ "符煉士兵巨盔": [
+  "22",
+  "Runemastered Soldier Greathelm",
+  "Helmets"
+ ],
+ "符煉纏繞巨盔": [
+  "22",
+  "Runemastered Wrapped Greathelm",
+  "Helmets"
+ ],
+ "符煉尖頂巨盔": [
+  "22",
+  "Runemastered Spired Greathelm",
+  "Helmets"
+ ],
+ "符煉菁英巨盔": [
+  "22",
+  "Runemastered Elite Greathelm",
+  "Helmets"
+ ],
+ "符煉戰士巨盔": [
+  "22",
+  "Runemastered Warrior Greathelm",
+  "Helmets"
+ ],
+ "符煉兇猛巨盔": [
+  "22",
+  "Runemastered Fierce Greathelm",
+  "Helmets"
+ ],
+ "符煉破舊兜帽": [
+  "22",
+  "Runemastered Shabby Hood",
+  "Helmets"
+ ],
+ "符煉毛氈便帽": [
+  "22",
+  "Runemastered Felt Cap",
+  "Helmets"
+ ],
+ "符煉獵者之兜": [
+  "22",
+  "Runemastered Hunter Hood",
+  "Helmets"
+ ],
+ "符煉毒蛇便帽": [
+  "22",
+  "Runemastered Viper Cap",
+  "Helmets"
+ ],
+ "符煉海盜便帽": [
+  "22",
+  "Runemastered Corsair Cap",
+  "Helmets"
+ ],
+ "符煉皮革兜帽": [
+  "22",
+  "Runemastered Leatherbound Hood",
+  "Helmets"
+ ],
+ "符煉天鵝絨便帽": [
+  "22",
+  "Runemastered Velvet Cap",
+  "Helmets"
+ ],
+ "符煉隱蔽兜帽": [
+  "22",
+  "Runemastered Covert Hood",
+  "Helmets"
+ ],
+ "符煉羽毛便帽": [
+  "22",
+  "Runemastered Plumed Cap",
+  "Helmets"
+ ],
+ "符煉嫩枝頭環": [
+  "22",
+  "Runemastered Twig Circlet",
+  "Helmets"
+ ],
+ "符煉枝條頭冠": [
+  "22",
+  "Runemastered Wicker Tiara",
+  "Helmets"
+ ],
+ "符煉串珠頭環": [
+  "22",
+  "Runemastered Beaded Circlet",
+  "Helmets"
+ ],
+ "符煉鎖鍊頭冠": [
+  "22",
+  "Runemastered Chain Tiara",
+  "Helmets"
+ ],
+ "符煉羽毛頭冠": [
+  "22",
+  "Runemastered Feathered Tiara",
+  "Helmets"
+ ],
+ "符煉黃金頭環": [
+  "22",
+  "Runemastered Gold Circlet",
+  "Helmets"
+ ],
+ "符煉鍍金頭環": [
+  "22",
+  "Runemastered Vermeil Circlet",
+  "Helmets"
+ ],
+ "符煉翠玉頭冠": [
+  "22",
+  "Runemastered Jade Tiara",
+  "Helmets"
+ ],
+ "符煉暮光頭冠": [
+  "22",
+  "Runemastered Twilight Tiara",
+  "Helmets"
+ ],
+ "符煉瑪格思頭冠": [
+  "22",
+  "Runemastered Magus Tiara",
+  "Helmets"
+ ],
+ "符煉邊緣之盔": [
+  "22",
+  "Runemastered Brimmed Helm",
+  "Helmets"
+ ],
+ "符煉警惕之盔": [
+  "22",
+  "Runemastered Guarded Helm",
+  "Helmets"
+ ],
+ "符煉假面之盔": [
+  "22",
+  "Runemastered Visored Helm",
+  "Helmets"
+ ],
+ "符煉斗篷之盔": [
+  "22",
+  "Runemastered Cowled Helm",
+  "Helmets"
+ ],
+ "符煉庇護之盔": [
+  "22",
+  "Runemastered Shielded Helm",
+  "Helmets"
+ ],
+ "符煉裝飾之盔": [
+  "22",
+  "Runemastered Decorated Helm",
+  "Helmets"
+ ],
+ "符煉遠古護面盔": [
+  "22",
+  "Runemastered Ancient Visor",
+  "Helmets"
+ ],
+ "符煉鍛鐵之冠": [
+  "22",
+  "Runemastered Iron Crown",
+  "Helmets"
+ ],
+ "符煉犄角之冠": [
+  "22",
+  "Runemastered Horned Crown",
+  "Helmets"
+ ],
+ "符煉教徒之冠": [
+  "22",
+  "Runemastered Cultist Crown",
+  "Helmets"
+ ],
+ "符煉殉難之冠": [
+  "22",
+  "Runemastered Martyr Crown",
+  "Helmets"
+ ],
+ "符煉沉重之冠": [
+  "22",
+  "Runemastered Heavy Crown",
+  "Helmets"
+ ],
+ "符煉魂骨之冠": [
+  "22",
+  "Runemastered Spiritbone Crown",
+  "Helmets"
+ ],
+ "符煉宏偉面紗": [
+  "22",
+  "Runemastered Grand Visage",
+  "Helmets"
+ ],
+ "符煉幽暗寶冠": [
+  "22",
+  "Runemastered Tenebrous Crown",
+  "Helmets"
+ ],
+ "符煉粗製之面": [
+  "22",
+  "Runemastered Hewn Mask",
+  "Helmets"
+ ],
+ "符煉護臉之面": [
+  "22",
+  "Runemastered Face Mask",
+  "Helmets"
+ ],
+ "符煉風帽之面": [
+  "22",
+  "Runemastered Hooded Mask",
+  "Helmets"
+ ],
+ "符煉隱匿之面": [
+  "22",
+  "Runemastered Veiled Mask",
+  "Helmets"
+ ],
+ "符煉部落之面": [
+  "22",
+  "Runemastered Tribal Mask",
+  "Helmets"
+ ],
+ "符煉堅固之面": [
+  "22",
+  "Runemastered Solid Mask",
+  "Helmets"
+ ],
+ "符煉死亡之面": [
+  "22",
+  "Runemastered Death Mask",
+  "Helmets"
+ ],
+ "符煉巨靈巨盔": [
+  "22",
+  "Runemastered Goliath Greathelm",
+  "Helmets"
+ ],
+ "符煉緊閉之盔": [
+  "22",
+  "Runemastered Closed Helm",
+  "Helmets"
+ ],
+ "符煉奢華之冠": [
+  "22",
+  "Runemastered Lavish Crown",
+  "Helmets"
+ ],
+ "符煉陰影之面": [
+  "22",
+  "Runemastered Shaded Mask",
+  "Helmets"
+ ],
+ "瓦爾虹吸器": [
+  "11",
+  "Vaal Siphoner",
+  "Incubators"
+ ],
+ "最後通牒雕刻": [
+  "11",
+  "Inscribed Ultimatum",
+  "Inscribed_Ultimatum"
+ ],
+ "永恆珠寶": [
+  "11",
+  "Timeless Jewel",
+  "Jewels"
+ ],
+ "紅寶石": [
+  "11",
+  "Ruby",
+  "Jewels"
+ ],
+ "綠寶石": [
+  "11",
+  "Emerald",
+  "Jewels"
+ ],
+ "藍寶石": [
+  "11",
+  "Sapphire",
+  "Jewels"
+ ],
+ "鑽石": [
+  "11",
+  "Diamond",
+  "Jewels"
+ ],
+ "時迭紅寶石": [
+  "11",
+  "Time-Lost Ruby",
+  "Jewels"
+ ],
+ "時迭綠寶石": [
+  "11",
+  "Time-Lost Emerald",
+  "Jewels"
+ ],
+ "時迭藍寶石": [
+  "11",
+  "Time-Lost Sapphire",
+  "Jewels"
+ ],
+ "時迭鑽石": [
+  "11",
+  "Time-Lost Diamond",
+  "Jewels"
+ ],
+ "低階生命藥劑": [
+  "12",
+  "Lesser Life Flask",
+  "Life_Flasks"
+ ],
+ "中型生命藥劑": [
+  "12",
+  "Medium Life Flask",
+  "Life_Flasks"
+ ],
+ "良質生命藥劑": [
+  "12",
+  "Greater Life Flask",
+  "Life_Flasks"
+ ],
+ "優質生命藥劑": [
+  "12",
+  "Grand Life Flask",
+  "Life_Flasks"
+ ],
+ "巨型生命藥劑": [
+  "12",
+  "Giant Life Flask",
+  "Life_Flasks"
+ ],
+ "高階生命藥劑": [
+  "12",
+  "Colossal Life Flask",
+  "Life_Flasks"
+ ],
+ "巨大生命藥劑": [
+  "12",
+  "Gargantuan Life Flask",
+  "Life_Flasks"
+ ],
+ "卓越生命藥劑": [
+  "12",
+  "Transcendent Life Flask",
+  "Life_Flasks"
+ ],
+ "終極生命藥劑": [
+  "12",
+  "Ultimate Life Flask",
+  "Life_Flasks"
+ ],
+ "低階魔力藥劑": [
+  "12",
+  "Lesser Mana Flask",
+  "Mana_Flasks"
+ ],
+ "中型魔力藥劑": [
+  "12",
+  "Medium Mana Flask",
+  "Mana_Flasks"
+ ],
+ "良質魔力藥劑": [
+  "12",
+  "Greater Mana Flask",
+  "Mana_Flasks"
+ ],
+ "優質魔力藥劑": [
+  "12",
+  "Grand Mana Flask",
+  "Mana_Flasks"
+ ],
+ "巨型魔力藥劑": [
+  "12",
+  "Giant Mana Flask",
+  "Mana_Flasks"
+ ],
+ "高階魔力藥劑": [
+  "12",
+  "Colossal Mana Flask",
+  "Mana_Flasks"
+ ],
+ "巨大魔力藥劑": [
+  "12",
+  "Gargantuan Mana Flask",
+  "Mana_Flasks"
+ ],
+ "卓越魔力藥劑": [
+  "12",
+  "Transcendent Mana Flask",
+  "Mana_Flasks"
+ ],
+ "終極魔力藥劑": [
+  "12",
+  "Ultimate Mana Flask",
+  "Mana_Flasks"
+ ],
+ "貧血藥劑": [
+  "12",
+  "Anemic Flask",
+  "Mana_Flasks"
+ ],
+ "國王首級": [
+  "32",
+  "Head of the King",
+  "Map_Fragments"
+ ],
+ "裂痕領主囊腫": [
+  "22",
+  "Breachlord Sac",
+  "Map_Fragments"
+ ],
+ "再鑄三曲": [
+  "22",
+  "The Triskelion Reforged",
+  "Map_Fragments"
+ ],
+ "覲見國王": [
+  "11",
+  "An Audience with the King",
+  "Map_Fragments"
+ ],
+ "骷髏馬克的邀請": [
+  "11",
+  "Kulemaks Invitation",
+  "Map_Fragments"
+ ],
+ "渡鴉之映": [
+  "11",
+  "Ravens Reflection",
+  "Map_Fragments"
+ ],
+ "艾斯祖太之偶": [
+  "11",
+  "Idol of Estazunti",
+  "Map_Fragments"
+ ],
+ "怯懦之運": [
+  "11",
+  "Cowardly Fate",
+  "Map_Fragments"
+ ],
+ "致命之運": [
+  "11",
+  "Deadly Fate",
+  "Map_Fragments"
+ ],
+ "勝利之運": [
+  "11",
+  "Victorious Fate",
+  "Map_Fragments"
+ ],
+ "幻像異界": [
+  "11",
+  "Simulacrum",
+  "Map_Fragments"
+ ],
+ "聖綻之花": [
+  "11",
+  "Sacred Bloom",
+  "Map_Fragments"
+ ],
+ "阿德爾的傳奇": [
+  "11",
+  "Aldurs Saga",
+  "Omen"
+ ],
+ "梅德偉的傳奇": [
+  "11",
+  "Medveds Saga",
+  "Omen"
+ ],
+ "沃拉娜的傳奇": [
+  "11",
+  "Voranas Saga",
+  "Omen"
+ ],
+ "烏特雷的傳奇": [
+  "11",
+  "Uhtreds Saga",
+  "Omen"
+ ],
+ "奧爾羅斯的傳奇": [
+  "11",
+  "Olroths Saga",
+  "Omen"
+ ],
+ "刷新之兆": [
+  "11",
+  "Omen of Refreshment",
+  "Omen"
+ ],
+ "復興之兆": [
+  "11",
+  "Omen of Resurgence",
+  "Omen"
+ ],
+ "改善之兆": [
+  "11",
+  "Omen of Amelioration",
+  "Omen"
+ ],
+ "削切之兆": [
+  "11",
+  "Omen of Whittling",
+  "Omen"
+ ],
+ "左旋抺除之兆": [
+  "11",
+  "Omen of Sinistral Erasure",
+  "Omen"
+ ],
+ "右旋抺除之兆": [
+  "11",
+  "Omen of Dextral Erasure",
+  "Omen"
+ ],
+ "左旋煉金之兆": [
+  "11",
+  "Omen of Sinistral Alchemy",
+  "Omen"
+ ],
+ "右旋煉金之兆": [
+  "11",
+  "Omen of Dextral Alchemy",
+  "Omen"
+ ],
+ "左旋加冕之兆": [
+  "11",
+  "Omen of Sinistral Coronation",
+  "Omen"
+ ],
+ "右旋加冕之兆": [
+  "11",
+  "Omen of Dextral Coronation",
+  "Omen"
+ ],
+ "腐化之兆": [
+  "11",
+  "Omen of Corruption",
+  "Omen"
+ ],
+ "大幅提升之兆": [
+  "11",
+  "Omen of Greater Exaltation",
+  "Omen"
+ ],
+ "左旋提升之兆": [
+  "11",
+  "Omen of Sinistral Exaltation",
+  "Omen"
+ ],
+ "右旋提升之兆": [
+  "11",
+  "Omen of Dextral Exaltation",
+  "Omen"
+ ],
+ "大幅廢止之兆": [
+  "11",
+  "Omen of Greater Annulment",
+  "Omen"
+ ],
+ "左旋廢止之兆": [
+  "11",
+  "Omen of Sinistral Annulment",
+  "Omen"
+ ],
+ "右旋廢止之兆": [
+  "11",
+  "Omen of Dextral Annulment",
+  "Omen"
+ ],
+ "回應祈禱之兆": [
+  "11",
+  "Omen of Answered Prayers",
+  "Omen"
+ ],
+ "密室之兆": [
+  "11",
+  "Omen of Secret Compartments",
+  "Omen"
+ ],
+ "狩獵之兆": [
+  "11",
+  "Omen of the Hunt",
+  "Omen"
+ ],
+ "增援之兆": [
+  "11",
+  "Omen of Reinforcements",
+  "Omen"
+ ],
+ "均勻喜悅之兆": [
+  "11",
+  "Omen of Homogenising Exaltation",
+  "Omen"
+ ],
+ "均勻加冕之兆": [
+  "11",
+  "Omen of Homogenising Coronation",
+  "Omen"
+ ],
+ "博弈之兆": [
+  "11",
+  "Omen of Gambling",
+  "Omen"
+ ],
+ "還價之兆": [
+  "11",
+  "Omen of Bartering",
+  "Omen"
+ ],
+ "重組之兆": [
+  "11",
+  "Omen of Recombination",
+  "Omen"
+ ],
+ "祝福之兆": [
+  "11",
+  "Omen of the Blessed",
+  "Omen"
+ ],
+ "混沌稀有度之兆": [
+  "11",
+  "Omen of Chaotic Rarity",
+  "Waystones"
+ ],
+ "混沌數量之兆": [
+  "11",
+  "Omen of Chaotic Quantity",
+  "Waystones"
+ ],
+ "混沌怪物之兆": [
+  "11",
+  "Omen of Chaotic Monsters",
+  "Waystones"
+ ],
+ "混沌效用之兆": [
+  "11",
+  "Omen of Chaotic Effectiveness",
+  "Waystones"
+ ],
+ "機會之兆": [
+  "11",
+  "Omen of Chance",
+  "Omen"
+ ],
+ "遠古之兆": [
+  "11",
+  "Omen of the Ancients",
+  "Omen"
+ ],
+ "聖化之兆": [
+  "11",
+  "Omen of Sanctification",
+  "Omen"
+ ],
+ "右旋結晶之兆": [
+  "11",
+  "Omen of Dextral Crystallisation",
+  "Omen"
+ ],
+ "左旋結晶之兆": [
+  "11",
+  "Omen of Sinistral Crystallisation",
+  "Omen"
+ ],
+ "催化喜悅之兆": [
+  "11",
+  "Omen of Catalysing Exaltation",
+  "Omen"
+ ],
+ "深淵迴響之兆": [
+  "11",
+  "Omen of Abyssal Echoes",
+  "Omen"
+ ],
+ "領主之兆": [
+  "11",
+  "Omen of the Sovereign",
+  "Omen"
+ ],
+ "諸侯之兆": [
+  "11",
+  "Omen of the Liege",
+  "Omen"
+ ],
+ "黑血者之兆": [
+  "11",
+  "Omen of the Blackblooded",
+  "Omen"
+ ],
+ "腐敗之兆": [
+  "11",
+  "Omen of Putrefaction",
+  "Omen"
+ ],
+ "光明之兆": [
+  "11",
+  "Omen of Light",
+  "Omen"
+ ],
+ "左旋死靈術之兆": [
+  "11",
+  "Omen of Sinistral Necromancy",
+  "Omen"
+ ],
+ "右旋死靈術之兆": [
+  "11",
+  "Omen of Dextral Necromancy",
+  "Omen"
+ ],
+ "鈍斧": [
+  "23",
+  "Dull Hatchet",
+  "One_Hand_Axes"
+ ],
+ "鉤斧": [
+  "23",
+  "Hook Axe",
+  "One_Hand_Axes"
+ ],
+ "鉤刺斧": [
+  "23",
+  "Bearded Axe",
+  "One_Hand_Axes"
+ ],
+ "加長砍斧": [
+  "23",
+  "Extended Cleaver",
+  "One_Hand_Axes"
+ ],
+ "強盜斧": [
+  "23",
+  "Bandit Hatchet",
+  "One_Hand_Axes"
+ ],
+ "新月斧": [
+  "23",
+  "Crescent Axe",
+  "One_Hand_Axes"
+ ],
+ "雕刻斧": [
+  "23",
+  "Carving Hatchet",
+  "One_Hand_Axes"
+ ],
+ "獻祭斧": [
+  "23",
+  "Sacrificial Axe",
+  "One_Hand_Axes"
+ ],
+ "登船斧": [
+  "23",
+  "Boarding Hatchet",
+  "One_Hand_Axes"
+ ],
+ "狂怒砍斧": [
+  "23",
+  "Fury Cleaver",
+  "One_Hand_Axes"
+ ],
+ "戰斧": [
+  "23",
+  "Battle Axe",
+  "One_Hand_Axes"
+ ],
+ "粗劣砍斧": [
+  "23",
+  "Profane Cleaver",
+  "One_Hand_Axes"
+ ],
+ "驚懼符文": [
+  "23",
+  "Dread Hatchet",
+  "One_Hand_Axes"
+ ],
+ "木製棍棒": [
+  "23",
+  "Wooden Club",
+  "One_Hand_Maces"
+ ],
+ "鍛造錘": [
+  "23",
+  "Smithing Hammer",
+  "One_Hand_Maces"
+ ],
+ "纖細之錘": [
+  "23",
+  "Slim Mace",
+  "One_Hand_Maces"
+ ],
+ "鈍釘木棒": [
+  "23",
+  "Spiked Club",
+  "One_Hand_Maces"
+ ],
+ "戰鎬": [
+  "23",
+  "Warpick",
+  "One_Hand_Maces"
+ ],
+ "華麗之錘": [
+  "23",
+  "Plated Mace",
+  "One_Hand_Maces"
+ ],
+ "強盜之錘": [
+  "23",
+  "Brigand Mace",
+  "One_Hand_Maces"
+ ],
+ "建造錘": [
+  "23",
+  "Construct Hammer",
+  "One_Hand_Maces"
+ ],
+ "晨星": [
+  "23",
+  "Morning Star",
+  "One_Hand_Maces"
+ ],
+ "玉製棍棒": [
+  "23",
+  "Jade Club",
+  "One_Hand_Maces"
+ ],
+ "流明之錘": [
+  "23",
+  "Lumen Mace",
+  "One_Hand_Maces"
+ ],
+ "詛咒之錘": [
+  "23",
+  "Execratus Hammer",
+  "One_Hand_Maces"
+ ],
+ "磨難棍棒": [
+  "23",
+  "Torment Club",
+  "One_Hand_Maces"
+ ],
+ "符煉磨難棍棒": [
+  "23",
+  "Runemastered Torment Club",
+  "One_Hand_Maces"
+ ],
+ "卡爾葛鍛造錘": [
+  "23",
+  "Kalguuran Forgehammer",
+  "One_Hand_Maces"
+ ],
+ "升溫之錘": [
+  "23",
+  "Calescent Hammer",
+  "One_Hand_Maces"
+ ],
+ "閃光之錘": [
+  "23",
+  "Flared Mace",
+  "One_Hand_Maces"
+ ],
+ "戰鬥鎬": [
+  "23",
+  "Battle Pick",
+  "One_Hand_Maces"
+ ],
+ "行軍之錘": [
+  "23",
+  "Marching Mace",
+  "One_Hand_Maces"
+ ],
+ "符鍛行軍之錘": [
+  "23",
+  "Runeforged Marching Mace",
+  "One_Hand_Maces"
+ ],
+ "盜賊之錘": [
+  "23",
+  "Bandit Mace",
+  "One_Hand_Maces"
+ ],
+ "建構之錘": [
+  "23",
+  "Structured Hammer",
+  "One_Hand_Maces"
+ ],
+ "符鍛木製棍棒": [
+  "23",
+  "Runeforged Wooden Club",
+  "One_Hand_Maces"
+ ],
+ "符煉木製棍棒": [
+  "23",
+  "Runemastered Wooden Club",
+  "One_Hand_Maces"
+ ],
+ "符鍛纖細之錘": [
+  "23",
+  "Runeforged Slim Mace",
+  "One_Hand_Maces"
+ ],
+ "符鍛鈍釘木棒": [
+  "23",
+  "Runeforged Spiked Club",
+  "One_Hand_Maces"
+ ],
+ "符鍛戰鎬": [
+  "23",
+  "Runeforged Warpick",
+  "One_Hand_Maces"
+ ],
+ "符鍛卡爾葛鍛造錘": [
+  "23",
+  "Runeforged Kalguuran Forgehammer",
+  "One_Hand_Maces"
+ ],
+ "符鍛晨星": [
+  "23",
+  "Runeforged Morning Star",
+  "One_Hand_Maces"
+ ],
+ "輪緣之錘": [
+  "23",
+  "Flanged Mace",
+  "One_Hand_Maces"
+ ],
+ "皇冠之錘": [
+  "23",
+  "Crown Mace",
+  "One_Hand_Maces"
+ ],
+ "熔火之錘": [
+  "23",
+  "Molten Hammer",
+  "One_Hand_Maces"
+ ],
+ "鬥爭鎬": [
+  "23",
+  "Strife Pick",
+  "One_Hand_Maces"
+ ],
+ "強化之錘": [
+  "23",
+  "Fortified Hammer",
+  "One_Hand_Maces"
+ ],
+ "劫掠之錘": [
+  "23",
+  "Marauding Mace",
+  "One_Hand_Maces"
+ ],
+ "艾古亞棍棒": [
+  "23",
+  "Akoyan Club",
+  "One_Hand_Maces"
+ ],
+ "黃金之刃": [
+  "23",
+  "Golden Blade",
+  "One_Hand_Swords"
+ ],
+ "短劍": [
+  "23",
+  "Shortsword",
+  "One_Hand_Swords"
+ ],
+ "闊劍": [
+  "23",
+  "Broadsword",
+  "One_Hand_Swords"
+ ],
+ "聖域之劍": [
+  "23",
+  "Sanctuary Sword",
+  "One_Hand_Swords"
+ ],
+ "短彎刀": [
+  "23",
+  "Scimitar",
+  "One_Hand_Swords"
+ ],
+ "焦黑短劍": [
+  "23",
+  "Charred Shortsword",
+  "One_Hand_Swords"
+ ],
+ "鐮劍": [
+  "23",
+  "Sickle Sword",
+  "One_Hand_Swords"
+ ],
+ "殘暴之刃": [
+  "23",
+  "Slaughter Blade",
+  "One_Hand_Swords"
+ ],
+ "貴重刀刃": [
+  "23",
+  "Treasured Blade",
+  "One_Hand_Swords"
+ ],
+ "軍用長刃": [
+  "23",
+  "Cutlass",
+  "One_Hand_Swords"
+ ],
+ "符文短劍": [
+  "23",
+  "Runic Shortsword",
+  "One_Hand_Swords"
+ ],
+ "柯庇斯彎刀": [
+  "23",
+  "Kopis",
+  "One_Hand_Swords"
+ ],
+ "指揮官劍": [
+  "23",
+  "Commander Sword",
+  "One_Hand_Swords"
+ ],
+ "厚背刀": [
+  "23",
+  "Falchion",
+  "One_Hand_Swords"
+ ],
+ "歌德長劍": [
+  "23",
+  "Gothic Sword",
+  "One_Hand_Swords"
+ ],
+ "黑暗劍": [
+  "23",
+  "Dark Blade",
+  "One_Hand_Swords"
+ ],
+ "哀悼長劍": [
+  "23",
+  "Mortuary Sword",
+  "One_Hand_Swords"
+ ],
+ "軍刀": [
+  "23",
+  "Sabre",
+  "One_Hand_Swords"
+ ],
+ "熔火短劍": [
+  "23",
+  "Molten Shortsword",
+  "One_Hand_Swords"
+ ],
+ "梅瑟劍": [
+  "23",
+  "Messer",
+  "One_Hand_Swords"
+ ],
+ "彎刀": [
+  "23",
+  "Machete",
+  "One_Hand_Swords"
+ ],
+ "卡爾葛短劍": [
+  "23",
+  "Kalguuran Shortsword",
+  "One_Hand_Swords"
+ ],
+ "帝國之劍": [
+  "23",
+  "Imperial Sword",
+  "One_Hand_Swords"
+ ],
+ "血族長劍": [
+  "23",
+  "Vampiric Sword",
+  "One_Hand_Swords"
+ ],
+ "時空之刃": [
+  "23",
+  "Temporal Blade",
+  "One_Hand_Swords"
+ ],
+ "符鍛短劍": [
+  "23",
+  "Runeforged Shortsword",
+  "One_Hand_Swords"
+ ],
+ "符鍛聖域之劍": [
+  "23",
+  "Runeforged Sanctuary Sword",
+  "One_Hand_Swords"
+ ],
+ "遠古危機碎片": [
+  "11",
+  "Ancient Crisis Fragment",
+  "Pinnacle_Keys"
+ ],
+ "褪色危機碎片": [
+  "11",
+  "Faded Crisis Fragment",
+  "Pinnacle_Keys"
+ ],
+ "風化危機碎片": [
+  "11",
+  "Weathered Crisis Fragment",
+  "Pinnacle_Keys"
+ ],
+ "第一災厄碎片": [
+  "11",
+  "Primary Calamity Fragment",
+  "Pinnacle_Keys"
+ ],
+ "第二災厄碎片": [
+  "11",
+  "Secondary Calamity Fragment",
+  "Pinnacle_Keys"
+ ],
+ "第三災厄碎片": [
+  "11",
+  "Tertiary Calamity Fragment",
+  "Pinnacle_Keys"
+ ],
+ "原初光輝": [
+  "11",
+  "Origin Spark",
+  "Pinnacle_Keys"
+ ],
+ "闇影呼喚": [
+  "11",
+  "Call of the Shadows",
+  "Pinnacle_Keys"
+ ],
+ "瑟薇拉的第一圖印": [
+  "11",
+  "Seviras First Signet",
+  "Pinnacle_Keys"
+ ],
+ "瑟薇拉的第二圖印": [
+  "11",
+  "Seviras Second Signet",
+  "Pinnacle_Keys"
+ ],
+ "瑟薇拉的第三圖印": [
+  "11",
+  "Seviras Third Signet",
+  "Pinnacle_Keys"
+ ],
+ "原初搖籃": [
+  "22",
+  "Origin Cradle",
+  "Pinnacle_Keys"
+ ],
+ "原初核心": [
+  "22",
+  "Origin Core",
+  "Pinnacle_Keys"
+ ],
+ "纏繞細杖": [
+  "14",
+  "Wrapped Quarterstaff",
+  "Quarterstaves"
+ ],
+ "加長細杖": [
+  "14",
+  "Long Quarterstaff",
+  "Quarterstaves"
+ ],
+ "歌德細杖": [
+  "14",
+  "Gothic Quarterstaff",
+  "Quarterstaves"
+ ],
+ "裂紋細杖": [
+  "14",
+  "Crackling Quarterstaff",
+  "Quarterstaves"
+ ],
+ "新月細杖": [
+  "14",
+  "Crescent Quarterstaff",
+  "Quarterstaves"
+ ],
+ "鋼尖細杖": [
+  "14",
+  "Steelpoint Quarterstaff",
+  "Quarterstaves"
+ ],
+ "斬割細杖": [
+  "14",
+  "Slicing Quarterstaff",
+  "Quarterstaves"
+ ],
+ "屏障細杖": [
+  "14",
+  "Barrier Quarterstaff",
+  "Quarterstaves"
+ ],
+ "堅固細杖": [
+  "14",
+  "Hefty Quarterstaff",
+  "Quarterstaves"
+ ],
+ "平滑細杖": [
+  "14",
+  "Smooth Quarterstaff",
+  "Quarterstaves"
+ ],
+ "靈魂細杖": [
+  "14",
+  "Anima Quarterstaff",
+  "Quarterstaves"
+ ],
+ "優雅細杖": [
+  "14",
+  "Graceful Quarterstaff",
+  "Quarterstaves"
+ ],
+ "亙古細杖": [
+  "14",
+  "Aeonic Quarterstaff",
+  "Quarterstaves"
+ ],
+ "延伸細杖": [
+  "14",
+  "Reaching Quarterstaff",
+  "Quarterstaves"
+ ],
+ "野蠻細杖": [
+  "14",
+  "Barbarous Quarterstaff",
+  "Quarterstaves"
+ ],
+ "電弧細杖": [
+  "14",
+  "Arcing Quarterstaff",
+  "Quarterstaves"
+ ],
+ "月盈細杖": [
+  "14",
+  "Waxing Quarterstaff",
+  "Quarterstaves"
+ ],
+ "帶刃細杖": [
+  "14",
+  "Bladed Quarterstaff",
+  "Quarterstaves"
+ ],
+ "守護細杖": [
+  "14",
+  "Guardian Quarterstaff",
+  "Quarterstaves"
+ ],
+ "符鍛纏繞細杖": [
+  "14",
+  "Runeforged Wrapped Quarterstaff",
+  "Quarterstaves"
+ ],
+ "符鍛加長細杖": [
+  "14",
+  "Runeforged Long Quarterstaff",
+  "Quarterstaves"
+ ],
+ "符煉加長細杖": [
+  "14",
+  "Runemastered Long Quarterstaff",
+  "Quarterstaves"
+ ],
+ "符鍛歌德細杖": [
+  "14",
+  "Runeforged Gothic Quarterstaff",
+  "Quarterstaves"
+ ],
+ "符煉歌德細杖": [
+  "14",
+  "Runemastered Gothic Quarterstaff",
+  "Quarterstaves"
+ ],
+ "符鍛新月細杖": [
+  "14",
+  "Runeforged Crescent Quarterstaff",
+  "Quarterstaves"
+ ],
+ "符鍛鋼尖細杖": [
+  "14",
+  "Runeforged Steelpoint Quarterstaff",
+  "Quarterstaves"
+ ],
+ "邪惡細杖": [
+  "14",
+  "Sinister Quarterstaff",
+  "Quarterstaves"
+ ],
+ "月神細杖": [
+  "14",
+  "Lunar Quarterstaff",
+  "Quarterstaves"
+ ],
+ "打擊細杖": [
+  "14",
+  "Striking Quarterstaff",
+  "Quarterstaves"
+ ],
+ "雷霆細杖": [
+  "14",
+  "Bolting Quarterstaff",
+  "Quarterstaves"
+ ],
+ "神禦細杖": [
+  "14",
+  "Aegis Quarterstaff",
+  "Quarterstaves"
+ ],
+ "剃刃細杖": [
+  "14",
+  "Razor Quarterstaff",
+  "Quarterstaves"
+ ],
+ "碎顱細杖": [
+  "14",
+  "Skullcrusher Quarterstaff",
+  "Quarterstaves"
+ ],
+ "夢境細杖": [
+  "14",
+  "Dreaming Quarterstaff",
+  "Quarterstaves"
+ ],
+ "虔誠細杖": [
+  "14",
+  "Pious Quarterstaff",
+  "Quarterstaves"
+ ],
+ "庇護細杖": [
+  "14",
+  "Warding Quarterstaff",
+  "Quarterstaves"
+ ],
+ "符煉庇護細杖": [
+  "14",
+  "Runemastered Warding Quarterstaff",
+  "Quarterstaves"
+ ],
+ "寬頭箭袋": [
+  "23",
+  "Broadhead Quiver",
+  "Quivers"
+ ],
+ "火焰箭袋": [
+  "23",
+  "Fire Quiver",
+  "Quivers"
+ ],
+ "聖禮箭袋": [
+  "23",
+  "Sacral Quiver",
+  "Quivers"
+ ],
+ "雙尖箭袋": [
+  "23",
+  "Two-Point Quiver",
+  "Quivers"
+ ],
+ "鈍箭袋": [
+  "23",
+  "Blunt Quiver",
+  "Quivers"
+ ],
+ "劇毒箭袋": [
+  "23",
+  "Toxic Quiver",
+  "Quivers"
+ ],
+ "鋸齒箭袋": [
+  "23",
+  "Serrated Quiver",
+  "Quivers"
+ ],
+ "灌注箭袋": [
+  "23",
+  "Primed Quiver",
+  "Quivers"
+ ],
+ "穿透箭袋": [
+  "23",
+  "Penetrating Quiver",
+  "Quivers"
+ ],
+ "速射箭袋": [
+  "23",
+  "Volant Quiver",
+  "Quivers"
+ ],
+ "內臟箭袋": [
+  "23",
+  "Visceral Quiver",
+  "Quivers"
+ ],
+ "古甕聖物": [
+  "12",
+  "Urn Relic",
+  "Relics"
+ ],
+ "陶罐聖物": [
+  "13",
+  "Amphora Relic",
+  "Relics"
+ ],
+ "器皿聖物": [
+  "14",
+  "Vase Relic",
+  "Relics"
+ ],
+ "草紙聖物": [
+  "21",
+  "Seal Relic",
+  "Relics"
+ ],
+ "寶箱聖物": [
+  "22",
+  "Coffer Relic",
+  "Relics"
+ ],
+ "聖經聖物": [
+  "31",
+  "Tapestry Relic",
+  "Relics"
+ ],
+ "香爐聖物": [
+  "41",
+  "Incense Relic",
+  "Relics"
+ ],
+ "金環": [
+  "11",
+  "Golden Hoop",
+  "Rings"
+ ],
+ "鍛鐵戒指": [
+  "11",
+  "Iron Ring",
+  "Rings"
+ ],
+ "青金石戒指": [
+  "11",
+  "Lazuli Ring",
+  "Rings"
+ ],
+ "紅玉戒指": [
+  "11",
+  "Ruby Ring",
+  "Rings"
+ ],
+ "藍玉戒指": [
+  "11",
+  "Sapphire Ring",
+  "Rings"
+ ],
+ "黃玉戒指": [
+  "11",
+  "Topaz Ring",
+  "Rings"
+ ],
+ "紫晶戒指": [
+  "11",
+  "Amethyst Ring",
+  "Rings"
+ ],
+ "綠寶石戒指": [
+  "11",
+  "Emerald Ring",
+  "Rings"
+ ],
+ "珍珠戒指": [
+  "11",
+  "Pearl Ring",
+  "Rings"
+ ],
+ "三相戒指": [
+  "11",
+  "Prismatic Ring",
+  "Rings"
+ ],
+ "金光戒指": [
+  "11",
+  "Gold Ring",
+  "Rings"
+ ],
+ "潛能之戒": [
+  "11",
+  "Unset Ring",
+  "Rings"
+ ],
+ "深淵之記": [
+  "11",
+  "Abyssal Signet",
+  "Rings"
+ ],
+ "雙玉戒指": [
+  "11",
+  "Two-Stone Ring",
+  "Rings"
+ ],
+ "恆生之戒": [
+  "11",
+  "Biostatic Ring",
+  "Rings"
+ ],
+ "維生之戒": [
+  "11",
+  "Vitalic Ring",
+  "Rings"
+ ],
+ "憶念之戒": [
+  "11",
+  "Mnemonic Ring",
+  "Rings"
+ ],
+ "動力之戒": [
+  "11",
+  "Kinetic Ring",
+  "Rings"
+ ],
+ "夢境之戒": [
+  "11",
+  "Oneiric Ring",
+  "Rings"
+ ],
+ "抓取之戒": [
+  "11",
+  "Grasping Ring",
+  "Rings"
+ ],
+ "戒指": [
+  "11",
+  "Ring",
+  "Rings"
+ ],
+ "幽暗戒指": [
+  "11",
+  "Dusk Ring",
+  "Rings"
+ ],
+ "黃昏戒指": [
+  "11",
+  "Gloam Ring",
+  "Rings"
+ ],
+ "半影戒指": [
+  "11",
+  "Penumbra Ring",
+  "Rings"
+ ],
+ "黑暗戒指": [
+  "11",
+  "Tenebrous Ring",
+  "Rings"
+ ],
+ "裂痕戒指": [
+  "11",
+  "Breach Ring",
+  "Rings"
+ ],
+ "精製裂痕戒指": [
+  "11",
+  "Refined Breach Ring",
+  "Rings"
+ ],
+ "雜響權杖": [
+  "23",
+  "Rattling Sceptre",
+  "Sceptres"
+ ],
+ "魔道權杖": [
+  "23",
+  "Stoic Sceptre",
+  "Sceptres"
+ ],
+ "兇殘權杖": [
+  "23",
+  "Lupine Sceptre",
+  "Sceptres"
+ ],
+ "徵兆權杖": [
+  "23",
+  "Omen Sceptre",
+  "Sceptres"
+ ],
+ "赤色權杖": [
+  "23",
+  "Ochre Sceptre",
+  "Sceptres"
+ ],
+ "神殿權杖": [
+  "23",
+  "Shrine Sceptre",
+  "Sceptres"
+ ],
+ "吞噬權杖": [
+  "23",
+  "Devouring Sceptre",
+  "Sceptres"
+ ],
+ "握扣權杖": [
+  "23",
+  "Clasped Sceptre",
+  "Sceptres"
+ ],
+ "虔誠權杖": [
+  "23",
+  "Devotional Sceptre",
+  "Sceptres"
+ ],
+ "暴怒權杖": [
+  "23",
+  "Wrath Sceptre",
+  "Sceptres"
+ ],
+ "芳香權杖": [
+  "23",
+  "Aromatic Sceptre",
+  "Sceptres"
+ ],
+ "時序權杖": [
+  "23",
+  "Chronal Sceptre",
+  "Sceptres"
+ ],
+ "聖潔權杖": [
+  "23",
+  "Hallowed Sceptre",
+  "Sceptres"
+ ],
+ "硬木長矛": [
+  "14",
+  "Hardwood Spear",
+  "Spears"
+ ],
+ "鐵木長矛": [
+  "14",
+  "Ironhead Spear",
+  "Spears"
+ ],
+ "狩獵長矛": [
+  "14",
+  "Hunting Spear",
+  "Spears"
+ ],
+ "羽翅長矛": [
+  "14",
+  "Winged Spear",
+  "Spears"
+ ],
+ "戰爭長矛": [
+  "14",
+  "War Spear",
+  "Spears"
+ ],
+ "叉狀長矛": [
+  "14",
+  "Forked Spear",
+  "Spears"
+ ],
+ "鉤刺長矛": [
+  "14",
+  "Barbed Spear",
+  "Spears"
+ ],
+ "闊刃長矛": [
+  "14",
+  "Broad Spear",
+  "Spears"
+ ],
+ "十字刃長矛": [
+  "14",
+  "Crossblade Spear",
+  "Spears"
+ ],
+ "海玻璃長矛": [
+  "14",
+  "Seaglass Spear",
+  "Spears"
+ ],
+ "劍刃長矛": [
+  "14",
+  "Bladed Spear",
+  "Spears"
+ ],
+ "突擊長矛": [
+  "14",
+  "Striking Spear",
+  "Spears"
+ ],
+ "螺旋長矛": [
+  "14",
+  "Helix Spear",
+  "Spears"
+ ],
+ "鋼尖長矛": [
+  "14",
+  "Steelhead Spear",
+  "Spears"
+ ],
+ "追獵長矛": [
+  "14",
+  "Coursing Spear",
+  "Spears"
+ ],
+ "迅疾長矛": [
+  "14",
+  "Swift Spear",
+  "Spears"
+ ],
+ "分支長矛": [
+  "14",
+  "Branched Spear",
+  "Spears"
+ ],
+ "鋸齒長矛": [
+  "14",
+  "Jagged Spear",
+  "Spears"
+ ],
+ "巨型長矛": [
+  "14",
+  "Massive Spear",
+  "Spears"
+ ],
+ "符鍛硬木長矛": [
+  "14",
+  "Runeforged Hardwood Spear",
+  "Spears"
+ ],
+ "符鍛鐵木長矛": [
+  "14",
+  "Runeforged Ironhead Spear",
+  "Spears"
+ ],
+ "符煉鐵木長矛": [
+  "14",
+  "Runemastered Ironhead Spear",
+  "Spears"
+ ],
+ "符鍛狩獵長矛": [
+  "14",
+  "Runeforged Hunting Spear",
+  "Spears"
+ ],
+ "符鍛羽翅長矛": [
+  "14",
+  "Runeforged Winged Spear",
+  "Spears"
+ ],
+ "符鍛戰爭長矛": [
+  "14",
+  "Runeforged War Spear",
+  "Spears"
+ ],
+ "符鍛叉狀長矛": [
+  "14",
+  "Runeforged Forked Spear",
+  "Spears"
+ ],
+ "符鍛鉤刺長矛": [
+  "14",
+  "Runeforged Barbed Spear",
+  "Spears"
+ ],
+ "山銅長矛": [
+  "14",
+  "Orichalcum Spear",
+  "Spears"
+ ],
+ "展翼長矛": [
+  "14",
+  "Soaring Spear",
+  "Spears"
+ ],
+ "尖叉長矛": [
+  "14",
+  "Pronged Spear",
+  "Spears"
+ ],
+ "潛獵長矛": [
+  "14",
+  "Stalking Spear",
+  "Spears"
+ ],
+ "翱翔長矛": [
+  "14",
+  "Flying Spear",
+  "Spears"
+ ],
+ "宏偉長矛": [
+  "14",
+  "Grand Spear",
+  "Spears"
+ ],
+ "尖刺長矛": [
+  "14",
+  "Spiked Spear",
+  "Spears"
+ ],
+ "衛者長矛": [
+  "14",
+  "Guardian Spear",
+  "Spears"
+ ],
+ "艾古亞長矛": [
+  "14",
+  "Akoyan Spear",
+  "Spears"
+ ],
+ "神廟長矛": [
+  "14",
+  "Temple Spear",
+  "Spears"
+ ],
+ "灰燼長杖": [
+  "14",
+  "Ashen Staff",
+  "Staves"
+ ],
+ "極寒長杖": [
+  "14",
+  "Gelid Staff",
+  "Staves"
+ ],
+ "電流長杖": [
+  "14",
+  "Voltaic Staff",
+  "Staves"
+ ],
+ "德魯伊長杖": [
+  "14",
+  "Druidic Staff",
+  "Staves"
+ ],
+ "炎植長杖": [
+  "14",
+  "Pyrophyte Staff",
+  "Staves"
+ ],
+ "鳴響長杖": [
+  "14",
+  "Chiming Staff",
+  "Staves"
+ ],
+ "撕裂長杖": [
+  "14",
+  "Rending Staff",
+  "Staves"
+ ],
+ "死神長杖": [
+  "14",
+  "Reaping Staff",
+  "Staves"
+ ],
+ "冰錐長杖": [
+  "14",
+  "Icicle Staff",
+  "Staves"
+ ],
+ "咆哮長杖": [
+  "14",
+  "Roaring Staff",
+  "Staves"
+ ],
+ "麻木長杖": [
+  "14",
+  "Paralysing Staff",
+  "Staves"
+ ],
+ "神化長杖": [
+  "14",
+  "Sanctified Staff",
+  "Staves"
+ ],
+ "黑暗長杖": [
+  "14",
+  "Dark Staff",
+  "Staves"
+ ],
+ "貪婪長杖": [
+  "14",
+  "Ravenous Staff",
+  "Staves"
+ ],
+ "永凍長杖": [
+  "14",
+  "Permafrost Staff",
+  "Staves"
+ ],
+ "[DNT-UNUSED] Unused Staff": [
+  "14",
+  "DNT-UNUSED Unused Staff",
+  "Staves"
+ ],
+ "映像長杖": [
+  "14",
+  "Reflecting Staff",
+  "Staves"
+ ],
+ "棲羽長杖": [
+  "14",
+  "Perching Staff",
+  "Staves"
+ ],
+ "腐木槳": [
+  "14",
+  "Rotwood Oar",
+  "Staves"
+ ],
+ "裂痕碑牌": [
+  "11",
+  "Breach Tablet",
+  "Tablet"
+ ],
+ "探險碑牌": [
+  "11",
+  "Expedition Tablet",
+  "Tablet"
+ ],
+ "譫妄碑牌": [
+  "11",
+  "Delirium Tablet",
+  "Tablet"
+ ],
+ "祭祀碑牌": [
+  "11",
+  "Ritual Tablet",
+  "Tablet"
+ ],
+ "輻照碑牌": [
+  "11",
+  "Irradiated Tablet",
+  "Tablet"
+ ],
+ "總督碑牌": [
+  "11",
+  "Overseer Tablet",
+  "Tablet"
+ ],
+ "深淵碑牌": [
+  "11",
+  "Abyss Tablet",
+  "Tablet"
+ ],
+ "神廟碑牌": [
+  "11",
+  "Temple Tablet",
+  "Tablet"
+ ],
+ "變形魔符": [
+  "22",
+  "Changeling Talisman",
+  "Talismans"
+ ],
+ "蕁麻魔符": [
+  "22",
+  "Nettle Talisman",
+  "Talismans"
+ ],
+ "灰樹皮魔符": [
+  "22",
+  "Cinderbark Talisman",
+  "Talismans"
+ ],
+ "家族魔符": [
+  "22",
+  "Familial Talisman",
+  "Talismans"
+ ],
+ "狂亂魔符": [
+  "22",
+  "Frenzied Talisman",
+  "Talismans"
+ ],
+ "原始魔符": [
+  "22",
+  "Primal Talisman",
+  "Talismans"
+ ],
+ "狂暴魔符": [
+  "22",
+  "Rabid Talisman",
+  "Talismans"
+ ],
+ "惡毒魔符": [
+  "22",
+  "Vicious Talisman",
+  "Talismans"
+ ],
+ "伏特之牙魔符": [
+  "22",
+  "Voltfang Talisman",
+  "Talismans"
+ ],
+ "笨重魔符": [
+  "22",
+  "Lumbering Talisman",
+  "Talismans"
+ ],
+ "咆哮魔符": [
+  "22",
+  "Roaring Talisman",
+  "Talismans"
+ ],
+ "振翼魔符": [
+  "22",
+  "Wingbeat Talisman",
+  "Talismans"
+ ],
+ "譴責魔符": [
+  "22",
+  "Condemned Talisman",
+  "Talismans"
+ ],
+ "狂嚎魔符": [
+  "22",
+  "Howling Talisman",
+  "Talismans"
+ ],
+ "怒火魔符": [
+  "22",
+  "Fury Talisman",
+  "Talismans"
+ ],
+ "殘酷魔符": [
+  "22",
+  "Cruel Talisman",
+  "Talismans"
+ ],
+ "符鍛變形魔符": [
+  "22",
+  "Runeforged Changeling Talisman",
+  "Talismans"
+ ],
+ "符鍛蕁麻魔符": [
+  "22",
+  "Runeforged Nettle Talisman",
+  "Talismans"
+ ],
+ "符煉蕁麻魔符": [
+  "22",
+  "Runemastered Nettle Talisman",
+  "Talismans"
+ ],
+ "符鍛家族魔符": [
+  "22",
+  "Runeforged Familial Talisman",
+  "Talismans"
+ ],
+ "符煉家族魔符": [
+  "22",
+  "Runemastered Familial Talisman",
+  "Talismans"
+ ],
+ "符鍛惡毒魔符": [
+  "22",
+  "Runeforged Vicious Talisman",
+  "Talismans"
+ ],
+ "尖錐魔符": [
+  "22",
+  "Spiny Talisman",
+  "Talismans"
+ ],
+ "燼木魔符": [
+  "22",
+  "Ashbark Talisman",
+  "Talismans"
+ ],
+ "銳爪魔符": [
+  "22",
+  "Fang Talisman",
+  "Talismans"
+ ],
+ "真菌魔符": [
+  "22",
+  "Fungal Talisman",
+  "Talismans"
+ ],
+ "統領魔符": [
+  "22",
+  "Alpha Talisman",
+  "Talismans"
+ ],
+ "聖賢魔符": [
+  "22",
+  "Maji Talisman",
+  "Talismans"
+ ],
+ "荒林魔符": [
+  "22",
+  "Wildwood Talisman",
+  "Talismans"
+ ],
+ "天雷魔符": [
+  "22",
+  "Thunder Talisman",
+  "Talismans"
+ ],
+ "翠玉魔符": [
+  "22",
+  "Jade Talisman",
+  "Talismans"
+ ],
+ "硬木圓盾": [
+  "23",
+  "Hardwood Targe",
+  "Targes"
+ ],
+ "毛皮圓盾": [
+  "23",
+  "Pelage Targe",
+  "Targes"
+ ],
+ "鑲釘圓盾": [
+  "23",
+  "Studded Targe",
+  "Targes"
+ ],
+ "新月圓盾": [
+  "23",
+  "Crescent Targe",
+  "Targes"
+ ],
+ "鑿刻圓盾": [
+  "23",
+  "Chiseled Targe",
+  "Targes"
+ ],
+ "羽毛圓盾": [
+  "23",
+  "Feathered Targe",
+  "Targes"
+ ],
+ "分層圓盾": [
+  "23",
+  "Stratified Targe",
+  "Targes"
+ ],
+ "雕刻圓盾": [
+  "23",
+  "Carved Targe",
+  "Targes"
+ ],
+ "鑲嵌圓盾": [
+  "23",
+  "Mosaic Targe",
+  "Targes"
+ ],
+ "鍍金圓盾": [
+  "23",
+  "Aureate Targe",
+  "Targes"
+ ],
+ "宏偉圓盾": [
+  "23",
+  "Grand Targe",
+  "Targes"
+ ],
+ "鐵木圓盾": [
+  "23",
+  "Ironwood Targe",
+  "Targes"
+ ],
+ "皮襯圓盾": [
+  "23",
+  "Fur-lined Targe",
+  "Targes"
+ ],
+ "傭兵圓盾": [
+  "23",
+  "Mercenary Targe",
+  "Targes"
+ ],
+ "拋光圓盾": [
+  "23",
+  "Polished Targe",
+  "Targes"
+ ],
+ "岩石圓盾": [
+  "23",
+  "Stone Targe",
+  "Targes"
+ ],
+ "飛羽圓盾": [
+  "23",
+  "Avian Targe",
+  "Targes"
+ ],
+ "猛獁圓盾": [
+  "23",
+  "Mammoth Targe",
+  "Targes"
+ ],
+ "巴洛克圓盾": [
+  "23",
+  "Baroque Targe",
+  "Targes"
+ ],
+ "翱翔圓盾": [
+  "23",
+  "Soaring Targe",
+  "Targes"
+ ],
+ "耀金圓盾": [
+  "23",
+  "Golden Targe",
+  "Targes"
+ ],
+ "古老護衛盾": [
+  "23",
+  "DNT-UNUSED Venerable Defender",
+  "Targes"
+ ],
+ "符鍛硬木圓盾": [
+  "23",
+  "Runeforged Hardwood Targe",
+  "Targes"
+ ],
+ "符鍛毛皮圓盾": [
+  "23",
+  "Runeforged Pelage Targe",
+  "Targes"
+ ],
+ "符鍛鑲釘圓盾": [
+  "23",
+  "Runeforged Studded Targe",
+  "Targes"
+ ],
+ "符鍛新月圓盾": [
+  "23",
+  "Runeforged Crescent Targe",
+  "Targes"
+ ],
+ "符鍛鑿刻圓盾": [
+  "23",
+  "Runeforged Chiseled Targe",
+  "Targes"
+ ],
+ "符鍛羽毛圓盾": [
+  "23",
+  "Runeforged Feathered Targe",
+  "Targes"
+ ],
+ "符鍛分層圓盾": [
+  "23",
+  "Runeforged Stratified Targe",
+  "Targes"
+ ],
+ "符鍛雕刻圓盾": [
+  "23",
+  "Runeforged Carved Targe",
+  "Targes"
+ ],
+ "符鍛鑲嵌圓盾": [
+  "23",
+  "Runeforged Mosaic Targe",
+  "Targes"
+ ],
+ "符鍛鍍金圓盾": [
+  "23",
+  "Runeforged Aureate Targe",
+  "Targes"
+ ],
+ "符鍛宏偉圓盾": [
+  "23",
+  "Runeforged Grand Targe",
+  "Targes"
+ ],
+ "符鍛拋光圓盾": [
+  "23",
+  "Runeforged Polished Targe",
+  "Targes"
+ ],
+ "符鍛岩石圓盾": [
+  "23",
+  "Runeforged Stone Targe",
+  "Targes"
+ ],
+ "符鍛飛羽圓盾": [
+  "23",
+  "Runeforged Avian Targe",
+  "Targes"
+ ],
+ "符鍛猛獁圓盾": [
+  "23",
+  "Runeforged Mammoth Targe",
+  "Targes"
+ ],
+ "符鍛巴洛克圓盾": [
+  "23",
+  "Runeforged Baroque Targe",
+  "Targes"
+ ],
+ "符鍛翱翔圓盾": [
+  "23",
+  "Runeforged Soaring Targe",
+  "Targes"
+ ],
+ "符鍛耀金圓盾": [
+  "23",
+  "Runeforged Golden Targe",
+  "Targes"
+ ],
+ "符煉硬木圓盾": [
+  "23",
+  "Runemastered Hardwood Targe",
+  "Targes"
+ ],
+ "符煉新月圓盾": [
+  "23",
+  "Runemastered Crescent Targe",
+  "Targes"
+ ],
+ "符煉古老護衛盾": [
+  "23",
+  "Runemastered Venerable Defender",
+  "Targes"
+ ],
+ "黃金聖炎": [
+  "23",
+  "Golden Flame",
+  "Tower_Shields"
+ ],
+ "朽木塔盾": [
+  "24",
+  "Splintered Tower Shield",
+  "Tower_Shields"
+ ],
+ "彩繪塔盾": [
+  "24",
+  "Painted Tower Shield",
+  "Tower_Shields"
+ ],
+ "加固塔盾": [
+  "24",
+  "Braced Tower Shield",
+  "Tower_Shields"
+ ],
+ "障壁塔盾": [
+  "24",
+  "Barricade Tower Shield",
+  "Tower_Shields"
+ ],
+ "靈像塔盾": [
+  "24",
+  "Effigial Tower Shield",
+  "Tower_Shields"
+ ],
+ "壁壘塔盾": [
+  "24",
+  "Rampart Tower Shield",
+  "Tower_Shields"
+ ],
+ "紋章塔盾": [
+  "24",
+  "Heraldric Tower Shield",
+  "Tower_Shields"
+ ],
+ "岩石塔盾": [
+  "24",
+  "Stone Tower Shield",
+  "Tower_Shields"
+ ],
+ "磨煉塔盾": [
+  "24",
+  "Crucible Tower Shield",
+  "Tower_Shields"
+ ],
+ "先祖塔盾": [
+  "24",
+  "Ancestor Tower Shield",
+  "Tower_Shields"
+ ],
+ "方陣塔盾": [
+  "24",
+  "Phalanx Tower Shield",
+  "Tower_Shields"
+ ],
+ "忤逆塔盾": [
+  "24",
+  "Defiant Tower Shield",
+  "Tower_Shields"
+ ],
+ "黑鋼塔盾": [
+  "24",
+  "Blacksteel Tower Shield",
+  "Tower_Shields"
+ ],
+ "黃金盾牌": [
+  "24",
+  "Golden Shield",
+  "Tower_Shields"
+ ],
+ "陳舊塔盾": [
+  "24",
+  "Aged Tower Shield",
+  "Tower_Shields"
+ ],
+ "金屬塔盾": [
+  "24",
+  "Metalworked Tower Shield",
+  "Tower_Shields"
+ ],
+ "教徒塔盾": [
+  "24",
+  "Cultist Tower Shield",
+  "Tower_Shields"
+ ],
+ "守護塔盾": [
+  "24",
+  "Bulwark Tower Shield",
+  "Tower_Shields"
+ ],
+ "高貴塔盾": [
+  "24",
+  "Noble Tower Shield",
+  "Tower_Shields"
+ ],
+ "黃金塔盾": [
+  "24",
+  "Goldworked Tower Shield",
+  "Tower_Shields"
+ ],
+ "皇族塔盾": [
+  "24",
+  "Royal Tower Shield",
+  "Tower_Shields"
+ ],
+ "要塞塔盾": [
+  "24",
+  "Fortress Tower Shield",
+  "Tower_Shields"
+ ],
+ "瓦爾塔盾": [
+  "24",
+  "Vaal Tower Shield",
+  "Tower_Shields"
+ ],
+ "塔赫亞塔盾": [
+  "24",
+  "Tawhoan Tower Shield",
+  "Tower_Shields"
+ ],
+ "冰川堡壘": [
+  "24",
+  "Glacial Fortress",
+  "Tower_Shields"
+ ],
+ "符鍛朽木塔盾": [
+  "24",
+  "Runeforged Splintered Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛彩繪塔盾": [
+  "24",
+  "Runeforged Painted Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛加固塔盾": [
+  "24",
+  "Runeforged Braced Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛障壁塔盾": [
+  "24",
+  "Runeforged Barricade Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛靈像塔盾": [
+  "24",
+  "Runeforged Effigial Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛壁壘塔盾": [
+  "24",
+  "Runeforged Rampart Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛紋章塔盾": [
+  "24",
+  "Runeforged Heraldric Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛岩石塔盾": [
+  "24",
+  "Runeforged Stone Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛磨煉塔盾": [
+  "24",
+  "Runeforged Crucible Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛先祖塔盾": [
+  "24",
+  "Runeforged Ancestor Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛方陣塔盾": [
+  "24",
+  "Runeforged Phalanx Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛忤逆塔盾": [
+  "24",
+  "Runeforged Defiant Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛黑鋼塔盾": [
+  "24",
+  "Runeforged Blacksteel Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛守護塔盾": [
+  "24",
+  "Runeforged Bulwark Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛高貴塔盾": [
+  "24",
+  "Runeforged Noble Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛黃金塔盾": [
+  "24",
+  "Runeforged Goldworked Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛皇族塔盾": [
+  "24",
+  "Runeforged Royal Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛要塞塔盾": [
+  "24",
+  "Runeforged Fortress Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛瓦爾塔盾": [
+  "24",
+  "Runeforged Vaal Tower Shield",
+  "Tower_Shields"
+ ],
+ "符鍛塔赫亞塔盾": [
+  "24",
+  "Runeforged Tawhoan Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉朽木塔盾": [
+  "24",
+  "Runemastered Splintered Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉彩繪塔盾": [
+  "24",
+  "Runemastered Painted Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉加固塔盾": [
+  "24",
+  "Runemastered Braced Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉障壁塔盾": [
+  "24",
+  "Runemastered Barricade Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉靈像塔盾": [
+  "24",
+  "Runemastered Effigial Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉壁壘塔盾": [
+  "24",
+  "Runemastered Rampart Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉紋章塔盾": [
+  "24",
+  "Runemastered Heraldric Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉磨煉塔盾": [
+  "24",
+  "Runemastered Crucible Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉黑鋼塔盾": [
+  "24",
+  "Runemastered Blacksteel Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉瓦爾塔盾": [
+  "24",
+  "Runemastered Vaal Tower Shield",
+  "Tower_Shields"
+ ],
+ "符煉冰川堡壘": [
+  "24",
+  "Runemastered Glacial Fortress",
+  "Tower_Shields"
+ ],
+ "編籠陷阱": [
+  "22",
+  "Basket Trap",
+  "Traps"
+ ],
+ "陶泥陷阱": [
+  "22",
+  "Clay Trap",
+  "Traps"
+ ],
+ "鉗咬陷阱": [
+  "22",
+  "Clamping Trap",
+  "Traps"
+ ],
+ "甕陷阱": [
+  "22",
+  "Urn Trap",
+  "Traps"
+ ],
+ "火盆陷阱": [
+  "22",
+  "Brazier Trap",
+  "Traps"
+ ],
+ "刀刃陷阱": [
+  "22",
+  "Bladed Trap",
+  "Traps"
+ ],
+ "尖刺陷阱": [
+  "22",
+  "Spike Trap",
+  "Traps"
+ ],
+ "導能陷阱": [
+  "22",
+  "Conduit Trap",
+  "Traps"
+ ],
+ "絆索陷阱": [
+  "22",
+  "Snare Trap",
+  "Traps"
+ ],
+ "誘導陷阱": [
+  "22",
+  "Lead Trap",
+  "Traps"
+ ],
+ "獎章陷阱": [
+  "22",
+  "Medallion Trap",
+  "Traps"
+ ],
+ "發條陷阱": [
+  "22",
+  "Clockwork Trap",
+  "Traps"
+ ],
+ "精製陷阱": [
+  "22",
+  "Refined Trap",
+  "Traps"
+ ],
+ "捕獸陷阱": [
+  "22",
+  "Jaw Trap",
+  "Traps"
+ ],
+ "陶罐陷阱": [
+  "22",
+  "Amphora Trap",
+  "Traps"
+ ],
+ "縱火陷阱": [
+  "22",
+  "Arsonists Trap",
+  "Traps"
+ ],
+ "致命陷阱": [
+  "22",
+  "Lethal Trap",
+  "Traps"
+ ],
+ "電流陷阱": [
+  "22",
+  "Voltaic Trap",
+  "Traps"
+ ],
+ "鉤索陷阱": [
+  "22",
+  "Hook Trap",
+  "Traps"
+ ],
+ "重型陷阱": [
+  "22",
+  "Heavy Trap",
+  "Traps"
+ ],
+ "機械陷阱": [
+  "22",
+  "Mechanised Trap",
+  "Traps"
+ ],
+ "傑作陷阱": [
+  "22",
+  "Masterwork Trap",
+  "Traps"
+ ],
+ "巨靈之幣": [
+  "11",
+  "Djinn Barya",
+  "Trial_Coins"
+ ],
+ "力量的測試代幣": [
+  "11",
+  "Test of Strength Barya",
+  "Trial_Coins"
+ ],
+ "意志的測試代幣": [
+  "11",
+  "Test of Will Barya",
+  "Trial_Coins"
+ ],
+ "計謀的測試代幣": [
+  "11",
+  "Test of Cunning Barya",
+  "Trial_Coins"
+ ],
+ "時間的測試代幣": [
+  "11",
+  "Test of Time Barya",
+  "Trial_Coins"
+ ],
+ "分裂巨斧": [
+  "24",
+  "Splitting Greataxe",
+  "Two_Hand_Axes"
+ ],
+ "輕巧斧槍": [
+  "24",
+  "Light Halberd",
+  "Two_Hand_Axes"
+ ],
+ "處刑者巨斧": [
+  "24",
+  "Executioner Greataxe",
+  "Two_Hand_Axes"
+ ],
+ "拱形巨斧": [
+  "24",
+  "Arched Greataxe",
+  "Two_Hand_Axes"
+ ],
+ "優雅長柄刀": [
+  "24",
+  "Elegant Glaive",
+  "Two_Hand_Axes"
+ ],
+ "野蠻巨斧": [
+  "24",
+  "Savage Greataxe",
+  "Two_Hand_Axes"
+ ],
+ "撕扯斧槍": [
+  "24",
+  "Rending Halberd",
+  "Two_Hand_Axes"
+ ],
+ "鋸齒巨斧": [
+  "24",
+  "Jagged Greataxe",
+  "Two_Hand_Axes"
+ ],
+ "收割者長柄刀": [
+  "24",
+  "Reaver Glaive",
+  "Two_Hand_Axes"
+ ],
+ "餘燼巨斧": [
+  "24",
+  "Ember Greataxe",
+  "Two_Hand_Axes"
+ ],
+ "儀式斧槍": [
+  "24",
+  "Ceremonial Halberd",
+  "Two_Hand_Axes"
+ ],
+ "豐碑巨斧": [
+  "24",
+  "Monument Greataxe",
+  "Two_Hand_Axes"
+ ],
+ "邪惡巨斧": [
+  "24",
+  "Vile Greataxe",
+  "Two_Hand_Axes"
+ ],
+ "伐倒巨棍棒": [
+  "24",
+  "Felled Greatclub",
+  "Two_Hand_Maces"
+ ],
+ "橡木巨錘": [
+  "24",
+  "Oak Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "鍛造重錘": [
+  "24",
+  "Forge Maul",
+  "Two_Hand_Maces"
+ ],
+ "鑲釘巨棍棒": [
+  "24",
+  "Studded Greatclub",
+  "Two_Hand_Maces"
+ ],
+ "教徒巨錘": [
+  "24",
+  "Cultist Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "神殿重錘": [
+  "24",
+  "Temple Maul",
+  "Two_Hand_Maces"
+ ],
+ "麻木巨錘": [
+  "24",
+  "Leaden Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "崩毀重錘": [
+  "24",
+  "Crumbling Maul",
+  "Two_Hand_Maces"
+ ],
+ "尖銳重錘": [
+  "24",
+  "Pointed Maul",
+  "Two_Hand_Maces"
+ ],
+ "圖騰巨棍棒": [
+  "24",
+  "Totemic Greatclub",
+  "Two_Hand_Maces"
+ ],
+ "巨釘錘": [
+  "24",
+  "Greatmace",
+  "Two_Hand_Maces"
+ ],
+ "精準巨錘": [
+  "24",
+  "Precise Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "巨型重錘": [
+  "24",
+  "Giant Maul",
+  "Two_Hand_Maces"
+ ],
+ "蛇木巨錘": [
+  "24",
+  "Snakewood Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "鐵匠重錘": [
+  "24",
+  "Blacksmith Maul",
+  "Two_Hand_Maces"
+ ],
+ "狂熱巨錘": [
+  "24",
+  "Zealot Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "莊嚴重錘": [
+  "24",
+  "Solemn Maul",
+  "Two_Hand_Maces"
+ ],
+ "重型巨錘": [
+  "24",
+  "Heavy Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "崩解重錘": [
+  "24",
+  "Disintegrating Maul",
+  "Two_Hand_Maces"
+ ],
+ "符鍛伐倒巨棍棒": [
+  "24",
+  "Runeforged Felled Greatclub",
+  "Two_Hand_Maces"
+ ],
+ "符煉伐倒巨棍棒": [
+  "24",
+  "Runemastered Felled Greatclub",
+  "Two_Hand_Maces"
+ ],
+ "符鍛橡木巨錘": [
+  "24",
+  "Runeforged Oak Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "符煉橡木巨錘": [
+  "24",
+  "Runemastered Oak Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "符鍛鍛造重錘": [
+  "24",
+  "Runeforged Forge Maul",
+  "Two_Hand_Maces"
+ ],
+ "符鍛鑲釘巨棍棒": [
+  "24",
+  "Runeforged Studded Greatclub",
+  "Two_Hand_Maces"
+ ],
+ "符煉鑲釘巨棍棒": [
+  "24",
+  "Runemastered Studded Greatclub",
+  "Two_Hand_Maces"
+ ],
+ "符鍛教徒巨錘": [
+  "24",
+  "Runeforged Cultist Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "符鍛神殿重錘": [
+  "24",
+  "Runeforged Temple Maul",
+  "Two_Hand_Maces"
+ ],
+ "符鍛麻木巨錘": [
+  "24",
+  "Runeforged Leaden Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "符鍛崩毀重錘": [
+  "24",
+  "Runeforged Crumbling Maul",
+  "Two_Hand_Maces"
+ ],
+ "符鍛尖銳重錘": [
+  "24",
+  "Runeforged Pointed Maul",
+  "Two_Hand_Maces"
+ ],
+ "鐵砧重錘": [
+  "24",
+  "Anvil Maul",
+  "Two_Hand_Maces"
+ ],
+ "神聖重錘": [
+  "24",
+  "Sacred Maul",
+  "Two_Hand_Maces"
+ ],
+ "鐵木巨錘": [
+  "24",
+  "Ironwood Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "盲信巨錘": [
+  "24",
+  "Fanatic Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "毀滅重錘": [
+  "24",
+  "Ruination Maul",
+  "Two_Hand_Maces"
+ ],
+ "巨型巨錘": [
+  "24",
+  "Massive Greathammer",
+  "Two_Hand_Maces"
+ ],
+ "塔赫亞巨棍棒": [
+  "24",
+  "Tawhoan Greatclub",
+  "Two_Hand_Maces"
+ ],
+ "怪異攻城錘": [
+  "24",
+  "Aberrant Sledge",
+  "Two_Hand_Maces"
+ ],
+ "符煉怪異攻城錘": [
+  "24",
+  "Runemastered Aberrant Sledge",
+  "Two_Hand_Maces"
+ ],
+ "腐蝕長劍": [
+  "24",
+  "Corroded Longsword",
+  "Two_Hand_Swords"
+ ],
+ "半手劍": [
+  "24",
+  "Bastard Sword",
+  "Two_Hand_Swords"
+ ],
+ "吸血長劍": [
+  "24",
+  "Vampiric Longsword",
+  "Two_Hand_Swords"
+ ],
+ "波紋長劍": [
+  "24",
+  "Rippled Longsword",
+  "Two_Hand_Swords"
+ ],
+ "祭儀長劍": [
+  "24",
+  "Ritual Sword",
+  "Two_Hand_Swords"
+ ],
+ "弧形彎刀": [
+  "24",
+  "Arced Blade",
+  "Two_Hand_Swords"
+ ],
+ "華飾長劍": [
+  "24",
+  "Flourished Longsword",
+  "Two_Hand_Swords"
+ ],
+ "鋸齒大劍": [
+  "24",
+  "Saw Blade",
+  "Two_Hand_Swords"
+ ],
+ "武裝長劍": [
+  "24",
+  "Arming Longsword",
+  "Two_Hand_Swords"
+ ],
+ "酋長長劍": [
+  "24",
+  "Chieftain Sword",
+  "Two_Hand_Swords"
+ ],
+ "雙手大劍": [
+  "24",
+  "Claymore",
+  "Two_Hand_Swords"
+ ],
+ "暮光長劍": [
+  "24",
+  "Twilight Longsword",
+  "Two_Hand_Swords"
+ ],
+ "蒙坦特大劍": [
+  "24",
+  "Montante",
+  "Two_Hand_Swords"
+ ],
+ "王權長劍": [
+  "24",
+  "Regalia Longsword",
+  "Two_Hand_Swords"
+ ],
+ "恐懼長劍": [
+  "24",
+  "Dread Longsword",
+  "Two_Hand_Swords"
+ ],
+ "宏偉巨劍": [
+  "24",
+  "Greatsword",
+  "Two_Hand_Swords"
+ ],
+ "坎達劍": [
+  "24",
+  "Khanda",
+  "Two_Hand_Swords"
+ ],
+ "焰形巨劍": [
+  "24",
+  "Flamberge",
+  "Two_Hand_Swords"
+ ],
+ "饑渴長劍": [
+  "24",
+  "Hungering Longsword",
+  "Two_Hand_Swords"
+ ],
+ "輕盈之刃": [
+  "24",
+  "Lithe Blade",
+  "Two_Hand_Swords"
+ ],
+ "平衡長劍": [
+  "24",
+  "Balanced Longsword",
+  "Two_Hand_Swords"
+ ],
+ "先祖之劍": [
+  "24",
+  "Ancestral Sword",
+  "Two_Hand_Swords"
+ ],
+ "華貴長劍": [
+  "24",
+  "Ornate Longsword",
+  "Two_Hand_Swords"
+ ],
+ "神聖長劍": [
+  "24",
+  "Holy Longsword",
+  "Two_Hand_Swords"
+ ],
+ "暴君重劍": [
+  "24",
+  "Tyrant Blade",
+  "Two_Hand_Swords"
+ ],
+ "貪婪之劍": [
+  "24",
+  "Covetous Blade",
+  "Two_Hand_Swords"
+ ],
+ "原始大劍": [
+  "24",
+  "Primordial Blade",
+  "Two_Hand_Swords"
+ ],
+ "符鍛半手劍": [
+  "24",
+  "Runeforged Bastard Sword",
+  "Two_Hand_Swords"
+ ],
+ "符鍛吸血長劍": [
+  "24",
+  "Runemastered Vampiric Longsword",
+  "Two_Hand_Swords"
+ ],
+ "符煉吸血長劍": [
+  "24",
+  "Runemastered Vampiric Longsword",
+  "Two_Hand_Swords"
+ ],
+ "符鍛弧形彎刀": [
+  "24",
+  "Runeforged Arced Blade",
+  "Two_Hand_Swords"
+ ],
+ "古典遺鑰": [
+  "11",
+  "Ancient Reliquary Key",
+  "Vault_Keys"
+ ],
+ "古朽遺鑰": [
+  "11",
+  "Timeworn Reliquary Key",
+  "Vault_Keys"
+ ],
+ "瓦爾遺鑰": [
+  "11",
+  "Vaal Reliquary Key",
+  "Vault_Keys"
+ ],
+ "遺忘遺鑰": [
+  "11",
+  "Forgotten Reliquary Key",
+  "Vault_Keys"
+ ],
+ "吞噬遺鑰": [
+  "11",
+  "Visceral Reliquary Key",
+  "Vault_Keys"
+ ],
+ "閃耀遺鑰": [
+  "11",
+  "Shiny Reliquary Key",
+  "Vault_Keys"
+ ],
+ "文書遺鑰": [
+  "11",
+  "Archive Reliquary Key",
+  "Vault_Keys"
+ ],
+ "地窖遺鑰": [
+  "11",
+  "Oubliette Reliquary Key",
+  "Vault_Keys"
+ ],
+ "宇宙遺鑰": [
+  "11",
+  "Cosmic Reliquary Key",
+  "Vault_Keys"
+ ],
+ "腐化遺鑰": [
+  "11",
+  "Decaying Reliquary Key",
+  "Vault_Keys"
+ ],
+ "虛誕遺鑰": [
+  "11",
+  "Voidborn Reliquary Key",
+  "Vault_Keys"
+ ],
+ "黎明寶庫鑰匙": [
+  "11",
+  "Twilight Reliquary Key",
+  "Vault_Keys"
+ ],
+ "烈許的寶庫鑰匙": [
+  "11",
+  "Xeshts Reliquary Key",
+  "Vault_Keys"
+ ],
+ "試煉大師的寶庫鑰匙": [
+  "11",
+  "The Trialmasters Reliquary Key",
+  "Vault_Keys"
+ ],
+ "儀式寶庫鑰匙": [
+  "11",
+  "Ritualistic Reliquary Key",
+  "Vault_Keys"
+ ],
+ "湯馬祖的寶庫鑰匙": [
+  "11",
+  "Tangmazus Reliquary Key",
+  "Vault_Keys"
+ ],
+ "奧爾羅斯的寶庫鑰匙": [
+  "11",
+  "Olroths Reliquary Key",
+  "Vault_Keys"
+ ],
+ "仲裁者的寶庫鑰匙": [
+  "11",
+  "The Arbiters Reliquary Key",
+  "Vault_Keys"
+ ],
+ "澤洛克的寶庫鑰匙": [
+  "11",
+  "Zarokhs Reliquary Key",
+  "Vault_Keys"
+ ],
+ "澤洛克的寶庫鑰匙：力抗黑暗": [
+  "11",
+  "Zarokhs Reliquary Key%3A Against the Darkness",
+  "Vault_Keys"
+ ],
+ "澤洛克的寶庫鑰匙：沙瀑面紗": [
+  "11",
+  "Zarokhs Reliquary Key%3A Sandstorm Visage",
+  "Vault_Keys"
+ ],
+ "澤洛克的寶庫鑰匙：祝福之絆": [
+  "11",
+  "Zarokhs Reliquary Key%3A Blessed Bonds",
+  "Vault_Keys"
+ ],
+ "澤洛克的寶庫鑰匙：絲克瑪的決意": [
+  "11",
+  "Zarokhs Reliquary Key%3A Sekhemas Resolve",
+  "Vault_Keys"
+ ],
+ "澤洛克的寶庫鑰匙：時空之物": [
+  "11",
+  "Zarokhs Reliquary Key%3A Temporalis",
+  "Vault_Keys"
+ ],
+ "阿茲莫里的寶庫鑰匙": [
+  "11",
+  "Azmeri Reliquary Key",
+  "Vault_Keys"
+ ],
+ "凋零法杖": [
+  "13",
+  "Withered Wand",
+  "Wands"
+ ],
+ "骸骨法杖": [
+  "13",
+  "Bone Wand",
+  "Wands"
+ ],
+ "調和法杖": [
+  "13",
+  "Attuned Wand",
+  "Wands"
+ ],
+ "虹吸法杖": [
+  "13",
+  "Siphoning Wand",
+  "Wands"
+ ],
+ "失衡法杖": [
+  "13",
+  "Volatile Wand",
+  "Wands"
+ ],
+ "電能法杖": [
+  "13",
+  "Galvanic Wand",
+  "Wands"
+ ],
+ "刺鼻法杖": [
+  "13",
+  "Acrid Wand",
+  "Wands"
+ ],
+ "奉獻法杖": [
+  "13",
+  "Offering Wand",
+  "Wands"
+ ],
+ "冰冷法杖": [
+  "13",
+  "Frigid Wand",
+  "Wands"
+ ],
+ "熾炎法杖": [
+  "13",
+  "Searing Wand",
+  "Wands"
+ ],
+ "暴虐法杖": [
+  "13",
+  "Torture Wand",
+  "Wands"
+ ],
+ "致命法杖": [
+  "13",
+  "Critical Wand",
+  "Wands"
+ ],
+ "原始法杖": [
+  "13",
+  "Primordial Wand",
+  "Wands"
+ ],
+ "單挑法杖": [
+  "13",
+  "Dueling Wand",
+  "Wands"
+ ],
+ "扭曲法杖": [
+  "13",
+  "Twisted Wand",
+  "Wands"
+ ],
+ "符文尖叉": [
+  "13",
+  "Runic Fork",
+  "Wands"
+ ],
+ "符煉符文尖叉": [
+  "13",
+  "Runemastered Runic Fork",
+  "Wands"
+ ],
+ "換界石（階級 1）": [
+  "11",
+  "Waystone %28Tier 1%29",
+  "Waystones"
+ ],
+ "換界石（階級 2）": [
+  "11",
+  "Waystone %28Tier 2%29",
+  "Waystones"
+ ],
+ "換界石（階級 3）": [
+  "11",
+  "Waystone %28Tier 3%29",
+  "Waystones"
+ ],
+ "換界石（階級 4）": [
+  "11",
+  "Waystone %28Tier 4%29",
+  "Waystones"
+ ],
+ "換界石（階級 5）": [
+  "11",
+  "Waystone %28Tier 5%29",
+  "Waystones"
+ ],
+ "換界石（階級 6）": [
+  "11",
+  "Waystone %28Tier 6%29",
+  "Waystones"
+ ],
+ "換界石（階級 7）": [
+  "11",
+  "Waystone %28Tier 7%29",
+  "Waystones"
+ ],
+ "換界石（階級 8）": [
+  "11",
+  "Waystone %28Tier 8%29",
+  "Waystones"
+ ],
+ "換界石（階級 9）": [
+  "11",
+  "Waystone %28Tier 9%29",
+  "Waystones"
+ ],
+ "換界石（階級 10）": [
+  "11",
+  "Waystone %28Tier 10%29",
+  "Waystones"
+ ],
+ "換界石（階級 11）": [
+  "11",
+  "Waystone %28Tier 11%29",
+  "Waystones"
+ ],
+ "換界石（階級 12）": [
+  "11",
+  "Waystone %28Tier 12%29",
+  "Waystones"
+ ],
+ "換界石（階級 13）": [
+  "11",
+  "Waystone %28Tier 13%29",
+  "Waystones"
+ ],
+ "換界石（階級 14）": [
+  "11",
+  "Waystone %28Tier 14%29",
+  "Waystones"
+ ],
+ "換界石（階級 15）": [
+  "11",
+  "Waystone %28Tier 15%29",
+  "Waystones"
+ ],
+ "換界石（階級 16）": [
+  "11",
+  "Waystone %28Tier 16%29",
+  "Waystones"
+ ]
+}
